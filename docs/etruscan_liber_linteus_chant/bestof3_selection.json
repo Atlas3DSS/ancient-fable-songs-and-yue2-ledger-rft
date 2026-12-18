@@ -1,0 +1,47 @@
+{
+  "schema_version": "etruscan_liber_linteus_bestof3_v1",
+  "created_utc": "2026-12-18T18:48:52Z",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (ARTICULATORY-TYPOLOGICAL HYPOTHESIS; ZERO SURVIVING ETRUSCAN MUSICAL NOTATION)",
+  "n_candidates": 3,
+  "winner_id": "seed1_20262702",
+  "winner_seed": 20262702,
+  "winner_score": 54.368,
+  "winner_duration_s": 196.76,
+  "winner_wav": "hf://Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/etruscan_liber_linteus_seed1_20262702.wav",
+  "winner_mp3": "etruscan_liber_linteus_chant/etruscan_liber_linteus_chant_yue2.mp3",
+  "all_candidates": [
+    {
+      "id": "seed1_20262702",
+      "seed": 20262702,
+      "ledger_score": 54.368,
+      "top1_key": "A_major",
+      "target_key_r": 0.2938,
+      "bpm_err_pct": 2.12,
+      "duration_s": 196.76,
+      "truncated": false,
+      "clipped_samples": 0
+    },
+    {
+      "id": "seed0_20262701",
+      "seed": 20262701,
+      "ledger_score": 29.0,
+      "top1_key": "Eb_minor",
+      "target_key_r": -0.3934,
+      "bpm_err_pct": 18.9,
+      "duration_s": 200.0,
+      "truncated": true,
+      "clipped_samples": 0
+    },
+    {
+      "id": "seed2_20262703",
+      "seed": 20262703,
+      "ledger_score": 29.0,
+      "top1_key": "Bb_minor",
+      "target_key_r": -0.2925,
+      "bpm_err_pct": 23.41,
+      "duration_s": 200.0,
+      "truncated": true,
+      "clipped_samples": 0
+    }
+  ]
+}
