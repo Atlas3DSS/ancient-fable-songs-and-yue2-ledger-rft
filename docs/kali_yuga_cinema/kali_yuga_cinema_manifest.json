@@ -1,14 +1,21 @@
 {
-  "schema_version": "kali_yuga_full_h3_cinema_v1",
+  "schema_version": "kali_yuga_full_h3_cinema_v2_flute_lock",
   "created_utc": "2026-12-18T19:39:53Z",
   "duration_s": 234.92,
   "n_shots": 22,
   "elapsed_s": 786.5,
   "youtube_1080p_mp4": "KALI_YUGA_Classical_Sanskrit_Full_H3_1080p_YouTube.mp4",
-  "youtube_1080p_mb": 283.62,
-  "youtube_1080p_sha256": "1ce405c3310a58913afd8879fefc7c3793b87df1df01ea13f5572b80cb301d31",
+  "youtube_1080p_mb": 284.7,
+  "youtube_1080p_sha256": "a7bf15d9c42433a9ac674b275b4f27398482f9bf91fcbf8d1cb0b02d350751f9",
   "web_720p_mp4": "kali_yuga_classical_sanskrit_web_720p.mp4",
-  "web_720p_mb": 35.19,
+  "web_720p_mb": 35.02,
   "thumbnail_png": "kali_yuga_youtube_thumbnail_1280x720.png",
-  "qa_sheet": "kali_yuga_final_1080p_qa_22x.png"
+  "qa_sheet": "kali_yuga_final_1080p_qa_22x.png",
+  "updated_utc": "2026-12-18T22:01:22Z",
+  "patched_shots": [
+    2,
+    9
+  ],
+  "flute_keyframe": "sc02b_sanskrit_bansuri_flute_player.png",
+  "web_720p_sha256": "8715be543aa269a37e3a58917bfbf5bd9ebcd047426213601456a088bec9ad97"
 }
