@@ -1,0 +1,30 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Atlas 3D Support Solutions
+
+This repository publishes full-length synthetic ancient fable songs, Vedic Sanskrit and
+Classical Sangam Tamil musical renderings, a full-length Beowulf MiniMax-H3 cinema video,
+and Verified-Ledger Music Gate Rejection-Sampled Fine-Tuning (RFT) LoRA experiments derived
+from m-a-p/YuE2-3B and m-a-p/YuE2-Vae.
+
+Because upstream m-a-p/YuE2-3B and m-a-p/YuE2-Vae are released under CC BY-NC 4.0, all
+audio outputs, LoRA adapter weights, and derivative artifacts in this repository are
+strictly licensed under Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0):
+
+  https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit to Atlas 3D Support Solutions AND
+    upstream m-a-p/YuE2-3B and m-a-p/YuE2-Vae, provide a link to the license, and indicate
+    if changes were made.
+  - NonCommercial: You may not use the material for commercial purposes.
+  - No additional restrictions.
+
+Mandatory Historical Disclaimer:
+  All ancient language songs, hymns, and videos in this repository are strictly
+  SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING).

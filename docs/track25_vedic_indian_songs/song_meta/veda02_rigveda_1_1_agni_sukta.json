@@ -1,0 +1,21 @@
+{
+  "clipped_samples": 0,
+  "duration_s": 239.32,
+  "elapsed_s": 625.91,
+  "english_gloss": "Complete opening hymn of the Rigveda: I praise Agni, the sacred flame, priest and invoker of the offering; praised by ancient and modern seers alike; shining guardian of cosmic truth (rta), be accessible to us as a father to a child, abide with us for our well-being.",
+  "era": "Early Vedic India (c. 1500 to 1200 BCE)",
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "id": "veda02_rigveda_1_1_agni_sukta",
+  "lyrics": "[Intro]\n\n[Verse 1]\nAgnim iile purohitam,\nYajnasya devam ritvijam,\nHotaaram ratna dhaatamam.\nAgnih puurvebhir rishibhir,\nIidyo nuutanair uta,\nSa devaan eha vakshati.\n\n[Chorus]\nAgninaa rayim ashnavat,\nPosham eva dive dive,\nYashasam viiravattamam.\nAgne yam yajnam adhvaram,\nVishvatah paribhuur asi,\nSa id deveshu gachhati.\n\n[Verse 2]\nAgnir hotaa kavikratuh,\nSatyah chitrashravastamah,\nDevo devebhir aa gamat.\nYad anga daashushe tvam,\nAgne bhadram karishyasi,\nTaved tat satyam angirah.\n\n[Bridge]\nUpa tvaa agne dive dive,\nDoshaavastar dhiyaa vayam,\nNamo bharanta emasi.\n\n[Chorus]\nRaajantam adhvaraanam,\nGopaam ritasya diidivim,\nVardhamaanam sve dame.\nSa nah piteva suunave,\nAgne suupaayano bhava,\nSachasvaa nah svastaye.\n\n[Outro]\nAgnim iile purohitam, yajnasya devam ritvijam.",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "mp3_rel": "mp3/veda02_rigveda_1_1_agni_sukta.mp3",
+  "mp3_sha256": "8eec4a33e5d2cf9c4275cb9b424da5bccd352d22201df82057f247b499743575",
+  "original_text": "Rigveda Mandala 1, Hymn 1 (complete verses 1 to 9, public domain Vedic Sanskrit): Agnim ile purohitam yajnasya devam rtvijam...",
+  "peak_dbfs": -4.97,
+  "seed": 20325441,
+  "style": "Ceremonial Samaveda-inspired Vedic Sanskrit chant ballad, 68 BPM modal Yaman raga in C, clear strong warm male classical Indian vocalist chanting Vedic meters with crisp aspirated consonants and majestic cadence, resonant tanpura drone, warm veena plucked accompaniment, subtle pakhawaj soft pulse, temple courtyard dawn ambience",
+  "title": "Rigveda 1.1: Agni Sukta \u2014 Opening Hymn of the Rigveda (Vedic Sanskrit, c. 1500 BCE)",
+  "uncertainty_note": "Public domain Rigveda 1.1. Synthetic and plausible musical setting; living Vedic shakha recitation remains the authoritative oral lineage.",
+  "wav_rel": "wav/veda02_rigveda_1_1_agni_sukta.wav",
+  "wav_sha256": "2aa1929895bf2a53efe18c05adf28bb9dc381a3543e7e7c197f0275bde48fe44"
+}

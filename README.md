@@ -1,0 +1,48 @@
+# Ancient Fable Songs, Vedic Hymns, Beowulf Cinema, and YuE2-3B Verified-Ledger RFT
+
+**[Listen Live on GitHub Pages](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/)** | **[Full Uncompressed Masters & Weights on Hugging Face](https://huggingface.co/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft)** | **[Main Voice Manifold Open Logbook](https://atlas3dss.github.io/ancient-script-and-voice-manifold-open-log/)**
+
+> **MANDATORY HISTORICAL LABEL:** Every ancient language song, hymn, and video in this repository is strictly **SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)**. For South Asian Vedic hymns, living Vedic *shakha* oral lineages (*Samaveda* and *Rigveda swara* traditions) and living Carnatic and Hindustani classical traditions remain the authoritative benchmarks.
+>
+> **LICENSE ISOLATION (CC BY-NC 4.0):** All audio syntheses, LoRA adapter weights, and derivative artifacts in this repository derive from [`m-a-p/YuE2-3B`](https://huggingface.co/m-a-p/YuE2-3B) and [`m-a-p/YuE2-Vae`](https://huggingface.co/m-a-p/YuE2-Vae) and are strictly licensed under **CC BY-NC 4.0** (noncommercial sharing and research only, with mandatory upstream attribution). Zero files from this repository are mixed into commercial Apache-2.0 packages.
+
+## What You Can Hear Right Now
+
+1. **Track 24 Full-Length Ancient Fable & Epic Album (7 complete songs, 23 minutes 18 seconds, 48 kHz stereo, 0 clipped samples)**
+   Full multi-verse ballads reconstructed from public domain poetry across seven historical language stages:
+   - *Beowulf* opening lines 1 to 25 (Old English, 4:05)
+   - *Van den vos Reynaerde* (East Flemish Middle Dutch, 2:46)
+   - Tang Dynasty *Qieyun* Classical Poetry Suite (2:48)
+   - Old Javanese *Kawi* Majapahit Court Epic (4:05)
+   - Old Norse *Poetic Edda* Skaldic Epic (3:23)
+   - *Pangur Ban* Complete Monastic Ballad (Old Irish, 3:11)
+   - Old Occitan Troubadour *Canso* Complete (3:00)
+   - **[Open Track 24 Full Album Player](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/track24_full_album/index.html)**
+
+2. **Track 25 Ancient Indian Vedic Hymns & Classical Sangam Tamil Songs (5 complete hymns, 17 minutes 08 seconds, 48 kHz stereo, 0 clipped samples)**
+   Full multi-verse renderings of Vedic Sanskrit and Classical Sangam Old Tamil poetic traditions meant to be chanted and sung:
+   - *Rigveda 10.129* Nasadiya Sukta, Hymn of Creation (4:11)
+   - *Rigveda 1.1* Agni Sukta, Opening Hymn of the Rigveda (3:59)
+   - *Brihadaranyaka Upanishad 1.3.28* Asato Ma Sadgamaya Shanti Mantra (3:18)
+   - Sangam Old Tamil *Purananuru 192 & Tirukkural* Classical Lyric (3:05)
+   - *Bhagavad Gita 2.47 to 2.48 & Kalidasa Meghaduta* Classical Sanskrit Suite (2:35)
+   - **[Open Track 25 Vedic & Indian Classical Player](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/track25_vedic_indian_songs/index.html)**
+
+3. **Full *Beowulf* 4:05 MiniMax-H3 Historical Cinema Music Video**
+   22 story-matched `MiniMax-H3-Ref2VA` shots driven by the master 48 kHz stereo *Beowulf* track (`audio_denoise_mask=0.0`) with historically grounded 7th-century Anglo-Saxon visual canon (Sutton Hoo / Nowell Codex, zero horned helmets, identity-locked scop bard with 6-string oak lyre). Added directly to this repository and Hugging Face upon visual QA completion.
+
+4. **Path A: `YuE2-3B` Verified-Ledger Music Gate RFT LoRA Pilot**
+   Deterministic music-gate rejection sampling (24-key Krumhansl-Schmuckler chroma correlation, onset-autocorrelation tempo error, symbolic ABC score structure, vocal-band spectral presence, zero-clip dynamics) feeding a compact AR-only regularized LoRA (`rank=8`, top 12 AR layers only, zero NAR weights modified) evaluated strictly on unseen held-out ancient and Vedic songs against Stock `YuE2-3B` at identical seeds. Full honest held-out A/B audio and verdict published directly here upon completion.
+
+---
+
+## Verification & Technical Record (Murp Section)
+
+| Collection | Tracks | Total Duration | Clipped Samples | Peak (dBFS) | Synthesis Engine |
+|---|---:|---:|---:|---:|---|
+| Track 24 Full Ancient Fable Album | 7 | 1397.84 s (23:18) | 0 | -4.97 | `m-a-p/YuE2-3B` + `YuE2-Vae` (`ode_steps=28`) |
+| Track 25 Vedic & Sangam Classical | 5 | 1027.64 s (17:08) | 0 | -4.97 | `m-a-p/YuE2-3B` + `YuE2-Vae` (`ode_steps=28`) |
+
+- Every tracked file in this repository is pinned in [`SHA256SUMS.txt`](SHA256SUMS.txt) and verified via `sha256sum -c SHA256SUMS.txt`.
+- Upstream licenses and scholarly acknowledgements are documented in [`LICENSE`](LICENSE) and [`ACKNOWLEDGEMENTS.md`](ACKNOWLEDGEMENTS.md).
+- Companion research logbook for spoken ancient language manifold maps (Tracks 01 to 23) and cross-modal voice tooling: [`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log).

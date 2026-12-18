@@ -1,0 +1,21 @@
+{
+  "clipped_samples": 0,
+  "duration_s": 154.88,
+  "elapsed_s": 391.58,
+  "english_gloss": "You have a right to action alone, never to its fruits; act steadfast in balance, even-minded in success and failure, for equanimity itself is yoga. Paired with Kalidasa's Cloud Messenger: an exiled yaksha on Ramagiri hill beholding the first monsoon cloud embracing the mountain peak.",
+  "era": "Classical Gupta & Epic India (c. 200 BCE to 400 CE)",
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "id": "veda05_classical_sanskrit_gita_meghaduta",
+  "lyrics": "[Intro]\n\n[Verse 1]\nKarmany evaadhikaaras te,\nMaa phaleshu kadaachana,\nMaa karmaphala hetur bhuur,\nMaa te sango astv akarmani.\n\n[Chorus]\nYogasthah kuru karmaani,\nSangam tyaktvaa dhananjaya,\nSiddhy asiddhyoh samo bhuutvaa,\nSamatvam yoga uchyate.\n\n[Verse 2]\nKashchit kaantaa viraha gurunaa,\nSvaadhikaaraat pramattah,\nShaapenaastam gamita mahimaa,\nVarsha bhogyena bhartuh.\n\n[Bridge]\nYakshash chakre janaka tanayaa,\nSnaana punyodakeshu,\nSnigdha chhaayaa tarushu vasatim,\nRaamagiry aashrameshu.\n\n[Chorus]\nAashaadhasya prathama divase,\nMegham aashlishta saanum,\nYogasthah kuru karmaani,\nSamatvam yoga uchyate.\n\n[Outro]\nSamatvam yoga uchyate, megham aashlishta saanum.",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "mp3_rel": "mp3/veda05_classical_sanskrit_gita_meghaduta.mp3",
+  "mp3_sha256": "82124f02fff1a3121b028a5806c85283cab1a51fa3dafd4448cc8fa27b3bbfd3",
+  "original_text": "Bhagavad Gita 2.47 to 2.48 (Karma Yoga) and Kalidasa, Meghaduta opening verses 1 to 2 (The Cloud Messenger, c. 4th century CE Classical Sanskrit, public domain).",
+  "peak_dbfs": -4.97,
+  "seed": 20355157,
+  "style": "Expressive North Indian Hindustani classical vocal bandish and poetic Sanskrit ballad, 74 BPM Desh and Yaman raga in C, soulful resonant classical baritone-tenor singing crisp metered Sanskrit shlokas with warm emotional phrasing, shimmering classical sitar arpeggios, lyrical bansuri flute, gentle melodic tabla rhythm, warm monsoon twilight courtyard ambience",
+  "title": "Classical Sanskrit Song: Bhagavad Gita 2.47-48 & Kalidasa Meghaduta Opening (c. 200 BCE to 400 CE)",
+  "uncertainty_note": "Public domain Classical Sanskrit poetry. Musical raga realization is synthetic and plausible only.",
+  "wav_rel": "wav/veda05_classical_sanskrit_gita_meghaduta.wav",
+  "wav_sha256": "a76373f49cfe63cc9bc2fda758a86a4a2e6a1bf7ade9f9e17cad8aacc83f857f"
+}

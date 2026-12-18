@@ -1,0 +1,21 @@
+{
+  "clipped_samples": 0,
+  "duration_s": 184.64,
+  "elapsed_s": 502.02,
+  "english_gloss": "To us all towns are one, all people are our kin; evil and good come not from others. Like a raft borne along the rushing mountain river, precious life follows the current of truth; therefore we neither marvel excessively at the great nor ever look down upon the small. Learn thoroughly without flaw, and live worthy of what you have learned.",
+  "era": "Classical Sangam Tamilakam (c. 200 BCE to 300 CE)",
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "id": "veda04_sangam_old_tamil_purananuru_tirukkural",
+  "lyrics": "[Intro]\n\n[Verse 1]\nYaadhum oore yaavarum kelir,\nTheedhum nandrum pirar thara vaaraa,\nNodhalum thanidhalum avatroranna,\nSaadhalum pudhuvadhu andre.\n\n[Chorus]\nVaazhdhal inidhu ena magizhndhandrum ileme,\nMunivin innaadhu endralum ileme,\nYaadhum oore yaavarum kelir,\nYaadhum oore yaavarum kelir!\n\n[Verse 2]\nMinnodu vaanam thanthuli thalaiyi,\nAanaadhu kalporudhu irangum mallal periyaattu,\nNeervazhi paduum punai pol,\nAaruyir murai vazhi paduum.\n\n[Bridge]\nAgara mudhala ezhuthellaam,\nAadhi bhagavan mudhatre ulagu.\nKarka kasadara karpavai katrapin,\nNirka adharku thaga.\n\n[Chorus]\nPeriyorai viyathalum ilame,\nSiriyorai igazhdhal adhaninum ilame,\nYaadhum oore yaavarum kelir,\nYaadhum oore yaavarum kelir!\n\n[Outro]\nYaadhum oore, yaavarum kelir.",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "mp3_rel": "mp3/veda04_sangam_old_tamil_purananuru_tirukkural.mp3",
+  "mp3_sha256": "d4b2db0936ec3f977831898ee60e99ad2220fa165db62385bed769f3235024c8",
+  "original_text": "Kaniyan Pungundranar, Purananuru 192 (complete Sangam poem, c. 1st century CE) & Thiruvalluvar, Tirukkural couplets 1 and 391 (public domain Old/Classical Tamil).",
+  "peak_dbfs": -4.97,
+  "seed": 20368934,
+  "style": "Classical South Indian Sangam Tamil and Carnatic-root vocal song, 78 BPM Kalyani raga in D, expressive rich South Indian classical male vocalist singing Sangam Old Tamil poetry with graceful gamaka vocal ornaments and clear Tamil diction, resonant Saraswati veena, crisp wooden mridangam rhythm, bamboo venu flute countermelody, warm temple mandapam hall acoustic",
+  "title": "Classical Sangam Old Tamil Suite: Purananuru 192 & Tirukkural (c. 200 BCE to 300 CE)",
+  "uncertainty_note": "Public domain Sangam Tamil literature. Ancient pann/yaazh melodies are approximated in classical South Indian vocal-veena setting (synthetic and plausible only).",
+  "wav_rel": "wav/veda04_sangam_old_tamil_purananuru_tirukkural.wav",
+  "wav_sha256": "16a6db0e7f6b97811bf8036005a7330125397a5bf7d85e088499ef52eac2b64e"
+}

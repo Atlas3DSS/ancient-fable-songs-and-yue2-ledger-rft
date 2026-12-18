@@ -1,0 +1,21 @@
+{
+  "clipped_samples": 0,
+  "duration_s": 250.56,
+  "elapsed_s": 694.08,
+  "english_gloss": "Then neither non-existence nor existence was; neither air nor sky beyond. Neither death nor immortality was there, nor sign of night or day. That One breathed, windless, by its own power. Who truly knows, who here can declare whence this creation arose? Only the One overseeing in highest heaven knows, or perhaps even That knows not.",
+  "era": "Early Vedic India (c. 1500 to 1000 BCE)",
+  "gpu_name": "Tesla V100-PCIE-32GB",
+  "id": "veda01_rigveda_10_129_nasadiya_sukta",
+  "lyrics": "[Intro]\n\n[Verse 1]\nNaasad aasiin no sad aasiit tadaaniim,\nNaasiid rajo no vyomaa paro yat.\nKim aavariivah kuha kasya sharmann,\nAmbhaah kim aasiid gahanam gabhiiram.\n\n[Chorus]\nNa mrityur aasiid amritam na tarhi,\nNa raatryaa ahna aasiit praketah.\nAaniid avaatam svadhayaa tad ekam,\nTasmaad dhaanyan na parah kim chanaasa.\n\n[Verse 2]\nTama aasiit tamasaa guulham agre,\nApraketam salilam sarvam aa idam.\nTuchhyenaabhu apihitam yad aasiit,\nTapasas tan mahinaajaayataikam.\n\n[Bridge]\nKaamas tad agre sam avartataadhi,\nManaso retah prathamam yad aasiit.\nSato bandhum asati nir avindan,\nHridi pratiishyaa kavayo manishaa.\n\n[Chorus]\nKo addhaa veda ka iha pra vochat,\nKuta aajaataa kuta iyam visrishtih.\nArvaag devaa asya visarjanena,\nAthaa ko veda yata aababhuuva.\n\n[Outro]\nYo asyaadhyakshah parame vyoman, so anga veda yadi vaa na veda.",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "mp3_rel": "mp3/veda01_rigveda_10_129_nasadiya_sukta.mp3",
+  "mp3_sha256": "bb63e36a5a6b2dde2fcffd82e7e2490e1794240f70ff6a2aaa2fa4a1179f7502",
+  "original_text": "Rigveda Mandala 10, Hymn 129 (Nasadiya Sukta, public domain Vedic Sanskrit): Nasadasin no sadasit tadanim... Anid avatam svadhaya tad ekam... Ko addha veda ka iha pra vochat...",
+  "peak_dbfs": -4.97,
+  "seed": 20338804,
+  "style": "Sacred ancient Vedic Sanskrit swara chant and meditative Indian classical song, 62 BPM modal Bhairav raga drone in D, deeply resonant solo baritone vocalist chanting clear Vedic Sanskrit syllables with solemn three-tone pitch reverence, warm continuous tanpura drone, serene bamboo bansuri flute interlude, soft bronze temple bell shimmer, sacred stone sanctum acoustic, no Western drums",
+  "title": "Rigveda 10.129: Nasadiya Sukta \u2014 Hymn of Creation (Vedic Sanskrit, c. 1200 BCE)",
+  "uncertainty_note": "Public domain Vedic Sanskrit (Rigveda 10.129). Living Vedic shakha recitation preserves traditional 3-tone swara pitch accents; this AI synthesis is strictly a synthetic acoustic hypothesis for respectful comparison, never a substitute for living Vedic oral tradition.",
+  "wav_rel": "wav/veda01_rigveda_10_129_nasadiya_sukta.wav",
+  "wav_sha256": "7f69a30cfced762b01ef785b1e72aba2095e3459b5a5c7368eaa0d4be157d8b7"
+}
