@@ -1,8 +1,8 @@
 {
-  "schema_version": "track28_ancient_world_archive_w1_v1",
+  "schema_version": "track28_ancient_world_archive_w1w2_v2",
   "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
   "license": "CC BY-NC 4.0 (attributing m-a-p/YuE2-3B and m-a-p/YuE2-Vae)",
-  "n_songs": 7,
+  "n_songs": 13,
   "songs": [
     {
       "schema_version": "track28_ancient_world_soak_v1",
@@ -507,6 +507,438 @@
         }
       ],
       "mp3_rel": "mp3/w28_07_finnic_kalevala_runo1_kantele.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:29:17Z",
+      "song_id": "w28_08_classical_persian_shahnameh_hafez",
+      "title": "Ferdowsi Shahnameh Prologue & Hafez Ghazal 1 (Classical Persian, c. 1000 to 1370 CE)",
+      "era": "Classical New Persian (Tus & Shiraz, Ghaznavid to Muzaffarid Era)",
+      "target_key": "Dm",
+      "target_bpm": 74,
+      "atomic_instruments": [
+        {
+          "name": "Persian oblique ney reed flute",
+          "exciter": "air_jet_flute",
+          "material": "hollow_cane_tube",
+          "role": "modal_dastgah_breath"
+        },
+        {
+          "name": "bowed kamancheh spike fiddle",
+          "exciter": "bowed_string",
+          "material": "horsehair_on_silk_mulberry_skin",
+          "role": "melodic_echo"
+        },
+        {
+          "name": "plucked Persian setar & daf frame drum",
+          "exciter": "plucked_and_struck",
+          "material": "walnut_strings_and_hide_rings",
+          "role": "poetic_meter"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20262883",
+      "winner_seed": 20262883,
+      "winner_score": 97.177,
+      "winner_duration_s": 186.72,
+      "winner_mp3_file": "w28_08_classical_persian_shahnameh_hafez_seed2_20262883.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20262883",
+          "seed": 20262883,
+          "ledger_score": 97.177,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8779,
+          "bpm_err_pct": 2.54,
+          "duration_s": 186.72,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262881",
+          "seed": 20262881,
+          "ledger_score": 79.232,
+          "top1_key": "D_minor",
+          "target_key_r": 0.7667,
+          "bpm_err_pct": 31.51,
+          "duration_s": 186.16,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262882",
+          "seed": 20262882,
+          "ledger_score": 54.669,
+          "top1_key": "C_minor",
+          "target_key_r": 0.2004,
+          "bpm_err_pct": 1.35,
+          "duration_s": 194.48,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_08_classical_persian_shahnameh_hafez.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:27:28Z",
+      "song_id": "w28_09_andalusian_arabic_lamma_bada",
+      "title": "Lamma Bada Yatathanna (Classical Andalusian Arabic Muwashshah, c. 1100 to 1300 CE)",
+      "era": "Al-Andalus Classical Arabic Muwashshah (Cordoba & Granada Tradition, Sama'i Thaqil)",
+      "target_key": "Cm",
+      "target_bpm": 82,
+      "atomic_instruments": [
+        {
+          "name": "Arabian fretless wooden oud",
+          "exciter": "plucked_string",
+          "material": "walnut_ribs_spruce_top",
+          "role": "maqam_nahawand_lead"
+        },
+        {
+          "name": "Andalusian nay cane flute",
+          "exciter": "air_jet_flute",
+          "material": "end_blown_reed",
+          "role": "lyrical_answer"
+        },
+        {
+          "name": "plucked qanun zither & riq tambourine",
+          "exciter": "plucked_and_struck",
+          "material": "trapezoid_zither_and_brass_jingles",
+          "role": "samai_rhythm"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed0_20262891",
+      "winner_seed": 20262891,
+      "winner_score": 50.623,
+      "winner_duration_s": 141.48,
+      "winner_mp3_file": "w28_09_andalusian_arabic_lamma_bada_seed0_20262891.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed0_20262891",
+          "seed": 20262891,
+          "ledger_score": 50.623,
+          "top1_key": "E_minor",
+          "target_key_r": -0.3216,
+          "bpm_err_pct": 3.94,
+          "duration_s": 141.48,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262892",
+          "seed": 20262892,
+          "ledger_score": 50.623,
+          "top1_key": "A_minor",
+          "target_key_r": -0.1796,
+          "bpm_err_pct": 3.94,
+          "duration_s": 144.92,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262893",
+          "seed": 20262893,
+          "ledger_score": 44.94,
+          "top1_key": "D_minor",
+          "target_key_r": -0.0004,
+          "bpm_err_pct": 6.35,
+          "duration_s": 212.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_09_andalusian_arabic_lamma_bada.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:24:52Z",
+      "song_id": "w28_10_classical_armenian_vahagn_grabar",
+      "title": "Song of the Birth of Vahagn (Classical Armenian Grabar, Movses Khorenatsi c. 450 CE)",
+      "era": "Pre-Christian Oral Epic Preserved in 5th-Century Classical Armenian (Grabar)",
+      "target_key": "Dm",
+      "target_bpm": 68,
+      "atomic_instruments": [
+        {
+          "name": "apricot-wood double-reed duduk",
+          "exciter": "double_reed",
+          "material": "aged_apricot_wood_wide_cane_reed",
+          "role": "mournful_heroic_voice"
+        },
+        {
+          "name": "Armenian plucked kanon zither",
+          "exciter": "plucked_string",
+          "material": "spruce_soundboard_72_strings",
+          "role": "modal_shimmer"
+        },
+        {
+          "name": "double-headed wooden dhol drum",
+          "exciter": "struck_membrane",
+          "material": "walnut_shell_goatskin",
+          "role": "earth_heartbeat"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20262903",
+      "winner_seed": 20262903,
+      "winner_score": 97.647,
+      "winner_duration_s": 149.96,
+      "winner_mp3_file": "w28_10_classical_armenian_vahagn_grabar_seed2_20262903.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20262903",
+          "seed": 20262903,
+          "ledger_score": 97.647,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8591,
+          "bpm_err_pct": 2.12,
+          "duration_s": 149.96,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262902",
+          "seed": 20262902,
+          "ledger_score": 48.268,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.2332,
+          "bpm_err_pct": 6.06,
+          "duration_s": 168.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262901",
+          "seed": 20262901,
+          "ledger_score": 40.231,
+          "top1_key": "C_minor",
+          "target_key_r": 0.2283,
+          "bpm_err_pct": 28.25,
+          "duration_s": 154.84,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_10_classical_armenian_vahagn_grabar.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:43:09Z",
+      "song_id": "w28_11_heian_japanese_kokinshu_gagaku",
+      "title": "Kokinshu Waka & Iroha Uta (Heian Classical Japanese Gagaku Setting, c. 905 to 1079 CE)",
+      "era": "Heian Court Classical Japanese (Kokin Wakashu & Iroha Pangram Poem)",
+      "target_key": "Em",
+      "target_bpm": 64,
+      "atomic_instruments": [
+        {
+          "name": "bamboo ryuteki transverse flute",
+          "exciter": "air_jet_flute",
+          "material": "smoked_bamboo_lacquered",
+          "role": "dragon_flute_melody"
+        },
+        {
+          "name": "17-pipe sho bamboo mouth organ",
+          "exciter": "free_reed",
+          "material": "brass_free_reeds_in_bamboo_pipes",
+          "role": "celestial_cluster_chord"
+        },
+        {
+          "name": "4-string gagaku biwa lute & kakko drum",
+          "exciter": "plucked_and_struck",
+          "material": "mulberry_plectrum_and_deerskin",
+          "role": "court_punctuation"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20262913",
+      "winner_seed": 20262913,
+      "winner_score": 33.092,
+      "winner_duration_s": 214.72,
+      "winner_mp3_file": "w28_11_heian_japanese_kokinshu_gagaku_seed2_20262913.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20262913",
+          "seed": 20262913,
+          "ledger_score": 33.092,
+          "top1_key": "D_minor",
+          "target_key_r": 0.0728,
+          "bpm_err_pct": 24.67,
+          "duration_s": 214.72,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262911",
+          "seed": 20262911,
+          "ledger_score": 32.0,
+          "top1_key": "C_minor",
+          "target_key_r": -0.0429,
+          "bpm_err_pct": 31.87,
+          "duration_s": 209.88,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262912",
+          "seed": 20262912,
+          "ledger_score": 32.0,
+          "top1_key": "D_minor",
+          "target_key_r": -0.0079,
+          "bpm_err_pct": 24.67,
+          "duration_s": 197.4,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_11_heian_japanese_kokinshu_gagaku.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:39:44Z",
+      "song_id": "w28_12_old_welsh_y_gododdin_aneirin",
+      "title": "Y Gododdin of Aneirin: Gwyr a Aeth Gatraeth (Early Old Welsh, c. 600 CE)",
+      "era": "Early Old Welsh / Hen Gymraeg (Book of Aneirin, Cardiff MS 2.81)",
+      "target_key": "Am",
+      "target_bpm": 78,
+      "atomic_instruments": [
+        {
+          "name": "6-string bowed Welsh crwth lyre",
+          "exciter": "bowed_string",
+          "material": "horsehair_on_gut_sycamore",
+          "role": "drone_and_elegy"
+        },
+        {
+          "name": "single-reed Welsh pibgorn hornpipe",
+          "exciter": "single_reed",
+          "material": "elderwood_pipe_oxhorn_bell",
+          "role": "celtic_reed_call"
+        },
+        {
+          "name": "Celtic horsehair telyn harp & bronze carnyx horn",
+          "exciter": "plucked_and_lip_reed",
+          "material": "gut_harp_and_hammered_bronze_horn",
+          "role": "bardic_elegy"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed0_20262921",
+      "winner_seed": 20262921,
+      "winner_score": 75.049,
+      "winner_duration_s": 161.12,
+      "winner_mp3_file": "w28_12_old_welsh_y_gododdin_aneirin_seed0_20262921.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed0_20262921",
+          "seed": 20262921,
+          "ledger_score": 75.049,
+          "top1_key": "E_minor",
+          "target_key_r": 0.2429,
+          "bpm_err_pct": 1.88,
+          "duration_s": 161.12,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262922",
+          "seed": 20262922,
+          "ledger_score": 37.214,
+          "top1_key": "D_minor",
+          "target_key_r": 0.1476,
+          "bpm_err_pct": 31.32,
+          "duration_s": 158.08,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262923",
+          "seed": 20262923,
+          "ledger_score": 48.131,
+          "top1_key": "D_minor",
+          "target_key_r": 0.3386,
+          "bpm_err_pct": 9.27,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_12_old_welsh_y_gododdin_aneirin.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v2",
+      "created_utc": "2026-12-18T20:38:41Z",
+      "song_id": "w28_13_medieval_latin_carmina_burana_codex",
+      "title": "Codex Buranus: Veris Leta Facies & O Fortuna (Medieval Latin, c. 1230 CE, Period Modal Setting)",
+      "era": "13th-Century Bavarian-Tyrolean Goliardic Latin (Codex Buranus, Public Domain Text, Non-Orff Period Setting)",
+      "target_key": "Dm",
+      "target_bpm": 88,
+      "atomic_instruments": [
+        {
+          "name": "wooden medieval double-reed shawm",
+          "exciter": "double_reed",
+          "material": "turned_maple_conical_bore",
+          "role": "festive_cantus"
+        },
+        {
+          "name": "bowed wheel-fiddle / vielle",
+          "exciter": "bowed_string",
+          "material": "rosined_wood_wheel_and_gut_strings",
+          "role": "continuous_drone"
+        },
+        {
+          "name": "boxwood recorder & nakers kettledrums",
+          "exciter": "air_jet_and_struck",
+          "material": "boxwood_fipple_and_clay_calfskin",
+          "role": "goliardic_dance"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed0_20262931",
+      "winner_seed": 20262931,
+      "winner_score": 86.634,
+      "winner_duration_s": 219.04,
+      "winner_mp3_file": "w28_13_medieval_latin_carmina_burana_codex_seed0_20262931.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed0_20262931",
+          "seed": 20262931,
+          "ledger_score": 86.634,
+          "top1_key": "D_minor",
+          "target_key_r": 0.9083,
+          "bpm_err_pct": 9.33,
+          "duration_s": 219.04,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262932",
+          "seed": 20262932,
+          "ledger_score": 80.0,
+          "top1_key": "D_minor",
+          "target_key_r": 0.919,
+          "bpm_err_pct": 21.09,
+          "duration_s": 141.28,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262933",
+          "seed": 20262933,
+          "ledger_score": 80.0,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8114,
+          "bpm_err_pct": 23.91,
+          "duration_s": 148.04,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_13_medieval_latin_carmina_burana_codex.mp3"
     }
   ]
 }
