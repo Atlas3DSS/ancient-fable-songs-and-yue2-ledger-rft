@@ -1,0 +1,512 @@
+{
+  "schema_version": "track28_ancient_world_archive_w1_v1",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "license": "CC BY-NC 4.0 (attributing m-a-p/YuE2-3B and m-a-p/YuE2-Vae)",
+  "n_songs": 7,
+  "songs": [
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:51:28Z",
+      "song_id": "w28_01_ancient_greek_seikilos_delphic",
+      "title": "Seikilos Epitaph & First Delphic Paean (Ancient Greek, c. 100 CE)",
+      "era": "Hellenistic / Roman-era Koine & Attic Greek (Tralles & Delphi)",
+      "target_key": "Dm",
+      "target_bpm": 76,
+      "atomic_instruments": [
+        {
+          "name": "7-string Greek kithara",
+          "exciter": "plucked_string",
+          "material": "gut_on_wood_box",
+          "role": "harmonic_arpeggio"
+        },
+        {
+          "name": "double-pipe aulos",
+          "exciter": "double_reed",
+          "material": "bored_cane_conical",
+          "role": "melodic_counterpoint"
+        },
+        {
+          "name": "frame tympanum",
+          "exciter": "struck_membrane",
+          "material": "rawhide_on_wood_hoop",
+          "role": "pulse"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20262803",
+      "winner_seed": 20262803,
+      "winner_score": 80.421,
+      "winner_duration_s": 201.48,
+      "winner_mp3_file": "w28_01_ancient_greek_seikilos_delphic_seed2_20262803.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20262803",
+          "seed": 20262803,
+          "ledger_score": 80.421,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8812,
+          "bpm_err_pct": 14.92,
+          "duration_s": 201.48,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262801",
+          "seed": 20262801,
+          "ledger_score": 56.149,
+          "top1_key": "E_minor",
+          "target_key_r": 0.2666,
+          "bpm_err_pct": 4.99,
+          "duration_s": 174.4,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262802",
+          "seed": 20262802,
+          "ledger_score": 57.742,
+          "top1_key": "A_minor",
+          "target_key_r": 0.5288,
+          "bpm_err_pct": 20.42,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_01_ancient_greek_seikilos_delphic.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:42:33Z",
+      "song_id": "w28_02_hurrian_hymn_h6_ugarit",
+      "title": "Hurrian Hymn No. 6 to Nikkal (Ugarit Tablet h.6, c. 1400 BCE)",
+      "era": "Late Bronze Age Hurrian / Ugarit (Oldest Surviving Notated Hymn Fragment)",
+      "target_key": "Dm",
+      "target_bpm": 66,
+      "atomic_instruments": [
+        {
+          "name": "9-string Mesopotamian sammum lyre",
+          "exciter": "plucked_string",
+          "material": "gut_on_cedar_box",
+          "role": "heptatonic_nid_qabli"
+        },
+        {
+          "name": "bronze finger cymbals",
+          "exciter": "struck_idiophone",
+          "material": "cast_bronze_plate",
+          "role": "ritual_accent"
+        },
+        {
+          "name": "clay hand drum",
+          "exciter": "struck_membrane",
+          "material": "goatskin_on_terracotta",
+          "role": "slow_pulse"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed0_20262811",
+      "winner_seed": 20262811,
+      "winner_score": 56.087,
+      "winner_duration_s": 149.68,
+      "winner_mp3_file": "w28_02_hurrian_hymn_h6_ugarit_seed0_20262811.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed0_20262811",
+          "seed": 20262811,
+          "ledger_score": 56.087,
+          "top1_key": "C_major",
+          "target_key_r": 0.1835,
+          "bpm_err_pct": 2.03,
+          "duration_s": 149.68,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20262812",
+          "seed": 20262812,
+          "ledger_score": 50.331,
+          "top1_key": "C_minor",
+          "target_key_r": 0.1451,
+          "bpm_err_pct": 5.3,
+          "duration_s": 189.16,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262813",
+          "seed": 20262813,
+          "ledger_score": 35.673,
+          "top1_key": "Bb_major",
+          "target_key_r": 0.0449,
+          "bpm_err_pct": 18.83,
+          "duration_s": 138.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_02_hurrian_hymn_h6_ugarit.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:51:01Z",
+      "song_id": "w28_03_akkadian_gilgamesh_siduri",
+      "title": "Epic of Gilgamesh: Prologue & Siduri's Song (Akkadian, c. 1200 BCE)",
+      "era": "Standard & Old Babylonian Akkadian (Nineveh & Sippar Tablets)",
+      "target_key": "Em",
+      "target_bpm": 72,
+      "atomic_instruments": [
+        {
+          "name": "Mesopotamian balag arched harp",
+          "exciter": "plucked_string",
+          "material": "sinew_on_wood",
+          "role": "epic_accompaniment"
+        },
+        {
+          "name": "gi-gid reed flute",
+          "exciter": "air_jet_flute",
+          "material": "hollow_river_reed",
+          "role": "mournful_countermelody"
+        },
+        {
+          "name": "lilis bronze kettledrum",
+          "exciter": "struck_membrane",
+          "material": "bullhide_on_bronze",
+          "role": "dramatic_cadence"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed1_20262822",
+      "winner_seed": 20262822,
+      "winner_score": 54.494,
+      "winner_duration_s": 181.92,
+      "winner_mp3_file": "w28_03_akkadian_gilgamesh_siduri_seed1_20262822.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed1_20262822",
+          "seed": 20262822,
+          "ledger_score": 54.494,
+          "top1_key": "D_minor",
+          "target_key_r": 0.1237,
+          "bpm_err_pct": 2.13,
+          "duration_s": 181.92,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262823",
+          "seed": 20262823,
+          "ledger_score": 32.0,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.5556,
+          "bpm_err_pct": 30.21,
+          "duration_s": 216.96,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262821",
+          "seed": 20262821,
+          "ledger_score": 52.847,
+          "top1_key": "C_major",
+          "target_key_r": 0.254,
+          "bpm_err_pct": 2.13,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_03_akkadian_gilgamesh_siduri.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:47:58Z",
+      "song_id": "w28_04_egyptian_harpers_song_intef",
+      "title": "The Harper's Song of Pharaoh Intef (Middle Egyptian, c. 1500 BCE)",
+      "era": "Middle / New Kingdom Ancient Egyptian (Papyrus Harris 500)",
+      "target_key": "Am",
+      "target_bpm": 74,
+      "atomic_instruments": [
+        {
+          "name": "Egyptian arched benet harp",
+          "exciter": "plucked_string",
+          "material": "gut_on_sycamore_shell",
+          "role": "lead_arpeggio"
+        },
+        {
+          "name": "mat oblique reed flute",
+          "exciter": "air_jet_flute",
+          "material": "nile_reed_tube",
+          "role": "lyrical_breath"
+        },
+        {
+          "name": "bronze sistrum & frame drum",
+          "exciter": "struck_idiophone",
+          "material": "bronze_discs_and_skin",
+          "role": "shimmer_pulse"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed1_20262832",
+      "winner_seed": 20262832,
+      "winner_score": 52.246,
+      "winner_duration_s": 139.2,
+      "winner_mp3_file": "w28_04_egyptian_harpers_song_intef_seed1_20262832.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed1_20262832",
+          "seed": 20262832,
+          "ledger_score": 52.246,
+          "top1_key": "C_minor",
+          "target_key_r": 0.1984,
+          "bpm_err_pct": 6.16,
+          "duration_s": 139.2,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262831",
+          "seed": 20262831,
+          "ledger_score": 47.715,
+          "top1_key": "C_minor",
+          "target_key_r": 0.1683,
+          "bpm_err_pct": 3.42,
+          "duration_s": 204.92,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262833",
+          "seed": 20262833,
+          "ledger_score": 34.099,
+          "top1_key": "C_minor",
+          "target_key_r": 0.1399,
+          "bpm_err_pct": 29.93,
+          "duration_s": 202.28,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_04_egyptian_harpers_song_intef.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:40:55Z",
+      "song_id": "w28_05_middle_english_sumer_is_icumen_in",
+      "title": "Sumer Is Icumen In & Worldes Blis (Early Middle English, c. 1260 CE)",
+      "era": "Early Middle English (Reading Abbey Harley MS 978 & Digby MS 86)",
+      "target_key": "F",
+      "target_bpm": 92,
+      "atomic_instruments": [
+        {
+          "name": "medieval wooden vielle",
+          "exciter": "bowed_string",
+          "material": "horsehair_on_gut_maple",
+          "role": "drone_and_melody"
+        },
+        {
+          "name": "wooden tabor pipe / recorder",
+          "exciter": "air_jet_flute",
+          "material": "boxwood_fipple",
+          "role": "bright_canon"
+        },
+        {
+          "name": "medieval harp & tabor drum",
+          "exciter": "plucked_and_struck",
+          "material": "gut_wood_and_calfskin",
+          "role": "dance_rhythm"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed1_20262842",
+      "winner_seed": 20262842,
+      "winner_score": 70.184,
+      "winner_duration_s": 124.96,
+      "winner_mp3_file": "w28_05_middle_english_sumer_is_icumen_in_seed1_20262842.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed1_20262842",
+          "seed": 20262842,
+          "ledger_score": 70.184,
+          "top1_key": "D_minor",
+          "target_key_r": 0.2909,
+          "bpm_err_pct": 7.26,
+          "duration_s": 124.96,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262843",
+          "seed": 20262843,
+          "ledger_score": 61.538,
+          "top1_key": "D_minor",
+          "target_key_r": 0.4333,
+          "bpm_err_pct": 32.07,
+          "duration_s": 132.48,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262841",
+          "seed": 20262841,
+          "ledger_score": 61.271,
+          "top1_key": "D_minor",
+          "target_key_r": 0.4217,
+          "bpm_err_pct": 29.72,
+          "duration_s": 145.76,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_05_middle_english_sumer_is_icumen_in.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:50:55Z",
+      "song_id": "w28_06_sumerian_enheduanna_inanna",
+      "title": "Enheduanna's Exaltation of Inanna: Nin-me-shara (Sumerian, c. 2285 BCE)",
+      "era": "Old Akkadian / Neo-Sumerian Ur (Oldest Named Author in Human History)",
+      "target_key": "Cm",
+      "target_bpm": 70,
+      "atomic_instruments": [
+        {
+          "name": "Ur golden bull-headed lyre",
+          "exciter": "plucked_string",
+          "material": "gut_on_cedar_gold_leaf",
+          "role": "ceremonial_chord"
+        },
+        {
+          "name": "Sumerian balag & tigi drums",
+          "exciter": "struck_membrane",
+          "material": "oxhide_frame_and_hourglass",
+          "role": "processional_thunder"
+        },
+        {
+          "name": "Sumerian reed pipe",
+          "exciter": "double_reed",
+          "material": "marsh_reed_tube",
+          "role": "sacred_call"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed1_20262852",
+      "winner_seed": 20262852,
+      "winner_score": 41.458,
+      "winner_duration_s": 189.12,
+      "winner_mp3_file": "w28_06_sumerian_enheduanna_inanna_seed1_20262852.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed1_20262852",
+          "seed": 20262852,
+          "ledger_score": 41.458,
+          "top1_key": "Eb_minor",
+          "target_key_r": 0.2605,
+          "bpm_err_pct": 33.03,
+          "duration_s": 189.12,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262851",
+          "seed": 20262851,
+          "ledger_score": 35.548,
+          "top1_key": "D_minor",
+          "target_key_r": 0.0741,
+          "bpm_err_pct": 13.99,
+          "duration_s": 202.52,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262853",
+          "seed": 20262853,
+          "ledger_score": 36.453,
+          "top1_key": "Eb_minor",
+          "target_key_r": 0.2867,
+          "bpm_err_pct": 24.59,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_06_sumerian_enheduanna_inanna.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v1",
+      "created_utc": "2026-12-18T19:51:51Z",
+      "song_id": "w28_07_finnic_kalevala_runo1_kantele",
+      "title": "Kalevala Runo 1: Vainamoinen's Runosong (Archaic Finnic / Karelian)",
+      "era": "Archaic Finnic / Karelian Oral Runolaulu Tradition (Trochaic Tetrameter)",
+      "target_key": "Dm",
+      "target_bpm": 80,
+      "atomic_instruments": [
+        {
+          "name": "5-string carved spruce kantele",
+          "exciter": "plucked_string",
+          "material": "bronze_and_horsehair_on_spruce",
+          "role": "hypnotic_ostinato"
+        },
+        {
+          "name": "birchbark tuohitorvi horn",
+          "exciter": "lip_reed",
+          "material": "coiled_birchbark_cone",
+          "role": "nordic_call"
+        },
+        {
+          "name": "wooden frame hand pulse",
+          "exciter": "struck_membrane",
+          "material": "reindeer_skin_on_birch",
+          "role": "subtle_cadence"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed1_20262862",
+      "winner_seed": 20262862,
+      "winner_score": 45.056,
+      "winner_duration_s": 193.36,
+      "winner_mp3_file": "w28_07_finnic_kalevala_runo1_kantele_seed1_20262862.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed1_20262862",
+          "seed": 20262862,
+          "ledger_score": 45.056,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.3009,
+          "bpm_err_pct": 6.25,
+          "duration_s": 193.36,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed2_20262863",
+          "seed": 20262863,
+          "ledger_score": 45.056,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.2922,
+          "bpm_err_pct": 6.25,
+          "duration_s": 206.28,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20262861",
+          "seed": 20262861,
+          "ledger_score": 86.736,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8583,
+          "bpm_err_pct": 6.54,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_07_finnic_kalevala_runo1_kantele.mp3"
+    }
+  ]
+}
