@@ -1,8 +1,8 @@
 {
-  "schema_version": "track28_ancient_world_archive_w1w2_v2",
+  "schema_version": "track28_ancient_world_archive_w1w2w3_v3",
   "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
   "license": "CC BY-NC 4.0 (attributing m-a-p/YuE2-3B and m-a-p/YuE2-Vae)",
-  "n_songs": 13,
+  "n_songs": 20,
   "songs": [
     {
       "schema_version": "track28_ancient_world_soak_v1",
@@ -939,6 +939,510 @@
         }
       ],
       "mp3_rel": "mp3/w28_13_medieval_latin_carmina_burana_codex.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:20:29Z",
+      "song_id": "w28_14_classical_geez_ethiopian_qene_begena",
+      "title": "Classical Ge'ez Qene & Zema Praise Hymn (Ethiopian Aksumite-Solomonic, c. 1300 CE)",
+      "era": "Classical Ethiopic / Ge'ez Liturgical & Meditative Qene Tradition (Yared & Lalibela)",
+      "target_key": "Dm",
+      "target_bpm": 68,
+      "atomic_instruments": [
+        {
+          "name": "10-string Ethiopian begena box lyre",
+          "exciter": "plucked_buzzing_bridge",
+          "material": "gut_strings_leather_shim_on_cedar",
+          "role": "meditative_drone_ostinato"
+        },
+        {
+          "name": "bamboo washint end-blown flute",
+          "exciter": "air_jet_flute",
+          "material": "highland_bamboo_4_holes",
+          "role": "pentatonic_tizita_breath"
+        },
+        {
+          "name": "kebero double-headed drum & tsenatsil sistrum",
+          "exciter": "struck_membrane_and_idiophone",
+          "material": "wood_oxhide_and_brass_discs",
+          "role": "solemn_procession"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263003",
+      "winner_seed": 20263003,
+      "winner_score": 45.495,
+      "winner_duration_s": 189.12,
+      "winner_mp3_file": "w28_14_classical_geez_ethiopian_qene_begena_seed2_20263003.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263003",
+          "seed": 20263003,
+          "ledger_score": 45.495,
+          "top1_key": "Bb_minor",
+          "target_key_r": -0.2523,
+          "bpm_err_pct": 8.13,
+          "duration_s": 189.12,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263002",
+          "seed": 20263002,
+          "ledger_score": 42.964,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.3689,
+          "bpm_err_pct": 8.13,
+          "duration_s": 218.32,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263001",
+          "seed": 20263001,
+          "ledger_score": 36.538,
+          "top1_key": "C_major",
+          "target_key_r": 0.2101,
+          "bpm_err_pct": 25.47,
+          "duration_s": 211.84,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_14_classical_geez_ethiopian_qene_begena.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:20:09Z",
+      "song_id": "w28_15_classical_swahili_al_inkishafi",
+      "title": "Al-Inkishafi: Soul's Awakening (Classical Swahili Kingozi, Lamu c. 1800 CE)",
+      "era": "Classical Northern Swahili / Kingozi Utendi Poetry (Sayyid Abdallah bin Ali, Pate & Lamu)",
+      "target_key": "Em",
+      "target_bpm": 76,
+      "atomic_instruments": [
+        {
+          "name": "East African coastal udi lute",
+          "exciter": "plucked_string",
+          "material": "mango_wood_nylon_gut",
+          "role": "taarab_poetic_flow"
+        },
+        {
+          "name": "Swahili nzumari double-reed oboe",
+          "exciter": "double_reed",
+          "material": "palm_leaf_reed_hardwood_cone",
+          "role": "coastal_melodic_call"
+        },
+        {
+          "name": "msondo hand drum & siwa ceremonial horn",
+          "exciter": "struck_and_lip_reed",
+          "material": "carved_wood_goatskin_and_horn",
+          "role": "utendi_stanza_cadence"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263013",
+      "winner_seed": 20263013,
+      "winner_score": 98.538,
+      "winner_duration_s": 175.68,
+      "winner_mp3_file": "w28_15_classical_swahili_al_inkishafi_seed2_20263013.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263013",
+          "seed": 20263013,
+          "ledger_score": 98.538,
+          "top1_key": "E_minor",
+          "target_key_r": 0.8836,
+          "bpm_err_pct": 1.32,
+          "duration_s": 175.68,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263011",
+          "seed": 20263011,
+          "ledger_score": 35.126,
+          "top1_key": "G_minor",
+          "target_key_r": 0.0084,
+          "bpm_err_pct": 27.43,
+          "duration_s": 187.76,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263012",
+          "seed": 20263012,
+          "ledger_score": 49.745,
+          "top1_key": "D_major",
+          "target_key_r": 0.1472,
+          "bpm_err_pct": 1.32,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_15_classical_swahili_al_inkishafi.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:22:00Z",
+      "song_id": "w28_16_old_mongolian_secret_history_morin_khuur",
+      "title": "Secret History of the Mongols: Burkhan Khaldun Song (Middle Mongolian, c. 1240 CE)",
+      "era": "Middle Mongolian Epic Chronicle (Monggol-un Niguca Tobciyan, Onon River Steppe)",
+      "target_key": "Dm",
+      "target_bpm": 72,
+      "atomic_instruments": [
+        {
+          "name": "2-string bowed morin khuur horsehead fiddle",
+          "exciter": "bowed_string",
+          "material": "horsehair_bow_on_horsehair_strings_spruce",
+          "role": "steppe_gallop_and_lament"
+        },
+        {
+          "name": "wooden tsuur end-blown steppe pipe",
+          "exciter": "air_jet_flute",
+          "material": "hollowed_larch_tube",
+          "role": "wind_overtone"
+        },
+        {
+          "name": "2-string plucked tovshuur lute & frame drum",
+          "exciter": "plucked_and_struck",
+          "material": "carved_larch_gut_and_hide",
+          "role": "epic_pulse"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263023",
+      "winner_seed": 20263023,
+      "winner_score": 53.176,
+      "winner_duration_s": 198.88,
+      "winner_mp3_file": "w28_16_old_mongolian_secret_history_morin_khuur_seed2_20263023.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263023",
+          "seed": 20263023,
+          "ledger_score": 53.176,
+          "top1_key": "E_major",
+          "target_key_r": 0.0907,
+          "bpm_err_pct": 0.17,
+          "duration_s": 198.88,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263021",
+          "seed": 20263021,
+          "ledger_score": 48.815,
+          "top1_key": "Eb_major",
+          "target_key_r": -0.2747,
+          "bpm_err_pct": 0.17,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263022",
+          "seed": 20263022,
+          "ledger_score": 47.071,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.4367,
+          "bpm_err_pct": 1.74,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_16_old_mongolian_secret_history_morin_khuur.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:13:38Z",
+      "song_id": "w28_17_old_tibetan_milarepa_songs",
+      "title": "Songs of Jetsun Milarepa: Song of the Snow Mountains (Classical Tibetan, c. 1100 CE)",
+      "era": "Classical Tibetan Spiritual Doha / Mgur Song (Milarepa, Lapchi & Mount Kailash)",
+      "target_key": "Cm",
+      "target_bpm": 66,
+      "atomic_instruments": [
+        {
+          "name": "6-string Himalayan dramyin lute",
+          "exciter": "plucked_string",
+          "material": "carved_pine_skin_belly",
+          "role": "mountain_melody"
+        },
+        {
+          "name": "Tibetan gyaling double-reed shawm",
+          "exciter": "double_reed",
+          "material": "hardwood_brass_bell_cane_reed",
+          "role": "highland_call"
+        },
+        {
+          "name": "long brass dungchen horn & damaru hand drum",
+          "exciter": "lip_reed_and_struck",
+          "material": "hammered_copper_brass_and_wood_skin",
+          "role": "deep_mountain_drone"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263033",
+      "winner_seed": 20263033,
+      "winner_score": 92.188,
+      "winner_duration_s": 147.6,
+      "winner_mp3_file": "w28_17_old_tibetan_milarepa_songs_seed2_20263033.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263033",
+          "seed": 20263033,
+          "ledger_score": 92.188,
+          "top1_key": "Eb_major",
+          "target_key_r": 0.6935,
+          "bpm_err_pct": 0.32,
+          "duration_s": 147.6,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263031",
+          "seed": 20263031,
+          "ledger_score": 87.417,
+          "top1_key": "Eb_major",
+          "target_key_r": 0.7224,
+          "bpm_err_pct": 5.21,
+          "duration_s": 142.6,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263032",
+          "seed": 20263032,
+          "ledger_score": 72.0,
+          "top1_key": "Eb_major",
+          "target_key_r": 0.8022,
+          "bpm_err_pct": 28.97,
+          "duration_s": 200.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_17_old_tibetan_milarepa_songs.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:23:07Z",
+      "song_id": "w28_18_middle_georgian_rustaveli_panther_skin",
+      "title": "Shota Rustaveli: The Knight in the Panther's Skin Prologue (Middle Georgian, c. 1200 CE)",
+      "era": "Georgian Golden Age (Vepkhistqaosani, Shairi 16-Syllable Quatrains, Tamar's Court)",
+      "target_key": "Am",
+      "target_bpm": 80,
+      "atomic_instruments": [
+        {
+          "name": "3-string Georgian panduri lute",
+          "exciter": "plucked_string",
+          "material": "carved_mulberry_wood",
+          "role": "shairi_rhythmic_drive"
+        },
+        {
+          "name": "Georgian salamuri reed flute",
+          "exciter": "air_jet_flute",
+          "material": "apricot_wood_fipple_pipe",
+          "role": "caucasus_melody"
+        },
+        {
+          "name": "Georgian doli drum & modal male bass drone",
+          "exciter": "struck_membrane_and_vocal_drone",
+          "material": "walnut_shell_goatskin",
+          "role": "polyphonic_foundation"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263043",
+      "winner_seed": 20263043,
+      "winner_score": 43.877,
+      "winner_duration_s": 204.96,
+      "winner_mp3_file": "w28_18_middle_georgian_rustaveli_panther_skin_seed2_20263043.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263043",
+          "seed": 20263043,
+          "ledger_score": 43.877,
+          "top1_key": "D_minor",
+          "target_key_r": 0.3532,
+          "bpm_err_pct": 16.3,
+          "duration_s": 204.96,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263042",
+          "seed": 20263042,
+          "ledger_score": 43.014,
+          "top1_key": "Eb_minor",
+          "target_key_r": -0.6007,
+          "bpm_err_pct": 8.09,
+          "duration_s": 209.4,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263041",
+          "seed": 20263041,
+          "ledger_score": 48.708,
+          "top1_key": "Bb_minor",
+          "target_key_r": -0.575,
+          "bpm_err_pct": 0.26,
+          "duration_s": 224.0,
+          "abc_truncated": true,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_18_middle_georgian_rustaveli_panther_skin.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:15:24Z",
+      "song_id": "w28_19_galician_portuguese_cantigas_santa_maria",
+      "title": "Cantiga de Santa Maria #100: Santa Maria Strela do Dia (Galician-Portuguese, c. 1270 CE)",
+      "era": "Iberian Medieval Court of Alfonso X el Sabio (Surviving Mensural Notation, Toledo/Seville)",
+      "target_key": "Dm",
+      "target_bpm": 96,
+      "atomic_instruments": [
+        {
+          "name": "medieval Iberian bowed rabel / vielle",
+          "exciter": "bowed_string",
+          "material": "horsehair_on_gut_carved_wood",
+          "role": "cantiga_refrain"
+        },
+        {
+          "name": "wooden chirimia double-reed shawm",
+          "exciter": "double_reed",
+          "material": "boxwood_conical_cane_reed",
+          "role": "court_fanfare"
+        },
+        {
+          "name": "medieval citola lute & pandeiro frame drum",
+          "exciter": "plucked_and_struck",
+          "material": "gut_wood_and_skin_jingles",
+          "role": "iberian_dance_meter"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263053",
+      "winner_seed": 20263053,
+      "winner_score": 93.808,
+      "winner_duration_s": 152.0,
+      "winner_mp3_file": "w28_19_galician_portuguese_cantigas_santa_maria_seed2_20263053.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263053",
+          "seed": 20263053,
+          "ledger_score": 93.808,
+          "top1_key": "D_minor",
+          "target_key_r": 0.8488,
+          "bpm_err_pct": 5.57,
+          "duration_s": 152.0,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263052",
+          "seed": 20263052,
+          "ledger_score": 56.023,
+          "top1_key": "C_minor",
+          "target_key_r": 0.1992,
+          "bpm_err_pct": 2.79,
+          "duration_s": 164.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263051",
+          "seed": 20263051,
+          "ledger_score": 42.544,
+          "top1_key": "E_minor",
+          "target_key_r": -0.2442,
+          "bpm_err_pct": 8.51,
+          "duration_s": 197.24,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_19_galician_portuguese_cantigas_santa_maria.mp3"
+    },
+    {
+      "schema_version": "track28_ancient_world_soak_v3",
+      "created_utc": "2026-12-18T21:17:48Z",
+      "song_id": "w28_20_old_korean_hyangga_silla_gayageum",
+      "title": "Silla Hyangga Suite: Jemangaega & Cheoyongga (Old Korean, Samguk Yusa c. 750 to 879 CE)",
+      "era": "Unified Silla Kingdom Old/Middle Korean Lyric Poetry (Wolmyeong & Cheoyong, Gyeongju)",
+      "target_key": "Em",
+      "target_bpm": 70,
+      "atomic_instruments": [
+        {
+          "name": "12-string silk Korean gayageum zither",
+          "exciter": "plucked_string",
+          "material": "twisted_silk_on_paulownia_wood",
+          "role": "nonghyeon_vibrato_lead"
+        },
+        {
+          "name": "bamboo daegeum transverse flute with cheong membrane",
+          "exciter": "air_jet_plus_buzzing_membrane",
+          "material": "thick_bamboo_reed_membrane",
+          "role": "autumn_wind_sigh"
+        },
+        {
+          "name": "bamboo piri double-reed & janggu hourglass drum",
+          "exciter": "double_reed_and_struck",
+          "material": "bamboo_reed_and_paulownia_hide",
+          "role": "silla_court_breath"
+        }
+      ],
+      "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+      "winner_id": "seed2_20263063",
+      "winner_seed": 20263063,
+      "winner_score": 93.277,
+      "winner_duration_s": 163.16,
+      "winner_mp3_file": "w28_20_old_korean_hyangga_silla_gayageum_seed2_20263063.mp3",
+      "winner_clipped_samples": 0,
+      "all_candidates": [
+        {
+          "id": "seed2_20263063",
+          "seed": 20263063,
+          "ledger_score": 93.277,
+          "top1_key": "E_minor",
+          "target_key_r": 0.7178,
+          "bpm_err_pct": 4.34,
+          "duration_s": 163.16,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed1_20263062",
+          "seed": 20263062,
+          "ledger_score": 40.336,
+          "top1_key": "G_minor",
+          "target_key_r": 0.0817,
+          "bpm_err_pct": 11.6,
+          "duration_s": 200.8,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        },
+        {
+          "id": "seed0_20263061",
+          "seed": 20263061,
+          "ledger_score": 35.0,
+          "top1_key": "Bb_major",
+          "target_key_r": -0.5128,
+          "bpm_err_pct": 18.83,
+          "duration_s": 176.12,
+          "abc_truncated": false,
+          "clipped_samples": 0
+        }
+      ],
+      "mp3_rel": "mp3/w28_20_old_korean_hyangga_silla_gayageum.mp3"
     }
   ]
 }
