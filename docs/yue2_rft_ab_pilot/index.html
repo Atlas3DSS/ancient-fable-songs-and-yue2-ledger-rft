@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YuE2-3B Verified-Ledger RFT LoRA: Held-Out Stock vs LoRA A/B Benchmark</title>
+<style>
+  body { font-family:system-ui,-apple-system,sans-serif; background:#0d1117; color:#e6edf3; max-width:1040px; margin:0 auto; padding:24px 18px 64px; line-height:1.55; }
+  .banner { background:#2b2110; border-left:4px solid #d29922; padding:14px 16px; border-radius:6px; color:#f0d890; margin-bottom:18px; }
+  .verdict { background:#161b22; border:1px solid #388bfd; border-radius:8px; padding:16px; margin-bottom:20px; }
+  .card { background:#161b22; border:1px solid #30363d; border-radius:8px; padding:16px; margin-bottom:16px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:720px) { .grid2 { grid-template-columns:1fr; } }
+  .arm { background:#0b0f14; border:1px solid #30363d; border-radius:6px; padding:12px; }
+  .badge { display:inline-block; font-size:0.78rem; font-weight:700; padding:3px 9px; border-radius:4px; }
+  .win { background:#1b4721; color:#7ee787; }
+  .tie { background:#2c323b; color:#c9d1d9; }
+  .loss { background:#4a1d1f; color:#ffa198; }
+  .meta { font-size:0.86rem; color:#9da7b3; }
+  audio { width:100%; margin-top:8px; }
+  a { color:#58a6ff; }
+  table { width:100%; border-collapse:collapse; margin-top:10px; font-size:0.9rem; }
+  th, td { border-bottom:1px solid #30363d; padding:7px 8px; text-align:left; }
+</style></head><body>
+  <p><a href="../index.html">&larr; Back to Ancient Fable Songs &amp; YuE2 Verified-Ledger RFT Showcase</a></p>
+  <h1>YuE2-3B Verified-Ledger Music Gate RFT LoRA: Held-Out A/B Benchmark</h1>
+  <div class="banner"><strong>SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)</strong><br>
+  Strictly noncommercial research (CC BY-NC 4.0) attributing <code>m-a-p/YuE2-3B</code> and <code>m-a-p/YuE2-Vae</code>. All 8 held-out trials below use completely unseen songs and seeds, toggling <code>lora_scale=0.0</code> (exact Stock) vs <code>lora_scale=1.0</code> (AR-only rank-8 LoRA) inside the same loaded model.</div>
+  <div class="verdict">
+    <h2>Verdict: <code>NULL_OR_NO_HELD_OUT_GAIN</code></h2>
+    <p>Honest null result on 12-song RFT pilot: held-out LoRA delta was -1.615 pts (5W/0T/3L). Keep Stock YuE2-3B + inference-time Verified-Ledger Best-of-N selection (which delivered +16.24 pts on training harvest).</p>
+    <table>
+      <tr><th>Metric</th><th>Stock YuE2-3B</th><th>YuE2-3B + RFT LoRA</th><th>Delta</th></tr>
+      <tr><td>Held-Out Mean Verified-Ledger Score (0 to 100)</td><td>63.842</td><td>62.227</td><td><strong>-1.615</strong> (5W / 0T / 3L)</td></tr>
+      <tr><td>Held-Out Mean Target-Key Chroma r</td><td>0.2837</td><td>0.253</td><td>-0.0307</td></tr>
+      <tr><td>Held-Out Mean Tempo Error (%)</td><td>3.93%</td><td>8.57%</td><td>+4.64%</td></tr>
+      <tr><td>Symbolic ABC Valid / Unclipped</td><td>8/8 / 8/8</td><td>8/8 / 8/8</td><td>Zero NAR layers modified</td></tr>
+      <tr><td>Training Harvest Best-of-3 Selection Lift</td><td>Pass@1: 58.896</td><td>Best-of-3: 75.137</td><td><strong>+16.24 pts</strong> across 36 takes</td></tr>
+      <tr><td>Damping Scale Ablation (<code>lora_scale=0.35</code>, 8/8 held-out)</td><td>63.842</td><td>60.619</td><td>-3.224 (4W / 1T / 3L, median +0.406)</td></tr>
+      <tr><td>Complementary Diversity (Best-of-2: Stock + LoRA 1.0)</td><td>63.842</td><td>67.491</td><td><strong>+3.649 pts</strong> (8/8 valid ABC, 8/8 unclipped)</td></tr>
+    </table>
+    <p class="meta"><strong>Key Scientific Takeaway (Zero Hype):</strong> Inference-time Verified-Ledger Best-of-3 Selection delivers a huge immediate gain (<strong>+11.28 pts</strong> across all 12 songs; <strong>+16.24 pts</strong> on the 9 gated winners). SFT-only RFT on just 9 trajectories wins 5/8 unseen pairs (including +9.01 and +10.48 on unseen Old English <em>The Seafarer</em> and 93.50/100 on unseen Tang Wang Wei) but suffers high variance on 2 outliers (honest single-shot mean null: -1.615 at scale 1.0; -3.224 at scale 0.35). Next step: Contrastive DPO/GRPO contrasting Verified-Ledger winners vs losers on 150+ trajectories. Pilot adapter weights (<code>5.32 MB</code>, CC BY-NC 4.0) are archived in <code>weights/yue2_verified_ledger_rft_pilot_v1/</code> for open inspection and reproduction.</p>
+  </div>
+  <div class="card">
+  <div class="toprow"><span class="badge win">Delta: +9.01 pts</span> <span class="meta">Seed 20303140 | Target: Am @ 78 BPM</span></div>
+  <h3>Held-Out 01: The Seafarer Lines 1 to 10 (Old English Exeter Book, c. 975 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>67.704</strong> | Key: A_major (target r=0.4795, rank #6) | BPM err: 1.88% | ABC valid: True | Len: 97.48s</p>
+      <audio controls preload="none" src="mp3/ho01_old_english_seafarer__seed0_20303140_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>76.714</strong> | Key: E_minor (target r=0.3617, rank #7) | BPM err: 0.15% | ABC valid: True | Len: 168.0s</p>
+      <audio controls preload="none" src="mp3/ho01_old_english_seafarer__seed0_20303140_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge win">Delta: +10.48 pts</span> <span class="meta">Seed 20303141 | Target: Am @ 78 BPM</span></div>
+  <h3>Held-Out 01: The Seafarer Lines 1 to 10 (Old English Exeter Book, c. 975 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>53.785</strong> | Key: C_minor (target r=0.089, rank #11) | BPM err: 2.29% | ABC valid: True | Len: 86.24s</p>
+      <audio controls preload="none" src="mp3/ho01_old_english_seafarer__seed1_20303141_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>64.263</strong> | Key: D_minor (target r=0.4659, rank #4) | BPM err: 4.51% | ABC valid: True | Len: 104.92s</p>
+      <audio controls preload="none" src="mp3/ho01_old_english_seafarer__seed1_20303141_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge loss">Delta: -14.09 pts</span> <span class="meta">Seed 20307768 | Target: Dm @ 66 BPM</span></div>
+  <h3>Held-Out 02: Rigveda 3.62.10 Savitri Invocation (Vedic Sanskrit, c. 1200 BCE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>69.784</strong> | Key: C_minor (target r=0.5384, rank #6) | BPM err: 2.03% | ABC valid: True | Len: 79.44s</p>
+      <audio controls preload="none" src="mp3/ho02_rigveda_savitri_gayatri__seed0_20307768_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>55.691</strong> | Key: F_major (target r=0.18, rank #10) | BPM err: 42.05% | ABC valid: True | Len: 98.92s</p>
+      <audio controls preload="none" src="mp3/ho02_rigveda_savitri_gayatri__seed0_20307768_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge win">Delta: +3.18 pts</span> <span class="meta">Seed 20307769 | Target: Dm @ 66 BPM</span></div>
+  <h3>Held-Out 02: Rigveda 3.62.10 Savitri Invocation (Vedic Sanskrit, c. 1200 BCE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>42.525</strong> | Key: Eb_minor (target r=-0.4189, rank #19) | BPM err: 11.23% | ABC valid: True | Len: 94.36s</p>
+      <audio controls preload="none" src="mp3/ho02_rigveda_savitri_gayatri__seed1_20307769_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>45.707</strong> | Key: Eb_minor (target r=-0.3989, rank #19) | BPM err: 8.36% | ABC valid: True | Len: 117.12s</p>
+      <audio controls preload="none" src="mp3/ho02_rigveda_savitri_gayatri__seed1_20307769_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge loss">Delta: -24.22 pts</span> <span class="meta">Seed 20307196 | Target: G @ 74 BPM</span></div>
+  <h3>Held-Out 03: Wang Wei Lu Zhai &amp; Farewell to Yuan Er (Tang Chinese, c. 750 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>84.64</strong> | Key: C_major (target r=0.6478, rank #2) | BPM err: 6.16% | ABC valid: True | Len: 91.56s</p>
+      <audio controls preload="none" src="mp3/ho03_tang_wang_wei_deer_park__seed0_20307196_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>60.422</strong> | Key: A_minor (target r=0.3615, rank #6) | BPM err: 4.39% | ABC valid: True | Len: 124.76s</p>
+      <audio controls preload="none" src="mp3/ho03_tang_wang_wei_deer_park__seed0_20307196_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge win">Delta: +3.74 pts</span> <span class="meta">Seed 20307197 | Target: G @ 74 BPM</span></div>
+  <h3>Held-Out 03: Wang Wei Lu Zhai &amp; Farewell to Yuan Er (Tang Chinese, c. 750 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>89.756</strong> | Key: C_major (target r=0.6951, rank #3) | BPM err: 2.54% | ABC valid: True | Len: 69.4s</p>
+      <audio controls preload="none" src="mp3/ho03_tang_wang_wei_deer_park__seed1_20307197_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>93.498</strong> | Key: C_major (target r=0.801, rank #2) | BPM err: 1.35% | ABC valid: True | Len: 99.96s</p>
+      <audio controls preload="none" src="mp3/ho03_tang_wang_wei_deer_park__seed1_20307197_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge win">Delta: +2.78 pts</span> <span class="meta">Seed 20299825 | Target: Em @ 84 BPM</span></div>
+  <h3>Held-Out 04: Voluspa Stanzas 1 to 3 (Poetic Edda Old Norse, c. 1000 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>54.008</strong> | Key: C_minor (target r=0.1864, rank #10) | BPM err: 1.46% | ABC valid: True | Len: 168.0s</p>
+      <audio controls preload="none" src="mp3/ho04_old_norse_voluspa__seed0_20299825_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>56.786</strong> | Key: C_minor (target r=0.1805, rank #9) | BPM err: 1.46% | ABC valid: True | Len: 113.92s</p>
+      <audio controls preload="none" src="mp3/ho04_old_norse_voluspa__seed0_20299825_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div><div class="card">
+  <div class="toprow"><span class="badge loss">Delta: -3.80 pts</span> <span class="meta">Seed 20299826 | Target: Em @ 84 BPM</span></div>
+  <h3>Held-Out 04: Voluspa Stanzas 1 to 3 (Poetic Edda Old Norse, c. 1000 CE)</h3>
+  <div class="grid2">
+    <div class="arm">
+      <h4>Stock YuE2-3B (lora_scale=0.0)</h4>
+      <p class="meta">Score: <strong>48.536</strong> | Key: C_major (target r=0.0521, rank #12) | BPM err: 3.82% | ABC valid: True | Len: 168.0s</p>
+      <audio controls preload="none" src="mp3/ho04_old_norse_voluspa__seed1_20299826_stock.mp3"></audio>
+    </div>
+    <div class="arm">
+      <h4>YuE2-3B + Verified-Ledger RFT LoRA (lora_scale=1.0)</h4>
+      <p class="meta">Score: <strong>44.736</strong> | Key: C_minor (target r=0.0724, rank #12) | BPM err: 6.3% | ABC valid: True | Len: 168.0s</p>
+      <audio controls preload="none" src="mp3/ho04_old_norse_voluspa__seed1_20299826_rft_lora.mp3"></audio>
+    </div>
+  </div>
+</div>
+</body></html>

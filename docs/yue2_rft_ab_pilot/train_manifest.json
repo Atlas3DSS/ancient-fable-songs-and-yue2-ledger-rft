@@ -1,0 +1,911 @@
+{
+  "schema_version": "yue2_verified_ledger_rft_lora_train_v1",
+  "created_utc": "2026-12-18T12:42:53Z",
+  "license": "CC BY-NC 4.0 (Noncommercial derivative of m-a-p/YuE2-3B and m-a-p/YuE2-Vae)",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "harvest_summary": {
+    "total_candidates": 36,
+    "unique_train_songs": 12,
+    "selected_winners": 9,
+    "pass1_mean_ledger_score": 58.896,
+    "best_of_3_winner_mean_ledger_score": 75.137,
+    "selection_lift_pts": 16.241,
+    "selection_rows": [
+      {
+        "song_id": "tr01_old_english_caedmon",
+        "n_candidates": 3,
+        "winner_take_id": "tr01_old_english_caedmon__seed2_20302371",
+        "winner_score": 92.354,
+        "mean_candidate_score": 71.906,
+        "worst_score": 43.365,
+        "winner_key_match": "exact_top1",
+        "winner_target_r": 0.7834,
+        "winner_bpm_err_pct": 6.54,
+        "n_tokens": 3648
+      },
+      {
+        "song_id": "tr02_vedic_rigveda_surya",
+        "n_candidates": 3,
+        "winner_take_id": "tr02_vedic_rigveda_surya__seed1_20302848",
+        "winner_score": 60.036,
+        "mean_candidate_score": 50.651,
+        "worst_score": 42.707,
+        "winner_key_match": "other",
+        "winner_target_r": 0.4332,
+        "winner_bpm_err_pct": 7.2,
+        "n_tokens": 4000
+      },
+      {
+        "song_id": "tr03_middle_dutch_egidius",
+        "n_candidates": 3,
+        "winner_take_id": "tr03_middle_dutch_egidius__seed2_20304326",
+        "winner_score": 78.908,
+        "mean_candidate_score": 64.757,
+        "worst_score": 56.926,
+        "winner_key_match": "relative_or_dominant",
+        "winner_target_r": 0.4709,
+        "winner_bpm_err_pct": 3.15,
+        "n_tokens": 3744
+      },
+      {
+        "song_id": "tr04_tang_li_bai_moon",
+        "n_candidates": 3,
+        "winner_take_id": "tr04_tang_li_bai_moon__seed0_20296831",
+        "winner_score": 83.27,
+        "mean_candidate_score": 77.692,
+        "worst_score": 70.068,
+        "winner_key_match": "target_rank_3",
+        "winner_target_r": 0.5884,
+        "winner_bpm_err_pct": 6.16,
+        "n_tokens": 3079
+      },
+      {
+        "song_id": "tr05_old_norse_havamal",
+        "n_candidates": 3,
+        "winner_take_id": "tr05_old_norse_havamal__seed1_20299074",
+        "winner_score": 53.974,
+        "mean_candidate_score": 47.91,
+        "worst_score": 43.105,
+        "winner_key_match": "other",
+        "winner_target_r": 0.04,
+        "winner_bpm_err_pct": 1.46,
+        "n_tokens": 3681
+      },
+      {
+        "song_id": "tr06_old_irish_suibhne",
+        "n_candidates": 3,
+        "winner_take_id": "tr06_old_irish_suibhne__seed0_20299194",
+        "winner_score": 69.27,
+        "mean_candidate_score": 59.524,
+        "worst_score": 54.473,
+        "winner_key_match": "other",
+        "winner_target_r": 0.4702,
+        "winner_bpm_err_pct": 0.15,
+        "n_tokens": 2663
+      },
+      {
+        "song_id": "tr07_old_occitan_bernat",
+        "n_candidates": 3,
+        "winner_take_id": "tr07_old_occitan_bernat__seed2_20300773",
+        "winner_score": 71.861,
+        "mean_candidate_score": 65.325,
+        "worst_score": 61.675,
+        "winner_key_match": "target_rank_2",
+        "winner_target_r": 0.664,
+        "winner_bpm_err_pct": 21.61,
+        "n_tokens": 2691
+      },
+      {
+        "song_id": "tr08_sangam_tamil_kuruntokai",
+        "n_candidates": 3,
+        "winner_take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565",
+        "winner_score": 60.683,
+        "mean_candidate_score": 54.719,
+        "worst_score": 50.37,
+        "winner_key_match": "other",
+        "winner_target_r": 0.3022,
+        "winner_bpm_err_pct": 2.13,
+        "n_tokens": 4589
+      },
+      {
+        "song_id": "tr09_old_javanese_kakawin",
+        "n_candidates": 3,
+        "winner_take_id": "tr09_old_javanese_kakawin__seed1_20304344",
+        "winner_score": 80.65,
+        "mean_candidate_score": 53.969,
+        "worst_score": 32.0,
+        "winner_key_match": "relative_or_dominant",
+        "winner_target_r": 0.5845,
+        "winner_bpm_err_pct": 3.94,
+        "n_tokens": 3918
+      },
+      {
+        "song_id": "tr10_old_slavonic_proglas",
+        "n_candidates": 3,
+        "winner_take_id": "tr10_old_slavonic_proglas__seed2_20304921",
+        "winner_score": 54.788,
+        "mean_candidate_score": 42.664,
+        "worst_score": 36.439,
+        "winner_key_match": "other",
+        "winner_target_r": 0.1427,
+        "winner_bpm_err_pct": 2.12,
+        "n_tokens": 3155
+      },
+      {
+        "song_id": "tr11_classical_persian_rudaki",
+        "n_candidates": 3,
+        "winner_take_id": "tr11_classical_persian_rudaki__seed0_20311451",
+        "winner_score": 57.17,
+        "mean_candidate_score": 54.116,
+        "worst_score": 51.526,
+        "winner_key_match": "other",
+        "winner_target_r": 0.2385,
+        "winner_bpm_err_pct": 3.1,
+        "n_tokens": 4273
+      },
+      {
+        "song_id": "tr12_homeric_greek_odyssey",
+        "n_candidates": 3,
+        "winner_take_id": "tr12_homeric_greek_odyssey__seed0_20306640",
+        "winner_score": 79.2,
+        "mean_candidate_score": 63.519,
+        "worst_score": 48.524,
+        "winner_key_match": "target_rank_3",
+        "winner_target_r": 0.4651,
+        "winner_bpm_err_pct": 7.26,
+        "n_tokens": 3452
+      }
+    ]
+  },
+  "lora_config": {
+    "rank": 8,
+    "alpha": 16.0,
+    "dropout": 0.05,
+    "layers": "16..27",
+    "target_projections": [
+      "q_proj",
+      "v_proj",
+      "o_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "nar_touched": false,
+    "lm_head_touched": false,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "abc_loss_weight": 2.0,
+    "epochs_configured": 10,
+    "opt_steps_completed": 90,
+    "early_stopped_loss_floor": false
+  },
+  "lora_artifact": {
+    "path": "/mnt/storage16tb/ancient_voice_log/yue2_ledger_rft_v1/train/yue2_verified_ledger_rft_lora.safetensors",
+    "n_tensors": 120,
+    "n_params": 2654208,
+    "bytes": 5321408,
+    "sha256": "a7695565f41711c0856598a59a0e029da03e9d48dc3b19a897c656fb3ef25f0f"
+  },
+  "loss_history": [
+    {
+      "epoch": 1,
+      "opt_step": 1,
+      "loss": 2.2843,
+      "grad_norm": 0.0332,
+      "lr": 2e-05,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 2,
+      "loss": 2.3512,
+      "grad_norm": 0.0353,
+      "lr": 4e-05,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 3,
+      "loss": 2.2782,
+      "grad_norm": 0.0416,
+      "lr": 6e-05,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 4,
+      "loss": 2.404,
+      "grad_norm": 0.0338,
+      "lr": 8e-05,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 5,
+      "loss": 2.0865,
+      "grad_norm": 0.0344,
+      "lr": 0.0001,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 6,
+      "loss": 2.6699,
+      "grad_norm": 0.0417,
+      "lr": 0.00012,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 7,
+      "loss": 2.3909,
+      "grad_norm": 0.0353,
+      "lr": 0.00014,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 8,
+      "loss": 2.2089,
+      "grad_norm": 0.0372,
+      "lr": 0.00016,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 1,
+      "opt_step": 9,
+      "loss": 2.2244,
+      "grad_norm": 0.0439,
+      "lr": 0.00018,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 10,
+      "loss": 2.2741,
+      "grad_norm": 0.0512,
+      "lr": 0.0002,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 11,
+      "loss": 2.2228,
+      "grad_norm": 0.0492,
+      "lr": 0.00022,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 12,
+      "loss": 2.3986,
+      "grad_norm": 0.0438,
+      "lr": 0.00024,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 13,
+      "loss": 2.2774,
+      "grad_norm": 0.0476,
+      "lr": 0.00026,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 14,
+      "loss": 2.0759,
+      "grad_norm": 0.0516,
+      "lr": 0.00028,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 15,
+      "loss": 2.3779,
+      "grad_norm": 0.0524,
+      "lr": 0.0003,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 16,
+      "loss": 2.1923,
+      "grad_norm": 0.058,
+      "lr": 0.0003,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 17,
+      "loss": 2.3293,
+      "grad_norm": 0.0653,
+      "lr": 0.0002999,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 2,
+      "opt_step": 18,
+      "loss": 2.6447,
+      "grad_norm": 0.0729,
+      "lr": 0.0002996,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 19,
+      "loss": 2.3179,
+      "grad_norm": 0.0743,
+      "lr": 0.0002991,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 20,
+      "loss": 2.634,
+      "grad_norm": 0.0824,
+      "lr": 0.0002983,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 21,
+      "loss": 2.1785,
+      "grad_norm": 0.1026,
+      "lr": 0.0002974,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 22,
+      "loss": 2.2193,
+      "grad_norm": 0.1077,
+      "lr": 0.0002962,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 23,
+      "loss": 2.3471,
+      "grad_norm": 0.0833,
+      "lr": 0.0002949,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 24,
+      "loss": 2.0405,
+      "grad_norm": 0.0977,
+      "lr": 0.0002933,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 25,
+      "loss": 2.1605,
+      "grad_norm": 0.105,
+      "lr": 0.0002916,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 26,
+      "loss": 2.2354,
+      "grad_norm": 0.1006,
+      "lr": 0.0002896,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 3,
+      "opt_step": 27,
+      "loss": 2.3633,
+      "grad_norm": 0.1109,
+      "lr": 0.0002875,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 28,
+      "loss": 2.2697,
+      "grad_norm": 0.1164,
+      "lr": 0.0002852,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 29,
+      "loss": 2.3523,
+      "grad_norm": 0.1106,
+      "lr": 0.0002826,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 30,
+      "loss": 2.1333,
+      "grad_norm": 0.1387,
+      "lr": 0.00028,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 31,
+      "loss": 2.1716,
+      "grad_norm": 0.1535,
+      "lr": 0.0002771,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 32,
+      "loss": 2.3137,
+      "grad_norm": 0.1107,
+      "lr": 0.000274,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 33,
+      "loss": 2.2078,
+      "grad_norm": 0.1181,
+      "lr": 0.0002708,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 34,
+      "loss": 2.1233,
+      "grad_norm": 0.126,
+      "lr": 0.0002675,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 35,
+      "loss": 2.561,
+      "grad_norm": 0.147,
+      "lr": 0.000264,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 4,
+      "opt_step": 36,
+      "loss": 2.0057,
+      "grad_norm": 0.1201,
+      "lr": 0.0002603,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 37,
+      "loss": 2.0902,
+      "grad_norm": 0.1614,
+      "lr": 0.0002565,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 38,
+      "loss": 2.1829,
+      "grad_norm": 0.1299,
+      "lr": 0.0002526,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 39,
+      "loss": 2.2208,
+      "grad_norm": 0.1495,
+      "lr": 0.0002485,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 40,
+      "loss": 2.1195,
+      "grad_norm": 0.1868,
+      "lr": 0.0002443,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 41,
+      "loss": 2.525,
+      "grad_norm": 0.1631,
+      "lr": 0.00024,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 42,
+      "loss": 1.982,
+      "grad_norm": 0.1349,
+      "lr": 0.0002356,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 43,
+      "loss": 2.2956,
+      "grad_norm": 0.1423,
+      "lr": 0.0002311,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 44,
+      "loss": 2.273,
+      "grad_norm": 0.1408,
+      "lr": 0.0002265,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 5,
+      "opt_step": 45,
+      "loss": 2.0831,
+      "grad_norm": 0.1648,
+      "lr": 0.0002218,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 46,
+      "loss": 2.185,
+      "grad_norm": 0.1734,
+      "lr": 0.0002171,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 47,
+      "loss": 2.1411,
+      "grad_norm": 0.1573,
+      "lr": 0.0002123,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 48,
+      "loss": 2.2754,
+      "grad_norm": 0.1531,
+      "lr": 0.0002074,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 49,
+      "loss": 2.062,
+      "grad_norm": 0.1753,
+      "lr": 0.0002025,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 50,
+      "loss": 2.0551,
+      "grad_norm": 0.2285,
+      "lr": 0.0001975,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 51,
+      "loss": 2.4643,
+      "grad_norm": 0.201,
+      "lr": 0.0001925,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 52,
+      "loss": 2.0159,
+      "grad_norm": 0.2212,
+      "lr": 0.0001875,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 53,
+      "loss": 2.2417,
+      "grad_norm": 0.17,
+      "lr": 0.0001825,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 6,
+      "opt_step": 54,
+      "loss": 1.938,
+      "grad_norm": 0.168,
+      "lr": 0.0001775,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 55,
+      "loss": 2.4359,
+      "grad_norm": 0.2151,
+      "lr": 0.0001725,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 56,
+      "loss": 2.227,
+      "grad_norm": 0.175,
+      "lr": 0.0001675,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 57,
+      "loss": 2.1035,
+      "grad_norm": 0.1956,
+      "lr": 0.0001625,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 58,
+      "loss": 1.9803,
+      "grad_norm": 0.2424,
+      "lr": 0.0001575,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 59,
+      "loss": 2.131,
+      "grad_norm": 0.2271,
+      "lr": 0.0001526,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 60,
+      "loss": 1.9174,
+      "grad_norm": 0.1826,
+      "lr": 0.0001477,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 61,
+      "loss": 2.2311,
+      "grad_norm": 0.1919,
+      "lr": 0.0001429,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 62,
+      "loss": 2.0073,
+      "grad_norm": 0.2189,
+      "lr": 0.0001382,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 7,
+      "opt_step": 63,
+      "loss": 1.9904,
+      "grad_norm": 0.2911,
+      "lr": 0.0001335,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 64,
+      "loss": 1.94,
+      "grad_norm": 0.2516,
+      "lr": 0.0001289,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 65,
+      "loss": 2.1051,
+      "grad_norm": 0.2397,
+      "lr": 0.0001244,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 66,
+      "loss": 1.9905,
+      "grad_norm": 0.2286,
+      "lr": 0.00012,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 67,
+      "loss": 2.3702,
+      "grad_norm": 0.2574,
+      "lr": 0.0001157,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 68,
+      "loss": 2.1824,
+      "grad_norm": 0.2091,
+      "lr": 0.0001115,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 69,
+      "loss": 1.9575,
+      "grad_norm": 0.3087,
+      "lr": 0.0001074,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 70,
+      "loss": 1.8863,
+      "grad_norm": 0.2055,
+      "lr": 0.0001035,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 71,
+      "loss": 2.0705,
+      "grad_norm": 0.2448,
+      "lr": 9.97e-05,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 8,
+      "opt_step": 72,
+      "loss": 2.2049,
+      "grad_norm": 0.222,
+      "lr": 9.6e-05,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 73,
+      "loss": 2.3423,
+      "grad_norm": 0.2757,
+      "lr": 9.25e-05,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 74,
+      "loss": 1.9282,
+      "grad_norm": 0.3177,
+      "lr": 8.92e-05,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 75,
+      "loss": 2.1962,
+      "grad_norm": 0.2265,
+      "lr": 8.6e-05,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 76,
+      "loss": 2.0578,
+      "grad_norm": 0.2561,
+      "lr": 8.29e-05,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 77,
+      "loss": 1.955,
+      "grad_norm": 0.2547,
+      "lr": 8e-05,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 78,
+      "loss": 2.1598,
+      "grad_norm": 0.2313,
+      "lr": 7.74e-05,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 79,
+      "loss": 1.8872,
+      "grad_norm": 0.3063,
+      "lr": 7.48e-05,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 80,
+      "loss": 2.0637,
+      "grad_norm": 0.2842,
+      "lr": 7.25e-05,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 9,
+      "opt_step": 81,
+      "loss": 1.8649,
+      "grad_norm": 0.2278,
+      "lr": 7.04e-05,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 82,
+      "loss": 1.8627,
+      "grad_norm": 0.2285,
+      "lr": 6.84e-05,
+      "take_id": "tr08_sangam_tamil_kuruntokai__seed2_20310565"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 83,
+      "loss": 2.0382,
+      "grad_norm": 0.266,
+      "lr": 6.67e-05,
+      "take_id": "tr03_middle_dutch_egidius__seed2_20304326"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 84,
+      "loss": 2.174,
+      "grad_norm": 0.2362,
+      "lr": 6.51e-05,
+      "take_id": "tr02_vedic_rigveda_surya__seed1_20302848"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 85,
+      "loss": 1.8829,
+      "grad_norm": 0.3461,
+      "lr": 6.38e-05,
+      "take_id": "tr06_old_irish_suibhne__seed0_20299194"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 86,
+      "loss": 2.3039,
+      "grad_norm": 0.3078,
+      "lr": 6.26e-05,
+      "take_id": "tr04_tang_li_bai_moon__seed0_20296831"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 87,
+      "loss": 2.0491,
+      "grad_norm": 0.2968,
+      "lr": 6.17e-05,
+      "take_id": "tr12_homeric_greek_odyssey__seed0_20306640"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 88,
+      "loss": 1.9344,
+      "grad_norm": 0.279,
+      "lr": 6.09e-05,
+      "take_id": "tr01_old_english_caedmon__seed2_20302371"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 89,
+      "loss": 2.1428,
+      "grad_norm": 0.25,
+      "lr": 6.04e-05,
+      "take_id": "tr09_old_javanese_kakawin__seed1_20304344"
+    },
+    {
+      "epoch": 10,
+      "opt_step": 90,
+      "loss": 1.8601,
+      "grad_norm": 0.332,
+      "lr": 6.01e-05,
+      "take_id": "tr07_old_occitan_bernat__seed2_20300773"
+    }
+  ],
+  "elapsed_s": 334.73
+}
