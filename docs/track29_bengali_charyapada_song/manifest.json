@@ -1,0 +1,77 @@
+{
+  "schema_version": "track29_bengali_charyapada_lineage_v1",
+  "created_utc": "2026-12-18T20:21:03Z",
+  "title": "1,100 Years of Bengali Sacred Song: Old Bengali Charyapada (c. 900 CE), Jayadeva's Gita Govinda (c. 1170 CE), Chandi Path & Ramprasad Sen",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "atomic_instruments": [
+    {
+      "name": "tanpura",
+      "exciter": "plucked_string",
+      "material": "steel_on_gourd_bridge",
+      "role": "continuous_modal_drone"
+    },
+    {
+      "name": "Bengal esraj",
+      "exciter": "bowed_string",
+      "material": "horsehair_on_metal_sympathetic_strings",
+      "role": "lyrical_shadow"
+    },
+    {
+      "name": "terracotta khol & pakhawaj",
+      "exciter": "struck_membrane",
+      "material": "goatskin_on_clay_and_wood",
+      "role": "kirtan_and_dhrupad_tala"
+    },
+    {
+      "name": "bronze kartal",
+      "exciter": "struck_idiophone",
+      "material": "bell_bronze_discs",
+      "role": "ritual_shimmer"
+    }
+  ],
+  "winner_id": "seed1_20262902",
+  "winner_seed": 20262902,
+  "winner_score": 40.755,
+  "winner_duration_s": 215.88,
+  "winner_mp3_file": "bengali_charyapada_lineage_seed1_20262902.mp3",
+  "winner_wav_file": "bengali_charyapada_lineage_seed1_20262902.wav",
+  "all_candidates": [
+    {
+      "id": "seed1_20262902",
+      "seed": 20262902,
+      "ledger_score": 40.755,
+      "top1_key": "E_minor",
+      "top1_r": 0.6945,
+      "vocal_band_ratio": 0.3883,
+      "duration_s": 215.88,
+      "abc_truncated": false,
+      "clipped_samples": 0
+    },
+    {
+      "id": "seed2_20262903",
+      "seed": 20262903,
+      "ledger_score": 91.45,
+      "top1_key": "D_minor",
+      "top1_r": 0.8141,
+      "vocal_band_ratio": 0.5514,
+      "duration_s": 232.0,
+      "abc_truncated": true,
+      "clipped_samples": 0
+    },
+    {
+      "id": "seed0_20262901",
+      "seed": 20262901,
+      "ledger_score": 39.687,
+      "top1_key": "Eb_major",
+      "top1_r": 0.6859,
+      "vocal_band_ratio": 0.2812,
+      "duration_s": 232.0,
+      "abc_truncated": true,
+      "clipped_samples": 0
+    }
+  ],
+  "published_mp3_natural_end": "bengali_charyapada_natural_end.mp3",
+  "published_mp3_raga_91pt": "bengali_charyapada_raga_91pt.mp3",
+  "spoken_companion_url": "https://atlas3dss.github.io/ancient-script-and-voice-manifold-open-log/track29_old_bengali_charyapada/index.html",
+  "license": "CC BY-NC 4.0 (attributing m-a-p/YuE2-3B and m-a-p/YuE2-Vae)"
+}
