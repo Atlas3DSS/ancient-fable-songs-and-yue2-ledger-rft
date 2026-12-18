@@ -1,3 +1,18 @@
+---
+license: cc-by-nc-4.0
+tags:
+  - audio
+  - music
+  - ancient-languages
+  - historical-linguistics
+  - yue2
+  - lora
+  - beowulf
+  - vedic-sanskrit
+  - sangam-tamil
+pretty_name: Ancient Fable Songs, Vedic Hymns, Beowulf Cinema, and YuE2-3B Verified-Ledger RFT
+---
+
 # Ancient Fable Songs, Vedic Hymns, Beowulf Cinema, and YuE2-3B Verified-Ledger RFT
 
 **[Listen Live on GitHub Pages](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/)** | **[Full Uncompressed Masters & Weights on Hugging Face](https://huggingface.co/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft)** | **[Main Voice Manifold Open Logbook](https://atlas3dss.github.io/ancient-script-and-voice-manifold-open-log/)**
@@ -28,8 +43,9 @@
    - *Bhagavad Gita 2.47 to 2.48 & Kalidasa Meghaduta* Classical Sanskrit Suite (2:35)
    - **[Open Track 25 Vedic & Indian Classical Player](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/track25_vedic_indian_songs/index.html)**
 
-3. **Full *Beowulf* 4:05 MiniMax-H3 Historical Cinema Music Video**
-   22 story-matched `MiniMax-H3-Ref2VA` shots driven by the master 48 kHz stereo *Beowulf* track (`audio_denoise_mask=0.0`) with historically grounded 7th-century Anglo-Saxon visual canon (Sutton Hoo / Nowell Codex, zero horned helmets, identity-locked scop bard with 6-string oak lyre). Added directly to this repository and Hugging Face upon visual QA completion.
+3. **Full *Beowulf* 4:05 MiniMax-H3 Historical Cinema Music Video (LIVE, 22/22 Shots Visually Verified)**
+   22 story-matched `MiniMax-H3-Ref2VA` shots driven by the master 48 kHz stereo *Beowulf* track (`audio_denoise_mask=0.0`, `steps=16`, `res_multistep`) with historically grounded 7th-century Anglo-Saxon visual canon (Sutton Hoo / Nowell Codex, zero horned helmets, identity-locked scop bard with 6-string oak lyre, synchronized Old English and Modern English subtitles, permanent amber historical honesty banner).
+   - **[Watch Full 4:05 Beowulf Cinema Video (GitHub Pages)](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/beowulf_cinema/index.html)** | **[Download 1080p 24fps YouTube Master MP4 (310.08 MB, Hugging Face)](https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/masters/BEOWULF_Old_English_Ballad_Full_H3_1080p_YouTube.mp4)**
 
 4. **Path A: `YuE2-3B` Verified-Ledger Music Gate RFT LoRA Pilot (COMPLETE, 8/8 Held-Out Stock vs LoRA A/B)**
    Deterministic music-gate rejection sampling (24-key Krumhansl-Schmuckler chroma correlation, onset-autocorrelation tempo error, symbolic ABC score structure, vocal-band spectral presence, zero-clip dynamics) evaluated across a 36-take harvest (`12` ancient/Vedic/world songs x `3` seeds) and a compact AR-only regularized LoRA (`5.32 MB`, `rank=8, alpha=16.0`, top 12 AR layers `16..27`, zero NAR weights modified) tested on `8` strictly held-out unseen song trials (`ode_steps=28`, identical seeds):
@@ -46,6 +62,7 @@
 | Track 24 Full Ancient Fable Album | 7 | 1397.84 s (23:18) | 0 | -4.97 | `m-a-p/YuE2-3B` + `YuE2-Vae` (`ode_steps=28`) |
 | Track 25 Vedic & Sangam Classical | 5 | 1027.64 s (17:08) | 0 | -4.97 | `m-a-p/YuE2-3B` + `YuE2-Vae` (`ode_steps=28`) |
 | Path A Held-Out Stock vs RFT-LoRA A/B | 16 (8 pairs) | 1850.08 s | 0 | -4.97 | Stock `63.84` vs LoRA `62.23` (`5W/0T/3L`, Best-of-3 harvest `+11.28/+16.24`) |
+| Beowulf Full 4:05 H3 Cinema (22 Shots) | 1 (1080p + 720p) | 244.88 s (4:05) | 0 | -15 LUFS | `MiniMax-H3-Image` + `MiniMax-H3-Ref2VA` (`steps=16`, `res_multistep`, `020c3fad5210`) |
 
 - Every tracked file in this repository is pinned in [`SHA256SUMS.txt`](SHA256SUMS.txt) and verified via `sha256sum -c SHA256SUMS.txt`.
 - Upstream licenses and scholarly acknowledgements are documented in [`LICENSE`](LICENSE) and [`ACKNOWLEDGEMENTS.md`](ACKNOWLEDGEMENTS.md).

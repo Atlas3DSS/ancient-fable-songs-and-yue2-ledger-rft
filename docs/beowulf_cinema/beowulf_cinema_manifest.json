@@ -1,0 +1,14 @@
+{
+  "schema_version": "beowulf_full_h3_cinema_v1",
+  "created_utc": "2026-12-18T14:14:00Z",
+  "duration_s": 244.88,
+  "n_shots": 22,
+  "elapsed_s": 1472.53,
+  "youtube_1080p_mp4": "BEOWULF_Old_English_Ballad_Full_H3_1080p_YouTube.mp4",
+  "youtube_1080p_mb": 310.08,
+  "youtube_1080p_sha256": "020c3fad5210708f71f2874bf6e0f5f15e558f9fbf1e86554912013af61daf92",
+  "web_720p_mp4": "beowulf_old_english_ballad_web_720p.mp4",
+  "web_720p_mb": 58.85,
+  "thumbnail_png": "beowulf_youtube_thumbnail_1280x720.png",
+  "qa_sheet": "beowulf_final_1080p_qa_22x.png"
+}
