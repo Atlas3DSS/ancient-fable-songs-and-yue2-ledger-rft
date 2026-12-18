@@ -24,7 +24,7 @@
     "lora_unclipped": "8/8"
   },
   "lora_artifact": {
-    "path": "/mnt/storage16tb/ancient_voice_log/yue2_ledger_rft_v1/train/yue2_verified_ledger_rft_lora.safetensors",
+    "path": "weights/yue2_verified_ledger_rft_pilot_v1/yue2_verified_ledger_rft_lora.safetensors",
     "n_tensors": 120,
     "n_params": 2654208,
     "bytes": 5321408,
