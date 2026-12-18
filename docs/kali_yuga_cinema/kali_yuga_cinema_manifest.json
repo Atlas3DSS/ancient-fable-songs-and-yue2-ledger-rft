@@ -1,0 +1,14 @@
+{
+  "schema_version": "kali_yuga_full_h3_cinema_v1",
+  "created_utc": "2026-12-18T19:39:53Z",
+  "duration_s": 234.92,
+  "n_shots": 22,
+  "elapsed_s": 786.5,
+  "youtube_1080p_mp4": "KALI_YUGA_Classical_Sanskrit_Full_H3_1080p_YouTube.mp4",
+  "youtube_1080p_mb": 283.62,
+  "youtube_1080p_sha256": "1ce405c3310a58913afd8879fefc7c3793b87df1df01ea13f5572b80cb301d31",
+  "web_720p_mp4": "kali_yuga_classical_sanskrit_web_720p.mp4",
+  "web_720p_mb": 35.19,
+  "thumbnail_png": "kali_yuga_youtube_thumbnail_1280x720.png",
+  "qa_sheet": "kali_yuga_final_1080p_qa_22x.png"
+}
