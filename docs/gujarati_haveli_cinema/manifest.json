@@ -1,0 +1,17 @@
+{
+  "schema_version": "gujarati_haveli_cinema_public_v1",
+  "created_utc": "2026-12-18T21:36:31Z",
+  "title": "Gujarati & Kutchi Pushtimarg Evening Haveli Bhajan: Vakratunda, Madhurashtakam & Vaishnava Jana To (Full 3:59 H3 Cinema)",
+  "mandatory_label": "SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)",
+  "license": "CC BY-NC 4.0 (attributing m-a-p/YuE2-3B and m-a-p/YuE2-Vae)",
+  "duration_s": 239.24,
+  "n_shots": 21,
+  "web_720p_mp4": "gujarati_haveli_madhurashtakam_web_720p.mp4",
+  "web_720p_bytes": 33598818,
+  "web_720p_sha256": "dfa4cb8db72ccd252825d2da284c657f7c04a4fb58c9d7797c3f73867b81b770",
+  "youtube_1080p_mp4_hf": "https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/masters/GUJARATI_HAVELI_Madhurashtakam_Vaishnava_Jana_To_1080p_YouTube.mp4",
+  "youtube_1080p_sha256": "dff6e4f5ee6e6c2193687b60579bc0ae23f228b9748cd5abeaefce1eab799468",
+  "thumbnail_png": "gujarati_haveli_youtube_thumbnail_1280x720.png",
+  "verified_ledger_audio_score": 85.33,
+  "clipped_samples": 0
+}
