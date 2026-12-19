@@ -1,0 +1,107 @@
+{
+  "schema_version": "medieval_tavern_and_work_songs_suite_v1",
+  "created_utc": "2026-12-19T02:30:54Z",
+  "id": "work_07_west_african_farming_hoe_song_mandinka",
+  "title": "West African Communal Kafo Farming & Hoeing Work Song (Mandinka Call-and-Response, F Pentatonic 6/8)",
+  "era": "Documented West African Savannah Agricultural Work-Group Tradition (Mandinka Kafo Hoe Cadence)",
+  "mode_name": "F West African Pentatonic Communal Farming Polyrhythm (6/8 Bell + Hoe)",
+  "meter": "6/8",
+  "target_bpm": 144,
+  "winner_id": "seed2_20267703",
+  "winner_seed": 20267703,
+  "winner_score": 73.157,
+  "winner_gate": {
+    "demodernized_score": 73.157,
+    "exact_root_mode_cos": 0.9364,
+    "best_transposed_mode_cos": 0.9364,
+    "signature_interval_mass": 0.2802,
+    "max_ks_modern_minor_r": 0.692,
+    "off_12tet_cents": 16.08,
+    "spectral_flatness_noise": 0.00874,
+    "clipped_samples": 0,
+    "duration_s": 192.0
+  },
+  "winner_mp3_file": "work_07_west_african_farming_hoe_song_mandinka_seed2_20267703.mp3",
+  "winner_wav_file": "work_07_west_african_farming_hoe_song_mandinka_seed2_20267703.wav",
+  "winner_flac_file": "work_07_west_african_farming_hoe_song_mandinka.flac",
+  "all_candidates": [
+    {
+      "id": "seed2_20267703",
+      "seed": 20267703,
+      "wav_file": "work_07_west_african_farming_hoe_song_mandinka_seed2_20267703.wav",
+      "mp3_file": "work_07_west_african_farming_hoe_song_mandinka_seed2_20267703.mp3",
+      "audio_metrics": {
+        "duration_s": 192.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.54,
+        "wav_sha256": "3f55ec36336f1aa945d20a99ba91c46e77b2747e61492b5e4514e0bc3934142d",
+        "mp3_sha256": "7bae669b97c376ac4f9ae405ed394a469d68c19f6e9106d428cca5ef62f1b1da"
+      },
+      "gate": {
+        "demodernized_score": 73.157,
+        "exact_root_mode_cos": 0.9364,
+        "best_transposed_mode_cos": 0.9364,
+        "signature_interval_mass": 0.2802,
+        "max_ks_modern_minor_r": 0.692,
+        "off_12tet_cents": 16.08,
+        "spectral_flatness_noise": 0.00874,
+        "clipped_samples": 0,
+        "duration_s": 192.0
+      },
+      "elapsed_s": 403.27
+    },
+    {
+      "id": "seed0_20267701",
+      "seed": 20267701,
+      "wav_file": "work_07_west_african_farming_hoe_song_mandinka_seed0_20267701.wav",
+      "mp3_file": "work_07_west_african_farming_hoe_song_mandinka_seed0_20267701.mp3",
+      "audio_metrics": {
+        "duration_s": 166.96,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.7,
+        "wav_sha256": "06cb2dd56335800f8f2edd51871cf581287d8bc12c347e8c0bd3d34da1827389",
+        "mp3_sha256": "26d041aceeed70df2bbc2c90dd22be5b7e8b9cdc757e944dc89fd8638eeb176c"
+      },
+      "gate": {
+        "demodernized_score": 70.482,
+        "exact_root_mode_cos": 0.8968,
+        "best_transposed_mode_cos": 0.8968,
+        "signature_interval_mass": 0.2291,
+        "max_ks_modern_minor_r": 0.6399,
+        "off_12tet_cents": 18.66,
+        "spectral_flatness_noise": 0.02946,
+        "clipped_samples": 0,
+        "duration_s": 166.96
+      },
+      "elapsed_s": 335.83
+    },
+    {
+      "id": "seed1_20267702",
+      "seed": 20267702,
+      "wav_file": "work_07_west_african_farming_hoe_song_mandinka_seed1_20267702.wav",
+      "mp3_file": "work_07_west_african_farming_hoe_song_mandinka_seed1_20267702.mp3",
+      "audio_metrics": {
+        "duration_s": 114.8,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.97,
+        "wav_sha256": "f28a090a5585d4dc6f96ce91e68921df420d2cd608571711f9a1d5ccf3d8612e",
+        "mp3_sha256": "cf8c2497ddf394e0258c72987e83a4d7207f93b6c4f8d1054eaf923030fecbf7"
+      },
+      "gate": {
+        "demodernized_score": 70.429,
+        "exact_root_mode_cos": 0.9198,
+        "best_transposed_mode_cos": 0.9198,
+        "signature_interval_mass": 0.2314,
+        "max_ks_modern_minor_r": 0.6653,
+        "off_12tet_cents": 16.63,
+        "spectral_flatness_noise": 0.02265,
+        "clipped_samples": 0,
+        "duration_s": 114.8
+      },
+      "elapsed_s": 214.84
+    }
+  ]
+}

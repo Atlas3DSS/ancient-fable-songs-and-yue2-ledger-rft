@@ -1,0 +1,28 @@
+X:1
+T:An Cruiscin Lan and Preab san Ol Irish Gaelic Pub Jig D Mixolydian 6/8
+M:6/8
+L:1/32
+Q:3/8=84
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% uilleann pipes and bodhran
+V: Vocal
+z24|z24|D8^F4A8A4|B8A4G8^F4|E8C4E8G4|^F8E4D12|
+V: Ins
+D12A12|D12A12|D8^F4A12|G12D12|C8E4G12|D12A12|
+% cruiscin lan
+V: Vocal
+A8^F4A8B4|c8B4A8G4|^F8A4D8^F4|E8C4D12|A8B4c8d4|c8B4A8^F4|G8^F4E8C4|D12D12|
+V: Ins
+D12A12|C12G12|D12A12|C12D12|D12A12|C12A12|G12C12|D12A12|
+% preab san ol
+V: Vocal
+d8d4c8B4|A8^F4D8^F4|G8A4B8G4|A8^F4E8C4|d8c4B8A4|c8B4A8G4|^F8E4C8E4|D12D12|
+V: Ins
+d12A12|D12A12|G12D12|A12C12|d12A12|C12G12|D12C12|D12A12|
+% slainte finale
+V: Vocal
+A8^F4A8B4|c8d4c8A4|B8A4G8^F4|E8C4D12|D12A12|D24|
+V: Ins
+D12A12|C12A12|G12D12|C12D12|D12A12|D24|

@@ -1,0 +1,28 @@
+X:1
+T:In Taberna Quando Sumus Carmina Burana CB 196 G Mixolydian 6/8
+M:6/8
+L:1/32
+Q:3/8=82
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% bagpipe drone and table stomp
+V: Vocal
+z24|z24|G8A4B8c4|d8d4c8B4|A8G4F8A4|G12G12|
+V: Ins
+G12D12|G12D12|G8A4B8c4|d12G12|F8A4D12|G12D12|
+% in taberna
+V: Vocal
+G8B4d8d4|e8d4c8B4|c8B4A8G4|F8A4G12|G8A4B8c4|d8c4B8A4|F8G4A8F4|G12G12|
+V: Ins
+G12D12|G12D12|c12G12|F12D12|G12D12|d12G12|F12D12|G12D12|
+% bibit hera bibit herus
+V: Vocal
+d8d4d8B4|c8c4c8A4|B8B4B8G4|A8F4G12|d8e4d8B4|c8d4c8A4|B8A4F8A4|G12G12|
+V: Ins
+d12G12|c12F12|B12G12|F12D12|d12G12|c12F12|B12D12|G12D12|
+% sine lege
+V: Vocal
+G8B4d8e4|f8e4d8c4|B8c4d8B4|A8F4G12|G12D12|G24|
+V: Ins
+G12D12|F12G12|B12G12|F12D12|G12D12|G24|

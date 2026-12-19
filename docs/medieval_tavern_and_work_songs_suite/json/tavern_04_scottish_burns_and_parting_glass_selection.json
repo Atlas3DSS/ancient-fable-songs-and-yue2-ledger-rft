@@ -1,0 +1,107 @@
+{
+  "schema_version": "medieval_tavern_and_work_songs_suite_v1",
+  "created_utc": "2026-12-19T02:32:50Z",
+  "id": "tavern_04_scottish_burns_and_parting_glass",
+  "title": "Scottish Tavern & Farewell: Willie Brew'd a Peck o' Maut (1789) & The Parting Glass (1605, G Mixolydian 3/4)",
+  "era": "17th to 18th Century Scotland (NLS Adv. MS 19.3.4 c. 1605 & Robert Burns Scots Musical Museum 1789)",
+  "mode_name": "G Scots Mixolydian Bothy & Tavern Song (M3 + b7, 3/4)",
+  "meter": "3/4",
+  "target_bpm": 112,
+  "winner_id": "seed0_20267401",
+  "winner_seed": 20267401,
+  "winner_score": 69.84,
+  "winner_gate": {
+    "demodernized_score": 69.84,
+    "exact_root_mode_cos": 0.8933,
+    "best_transposed_mode_cos": 0.9211,
+    "signature_interval_mass": 0.1617,
+    "max_ks_modern_minor_r": 0.5627,
+    "off_12tet_cents": 15.23,
+    "spectral_flatness_noise": 0.01904,
+    "clipped_samples": 0,
+    "duration_s": 140.44
+  },
+  "winner_mp3_file": "tavern_04_scottish_burns_and_parting_glass_seed0_20267401.mp3",
+  "winner_wav_file": "tavern_04_scottish_burns_and_parting_glass_seed0_20267401.wav",
+  "winner_flac_file": "tavern_04_scottish_burns_and_parting_glass.flac",
+  "all_candidates": [
+    {
+      "id": "seed0_20267401",
+      "seed": 20267401,
+      "wav_file": "tavern_04_scottish_burns_and_parting_glass_seed0_20267401.wav",
+      "mp3_file": "tavern_04_scottish_burns_and_parting_glass_seed0_20267401.mp3",
+      "audio_metrics": {
+        "duration_s": 140.44,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.97,
+        "wav_sha256": "c7d51d40148132703327a7b41f5ada29a0d17b8883c6163ba9243638a2206df2",
+        "mp3_sha256": "e1ab4473ab7391115fc6cda07907e546f95cc90a2de0a246e20be2f546883591"
+      },
+      "gate": {
+        "demodernized_score": 69.84,
+        "exact_root_mode_cos": 0.8933,
+        "best_transposed_mode_cos": 0.9211,
+        "signature_interval_mass": 0.1617,
+        "max_ks_modern_minor_r": 0.5627,
+        "off_12tet_cents": 15.23,
+        "spectral_flatness_noise": 0.01904,
+        "clipped_samples": 0,
+        "duration_s": 140.44
+      },
+      "elapsed_s": 274.71
+    },
+    {
+      "id": "seed1_20267402",
+      "seed": 20267402,
+      "wav_file": "tavern_04_scottish_burns_and_parting_glass_seed1_20267402.wav",
+      "mp3_file": "tavern_04_scottish_burns_and_parting_glass_seed1_20267402.mp3",
+      "audio_metrics": {
+        "duration_s": 192.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -22.99,
+        "wav_sha256": "7934a81e5640d11ced47b3ef23a04115c817ab6d6af9fb8a569bf5bce3026fa0",
+        "mp3_sha256": "cecb8a078ba3c83425d77e1197b5cbfe091030de232a840ace61f1a84b4f2741"
+      },
+      "gate": {
+        "demodernized_score": 69.514,
+        "exact_root_mode_cos": 0.8876,
+        "best_transposed_mode_cos": 0.8998,
+        "signature_interval_mass": 0.234,
+        "max_ks_modern_minor_r": 0.6662,
+        "off_12tet_cents": 11.79,
+        "spectral_flatness_noise": 0.01815,
+        "clipped_samples": 0,
+        "duration_s": 192.0
+      },
+      "elapsed_s": 403.13
+    },
+    {
+      "id": "seed2_20267403",
+      "seed": 20267403,
+      "wav_file": "tavern_04_scottish_burns_and_parting_glass_seed2_20267403.wav",
+      "mp3_file": "tavern_04_scottish_burns_and_parting_glass_seed2_20267403.mp3",
+      "audio_metrics": {
+        "duration_s": 191.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -18.16,
+        "wav_sha256": "bd32baaa550c6bfa85726c7d6eef1283923609c9035dbadf000e36c192a18560",
+        "mp3_sha256": "b3361f8697e23f621aeb5025a338415b95f9fca7c4155db18a53481ce306344f"
+      },
+      "gate": {
+        "demodernized_score": 67.544,
+        "exact_root_mode_cos": 0.8719,
+        "best_transposed_mode_cos": 0.9098,
+        "signature_interval_mass": 0.1592,
+        "max_ks_modern_minor_r": 0.5959,
+        "off_12tet_cents": 16.03,
+        "spectral_flatness_noise": 0.01645,
+        "clipped_samples": 0,
+        "duration_s": 191.0
+      },
+      "elapsed_s": 400.76
+    }
+  ]
+}

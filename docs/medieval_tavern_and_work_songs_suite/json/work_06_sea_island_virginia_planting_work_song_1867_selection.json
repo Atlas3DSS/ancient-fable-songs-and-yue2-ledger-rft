@@ -1,0 +1,107 @@
+{
+  "schema_version": "medieval_tavern_and_work_songs_suite_v1",
+  "created_utc": "2026-12-19T02:24:09Z",
+  "id": "work_06_sea_island_virginia_planting_work_song_1867",
+  "title": "Round the Corn, Sally & Work Call (1867 Slave Songs of the United States #85/#31, C Pentatonic-Neutral 4/4)",
+  "era": "1867 Documented Field Transcription (Allen, Ware & Garrison, Port Royal SC & Virginia/Georgia PD)",
+  "mode_name": "C Pentatonic / Neutral-Third Call-and-Response Field Work Song (4/4 Hoe & Juba Pulse)",
+  "meter": "4/4",
+  "target_bpm": 96,
+  "winner_id": "seed0_20267601",
+  "winner_seed": 20267601,
+  "winner_score": 73.588,
+  "winner_gate": {
+    "demodernized_score": 73.588,
+    "exact_root_mode_cos": 0.9404,
+    "best_transposed_mode_cos": 0.9404,
+    "signature_interval_mass": 0.209,
+    "max_ks_modern_minor_r": 0.579,
+    "off_12tet_cents": 18.18,
+    "spectral_flatness_noise": 0.0274,
+    "clipped_samples": 0,
+    "duration_s": 96.32
+  },
+  "winner_mp3_file": "work_06_sea_island_virginia_planting_work_song_1867_seed0_20267601.mp3",
+  "winner_wav_file": "work_06_sea_island_virginia_planting_work_song_1867_seed0_20267601.wav",
+  "winner_flac_file": "work_06_sea_island_virginia_planting_work_song_1867.flac",
+  "all_candidates": [
+    {
+      "id": "seed0_20267601",
+      "seed": 20267601,
+      "wav_file": "work_06_sea_island_virginia_planting_work_song_1867_seed0_20267601.wav",
+      "mp3_file": "work_06_sea_island_virginia_planting_work_song_1867_seed0_20267601.mp3",
+      "audio_metrics": {
+        "duration_s": 96.32,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -26.79,
+        "wav_sha256": "a2dbf81de9f7930c4ff03e85cb41499f2624733f722d39dd5891967ad9b60525",
+        "mp3_sha256": "faaa1c37e9257367f94e0d65b4ab22a7a9a86e6d33dae333fa4587e8870cc947"
+      },
+      "gate": {
+        "demodernized_score": 73.588,
+        "exact_root_mode_cos": 0.9404,
+        "best_transposed_mode_cos": 0.9404,
+        "signature_interval_mass": 0.209,
+        "max_ks_modern_minor_r": 0.579,
+        "off_12tet_cents": 18.18,
+        "spectral_flatness_noise": 0.0274,
+        "clipped_samples": 0,
+        "duration_s": 96.32
+      },
+      "elapsed_s": 177.78
+    },
+    {
+      "id": "seed2_20267603",
+      "seed": 20267603,
+      "wav_file": "work_06_sea_island_virginia_planting_work_song_1867_seed2_20267603.wav",
+      "mp3_file": "work_06_sea_island_virginia_planting_work_song_1867_seed2_20267603.mp3",
+      "audio_metrics": {
+        "duration_s": 108.56,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.6,
+        "wav_sha256": "1b539d753e3c8ef3418f643d1e3d05acbeec382e0b6646c90e9bfceb12e0efd4",
+        "mp3_sha256": "c508e7a1b3013a72844c39a6c0c6883ffc38533b7853b9912cc31dc3aeddccb9"
+      },
+      "gate": {
+        "demodernized_score": 72.804,
+        "exact_root_mode_cos": 0.9296,
+        "best_transposed_mode_cos": 0.9296,
+        "signature_interval_mass": 0.2326,
+        "max_ks_modern_minor_r": 0.6224,
+        "off_12tet_cents": 19.43,
+        "spectral_flatness_noise": 0.02806,
+        "clipped_samples": 0,
+        "duration_s": 108.56
+      },
+      "elapsed_s": 198.18
+    },
+    {
+      "id": "seed1_20267602",
+      "seed": 20267602,
+      "wav_file": "work_06_sea_island_virginia_planting_work_song_1867_seed1_20267602.wav",
+      "mp3_file": "work_06_sea_island_virginia_planting_work_song_1867_seed1_20267602.mp3",
+      "audio_metrics": {
+        "duration_s": 96.04,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.89,
+        "wav_sha256": "1c1b58e53b6f5fec93a9566ef5cc43379032f23deeb0aada96e16fca5962d7b8",
+        "mp3_sha256": "abf0aadae95ab4d149b9a6f5a4175bd56a2f80088586b11a6bc0800567b3aeaf"
+      },
+      "gate": {
+        "demodernized_score": 68.307,
+        "exact_root_mode_cos": 0.9117,
+        "best_transposed_mode_cos": 0.9117,
+        "signature_interval_mass": 0.1465,
+        "max_ks_modern_minor_r": 0.5784,
+        "off_12tet_cents": 16.62,
+        "spectral_flatness_noise": 0.08494,
+        "clipped_samples": 0,
+        "duration_s": 96.04
+      },
+      "elapsed_s": 175.69
+    }
+  ]
+}

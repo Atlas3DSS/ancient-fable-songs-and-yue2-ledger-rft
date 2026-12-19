@@ -1,0 +1,28 @@
+X:1
+T:West African Mandinka Communal Kafo Farming and Hoeing Work Chant F Pentatonic 6/8
+M:6/8
+L:1/32
+Q:3/8=96
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% iron bell and hoe rhythm
+V: Vocal
+z24|z24|F8G4A8c4|d8c4A8G4|A8G4F8D4|F12F12|
+V: Ins
+F6C6F6C6|F6C6F6C6|F6G6A6C6|d6C6A6G6|A6C6F6D6|F12C12|
+% kafo planting call
+V: Vocal
+c8c4d8c4|A8G4F12|d8c4A8G4|A8G4F12|c8d4f8d4|c8A4G8F4|A8G4D8F4|F12F12|
+V: Ins
+c6F6d6F6|A6C6F12|d6F6A6C6|A6C6F12|c6F6f6C6|c6F6G6C6|A6C6D6F6|F12C12|
+% earth and rain
+V: Vocal
+f8f4d8c4|A8c4d8c4|A8G4F8G4|A8G4F12|d8c4A8G4|F8G4A8c4|A8G4F8D4|F12F12|
+V: Ins
+f6C6d6F6|A6F6d6C6|A6C6F6C6|A6C6F12|d6F6A6C6|F6C6A6F6|A6C6D6F6|F12C12|
+% harvest closing
+V: Vocal
+c8d4c8A4|G8A4F8D4|F12C12|F24|
+V: Ins
+c6F6c6C6|G6C6F6D6|F12C12|F24|

@@ -1,0 +1,28 @@
+X:1
+T:Round the Corn Sally 1867 Documented Planting and Harvest Call-Response C Pentatonic-Blues 4/4
+M:4/4
+L:1/32
+Q:1/4=96
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% hoe blade and patting juba pulse
+V: Vocal
+z32|z32|C8E8G8A8|G8E8D8C8|G8_B8A8G8|E8D8C16|
+V: Ins
+C8G8C8G8|C8G8C8G8|C8G8C8G8|G8C8D8C8|G8C8G8C8|E8D8C16|
+% round the corn sally call and response
+V: Vocal
+G8G8A8c8|G8E8C16|G8_B8A8G8|E8D8C16|c8c8_B8A8|G8E8D8C8|E8G8A8G8|C16C16|
+V: Ins
+C8G8C8G8|G8C8C16|G8C8G8C8|E8D8C16|c8G8_B8G8|G8C8D8C8|E8C8G8C8|C16G16|
+% shock along john
+V: Vocal
+c8d8c8A8|G8E8C8D8|E8G8_B8A8|G16E16|A8G8E8D8|C8D8E8G8|E8D8C8G8|C16C16|
+V: Ins
+c8G8C8G8|G8C8C8G8|E8C8_B8G8|G16C16|A8C8E8G8|C8G8E8C8|E8G8C8G8|C16G16|
+% row and lay the seed
+V: Vocal
+G8A8c8G8|E8D8C8E8|G8E8D8C8|C32|
+V: Ins
+G8C8c8G8|E8G8C8G8|G8C8D8C8|C32|

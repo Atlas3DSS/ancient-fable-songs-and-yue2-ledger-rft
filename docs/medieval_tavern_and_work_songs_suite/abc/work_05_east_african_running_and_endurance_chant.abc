@@ -1,0 +1,28 @@
+X:1
+T:East African Endurance Running Cadence Chant Pentatonic 6/8
+M:6/8
+L:1/32
+Q:3/8=108
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% footfall bell and ngoma
+V: Vocal
+z24|z24|G8G4A8c4|d8c4A8G4|c8A4G8E4|G12G12|
+V: Ins
+G6D6G6D6|G6D6G6D6|G6A6c6G6|d6c6A6G6|c6A6G6E6|G12D12|
+% caller and runners response 1
+V: Vocal
+d8d4e8d4|c8A4G12|c8c4d8c4|A8G4E12|G8A4c8d4|e8d4c8A4|G8E4G8A4|G12G12|
+V: Ins
+d6G6e6G6|c6G6D12|c6G6d6G6|A6E6D12|G6A6c6D6|e6G6c6A6|G6E6D12|G12D12|
+% stride surge
+V: Vocal
+e8e4g8e4|d8c4A8G4|c8d4e8c4|d8c4A12|G8A4c8A4|G8E4D8E4|G8A4G8E4|G12G12|
+V: Ins
+e6G6g6G6|d6G6A6D6|c6G6e6G6|d6G6A12|G6D6c6A6|G6E6D12|G6D6G6E6|G12D12|
+% finish cadence
+V: Vocal
+d8e4g8e4|d8c4A8G4|G12D12|G24|
+V: Ins
+d6G6g6D6|d6G6A6D6|G12D12|G24|

@@ -1,0 +1,28 @@
+X:1
+T:Bryng Us In Good Ale 15th Century Middle English Carol D Mixolydian 3/4
+M:3/4
+L:1/32
+Q:1/4=132
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% pipe and tabor intro
+V: Vocal
+z24|z24|D8^F8A8|A8G8^F8|E8C8E8|D24|
+V: Ins
+D16A8|D16A8|D8^F8A8|G16D8|C16E8|D24|
+% burden
+V: Vocal
+A8A8B8|c8B8A8|G8^F8E8|D16A8|A8^F8G8|A8B8c8|A8G8^F8|D24|
+V: Ins
+D16A8|C16G8|G16D8|D16A8|D16A8|C16G8|A16D8|D24|
+% alehouse verses
+V: Vocal
+d8d8c8|B8A8G8|^F8G8A8|D16E8|^F8G8A8|c8B8A8|G8^F8E8|D24|
+V: Ins
+d16A8|G16D8|D16A8|D16A8|D16A8|C16G8|G16A8|D24|
+% final toast
+V: Vocal
+A8B8c8|d8c8B8|A8G8^F8|E8C8E8|D16A8|D24|
+V: Ins
+A16C8|d16G8|A16D8|C16E8|D16A8|D24|

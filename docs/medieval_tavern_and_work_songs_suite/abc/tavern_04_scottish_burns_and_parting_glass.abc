@@ -1,0 +1,28 @@
+X:1
+T:Willie Brewd a Peck o Maut and The Parting Glass Scots Mixolydian 3/4
+M:3/4
+L:1/32
+Q:1/4=112
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% smallpipes and fiddle drone
+V: Vocal
+z24|z24|G8A8B8|d8c8B8|A8F8A8|G24|
+V: Ins
+G16D8|G16D8|G16B8|d16G8|F16D8|G24|
+% we are na fou
+V: Vocal
+G8B8d8|d8e8d8|c8B8A8|G16D8|G8A8B8|d8f8e8|d8B8A8|G24|
+V: Ins
+G16D8|G16D8|F16C8|G16D8|G16D8|F16D8|G16D8|G24|
+% parting glass
+V: Vocal
+d8d8e8|f8e8d8|c8B8A8|G16D8|B8c8d8|e8d8B8|A8F8A8|G24|
+V: Ins
+G16D8|F16D8|C16G8|G16D8|G16D8|G16D8|F16D8|G24|
+% guid nicht toast
+V: Vocal
+d8c8B8|A8G8F8|G8A8B8|d16B8|A8F8A8|G24|
+V: Ins
+G16D8|F16C8|G16D8|d16G8|F16D8|G24|

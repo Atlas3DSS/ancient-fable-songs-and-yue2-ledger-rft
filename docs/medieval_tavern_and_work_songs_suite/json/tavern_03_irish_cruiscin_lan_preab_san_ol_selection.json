@@ -1,0 +1,107 @@
+{
+  "schema_version": "medieval_tavern_and_work_songs_suite_v1",
+  "created_utc": "2026-12-19T02:29:05Z",
+  "id": "tavern_03_irish_cruiscin_lan_preab_san_ol",
+  "title": "Irish Tavern Jig: An Cruiscin Lan & Preab san Ol (17th-18th c. Irish Gaelic, D Mixolydian 6/8)",
+  "era": "17th to 18th Century Ireland (Traditional Munster/Connacht Gaelic Drinking Canon & Riocard Bairead)",
+  "mode_name": "D Irish Mixolydian Pub Jig (M3 + b7, 6/8)",
+  "meter": "6/8",
+  "target_bpm": 126,
+  "winner_id": "seed0_20267301",
+  "winner_seed": 20267301,
+  "winner_score": 70.702,
+  "winner_gate": {
+    "demodernized_score": 70.702,
+    "exact_root_mode_cos": 0.9351,
+    "best_transposed_mode_cos": 0.9351,
+    "signature_interval_mass": 0.1863,
+    "max_ks_modern_minor_r": 0.6052,
+    "off_12tet_cents": 16.75,
+    "spectral_flatness_noise": 0.0901,
+    "clipped_samples": 0,
+    "duration_s": 101.56
+  },
+  "winner_mp3_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed0_20267301.mp3",
+  "winner_wav_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed0_20267301.wav",
+  "winner_flac_file": "tavern_03_irish_cruiscin_lan_preab_san_ol.flac",
+  "all_candidates": [
+    {
+      "id": "seed0_20267301",
+      "seed": 20267301,
+      "wav_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed0_20267301.wav",
+      "mp3_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed0_20267301.mp3",
+      "audio_metrics": {
+        "duration_s": 101.56,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.56,
+        "wav_sha256": "b275093ffbe0dd44b1cdf2007aa40b46df7431874e8fc5021a4bff1112cdc2b9",
+        "mp3_sha256": "95a9cf0117d1da8cdd7a59cc52aa883d5bc25177871198f07b000c61f626a36c"
+      },
+      "gate": {
+        "demodernized_score": 70.702,
+        "exact_root_mode_cos": 0.9351,
+        "best_transposed_mode_cos": 0.9351,
+        "signature_interval_mass": 0.1863,
+        "max_ks_modern_minor_r": 0.6052,
+        "off_12tet_cents": 16.75,
+        "spectral_flatness_noise": 0.0901,
+        "clipped_samples": 0,
+        "duration_s": 101.56
+      },
+      "elapsed_s": 182.37
+    },
+    {
+      "id": "seed2_20267303",
+      "seed": 20267303,
+      "wav_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed2_20267303.wav",
+      "mp3_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed2_20267303.mp3",
+      "audio_metrics": {
+        "duration_s": 142.68,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.67,
+        "wav_sha256": "8817724e8887dfc488691690ba530605774c38e9a29bb2fe3dbbeb262d5b3b2a",
+        "mp3_sha256": "2f8f8aa068915d381fd53333307795731e3e09c701bf16ccb2c4bf6bb780d3ba"
+      },
+      "gate": {
+        "demodernized_score": 68.481,
+        "exact_root_mode_cos": 0.8961,
+        "best_transposed_mode_cos": 0.8961,
+        "signature_interval_mass": 0.1805,
+        "max_ks_modern_minor_r": 0.6113,
+        "off_12tet_cents": 14.4,
+        "spectral_flatness_noise": 0.04161,
+        "clipped_samples": 0,
+        "duration_s": 142.68
+      },
+      "elapsed_s": 263.93
+    },
+    {
+      "id": "seed1_20267302",
+      "seed": 20267302,
+      "wav_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed1_20267302.wav",
+      "mp3_file": "tavern_03_irish_cruiscin_lan_preab_san_ol_seed1_20267302.mp3",
+      "audio_metrics": {
+        "duration_s": 192.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -19.05,
+        "wav_sha256": "f117484c7a8e9f706cb51600a7c1c0ef85d995e27d365c008db5e0ade2d61348",
+        "mp3_sha256": "4be4ee6c3037261b572071cd51e504d1f68146a12e6d97ba026ac85cdafddf20"
+      },
+      "gate": {
+        "demodernized_score": 67.441,
+        "exact_root_mode_cos": 0.8909,
+        "best_transposed_mode_cos": 0.8909,
+        "signature_interval_mass": 0.1843,
+        "max_ks_modern_minor_r": 0.6358,
+        "off_12tet_cents": 15.29,
+        "spectral_flatness_noise": 0.01905,
+        "clipped_samples": 0,
+        "duration_s": 192.0
+      },
+      "elapsed_s": 410.56
+    }
+  ]
+}
