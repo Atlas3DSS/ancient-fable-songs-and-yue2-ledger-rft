@@ -1,0 +1,28 @@
+X:1
+T:Spartan Tyrtaeus Embateria Marching Chant in Ancient Dorian 2/4
+M:2/4
+L:1/32
+Q:1/4=116
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% aulos and shield lockstep
+V: Vocal
+z16|z16|E4E4B8|A4G4F4E4|E4F4G4A4|B8E8|
+V: Ins
+E8B8|E4E4B4E4|E4B4B8|A4E4F4E4|E4B4G4A4|B8E8|
+% embaterion 1
+V: Vocal
+B4B4c4B4|A4G4F4E4|F4G4A4B4|B8A8|c4B4A4G4|F4E4F4G4|A4G4F4E4|E16|
+V: Ins
+B4E4c4B4|A4E4F4E4|F4E4A4B4|B8E8|c4E4A4G4|F4E4B4G4|A4E4F4E4|E8B8|
+% phalanx charge
+V: Vocal
+e4d4c4B4|c4B4A4B4|A4G4F4E4|F4E4B8|B4c4d4B4|A4G4F4E4|F4G4F4E4|E16|
+V: Ins
+e4B4c4B4|c4E4A4B4|A4E4F4E4|F4E4B8|B4E4d4B4|A4E4F4E4|F4B4F4E4|E8B8|
+% war shout
+V: Vocal
+B8B8|c4B4A4G4|F4E4B8|E16|
+V: Ins
+B8E8|c4E4A4G4|F4E4B8|E8B8|

@@ -1,0 +1,107 @@
+{
+  "schema_version": "ancient_war_chants_suite_v1",
+  "created_utc": "2026-12-19T02:02:48Z",
+  "id": "warchant_02_athens_salamis_paean_aeschylus",
+  "title": "Athenian Salamis War Paean: Aeschylus Persae 402-405 (480 BCE, G Mixolydian 5/8)",
+  "era": "Classical Athens (Eyewitness Salamis Battle Paean, Aeschylus Persae 472 BCE)",
+  "mode_name": "G Bright Mixolydian War Paean (M3 + b7, 5/8 Paeonic)",
+  "meter": "5/8",
+  "target_bpm": 126,
+  "winner_id": "seed2_20266203",
+  "winner_seed": 20266203,
+  "winner_score": 84.489,
+  "winner_gate": {
+    "demodernized_score": 84.489,
+    "exact_root_mode_cos": 0.8833,
+    "best_transposed_mode_cos": 0.8833,
+    "signature_interval_mass": 0.3908,
+    "max_ks_modern_minor_r": 0.5551,
+    "off_12tet_cents": 15.1,
+    "spectral_flatness_noise": 0.02426,
+    "clipped_samples": 0,
+    "duration_s": 159.96
+  },
+  "winner_mp3_file": "warchant_02_athens_salamis_paean_aeschylus_seed2_20266203.mp3",
+  "winner_wav_file": "warchant_02_athens_salamis_paean_aeschylus_seed2_20266203.wav",
+  "winner_flac_file": "warchant_02_athens_salamis_paean_aeschylus.flac",
+  "all_candidates": [
+    {
+      "id": "seed2_20266203",
+      "seed": 20266203,
+      "wav_file": "warchant_02_athens_salamis_paean_aeschylus_seed2_20266203.wav",
+      "mp3_file": "warchant_02_athens_salamis_paean_aeschylus_seed2_20266203.mp3",
+      "audio_metrics": {
+        "duration_s": 159.96,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -21.98,
+        "wav_sha256": "3aecf6fd67d95e06099819835282326f952ecb5be9f8e82feff45913d3bd90c7",
+        "mp3_sha256": "f5ef9576067baaf1ec8d59a7811c51d0cd57607a0d8cededf3282dc38c105fde"
+      },
+      "gate": {
+        "demodernized_score": 84.489,
+        "exact_root_mode_cos": 0.8833,
+        "best_transposed_mode_cos": 0.8833,
+        "signature_interval_mass": 0.3908,
+        "max_ks_modern_minor_r": 0.5551,
+        "off_12tet_cents": 15.1,
+        "spectral_flatness_noise": 0.02426,
+        "clipped_samples": 0,
+        "duration_s": 159.96
+      },
+      "elapsed_s": 362.58
+    },
+    {
+      "id": "seed1_20266202",
+      "seed": 20266202,
+      "wav_file": "warchant_02_athens_salamis_paean_aeschylus_seed1_20266202.wav",
+      "mp3_file": "warchant_02_athens_salamis_paean_aeschylus_seed1_20266202.mp3",
+      "audio_metrics": {
+        "duration_s": 107.28,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.9,
+        "wav_sha256": "668f81292d7d01a707b2f6d25bad128c48ffa423ee3f4504c44041e0b8b339f5",
+        "mp3_sha256": "0184f631c71fb23c222afdf071f07b505828635afc8b37a223b2f43ba6599cd3"
+      },
+      "gate": {
+        "demodernized_score": 80.899,
+        "exact_root_mode_cos": 0.8493,
+        "best_transposed_mode_cos": 0.8493,
+        "signature_interval_mass": 0.4679,
+        "max_ks_modern_minor_r": 0.6941,
+        "off_12tet_cents": 13.7,
+        "spectral_flatness_noise": 0.02198,
+        "clipped_samples": 0,
+        "duration_s": 107.28
+      },
+      "elapsed_s": 228.77
+    },
+    {
+      "id": "seed0_20266201",
+      "seed": 20266201,
+      "wav_file": "warchant_02_athens_salamis_paean_aeschylus_seed0_20266201.wav",
+      "mp3_file": "warchant_02_athens_salamis_paean_aeschylus_seed0_20266201.mp3",
+      "audio_metrics": {
+        "duration_s": 109.6,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -18.04,
+        "wav_sha256": "62c1f89e7106d14cd0dcec472e43aafeed4643e040b1074ce34c3c871f97a256",
+        "mp3_sha256": "36d82fafc6299c12ce369cef62e178211819f400cedf126df0b35af98383bd7c"
+      },
+      "gate": {
+        "demodernized_score": 79.143,
+        "exact_root_mode_cos": 0.8518,
+        "best_transposed_mode_cos": 0.8518,
+        "signature_interval_mass": 0.4414,
+        "max_ks_modern_minor_r": 0.723,
+        "off_12tet_cents": 18.92,
+        "spectral_flatness_noise": 0.06986,
+        "clipped_samples": 0,
+        "duration_s": 109.6
+      },
+      "elapsed_s": 223.31
+    }
+  ]
+}

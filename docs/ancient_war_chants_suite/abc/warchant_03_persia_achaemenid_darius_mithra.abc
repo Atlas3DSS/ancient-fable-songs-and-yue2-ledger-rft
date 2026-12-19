@@ -1,0 +1,28 @@
+X:1
+T:Achaemenid Persian Immortal War Chant in D Double Harmonic 7/8
+M:7/8
+L:1/32
+Q:1/4=134
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% karna horns and kus drums
+V: Vocal
+z28|z28|D12_E8^F8|A12^F8_E8|G12^F8_E8|D12A8D8|
+V: Ins
+D12A8D8|D12A8D8|D12_E8^F8|A12D8_E8|G12D8_E8|D12A8D8|
+% darius proclamation
+V: Vocal
+A12_B8^c8|d12^c8_B8|A12G8^F8|_E12^F8A8|d12^c8A8|G12^F8_E8|_E12^F8G8|A12^F8D8|
+V: Ins
+D12A8^c8|d12D8_B8|A12D8^F8|_E12D8A8|d12A8D8|G12D8_E8|_E12D8G8|D12A8D8|
+% mithra war hymn
+V: Vocal
+d12_e8d8|^c12_B8A8|_B12A8G8|^F12_E8D8|A12^F8_E8|G12A8_B8|A12^F8_E8|D12A8D8|
+V: Ins
+D12A8d8|A12D8A8|_B12D8G8|^F12D8D8|A12D8_E8|G12D8_B8|A12D8_E8|D12A8D8|
+% immortal cadence
+V: Vocal
+A12^F8_E8|D12_E8^F8|A12^F8D8|D28|
+V: Ins
+A12D8_E8|D12A8^F8|D12A8D8|D12A8D8|

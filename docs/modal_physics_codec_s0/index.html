@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Omni-Instrument Modal-Physics Codec S=0 Litmus (Tuvan Khoomei &amp; Renaissance Meantone 1523)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; max-width: 1000px; margin: 0 auto; padding: 26px 18px 72px; line-height: 1.6; }
+    .banner { background: #13251e; border-left: 4px solid #3fb950; padding: 14px 16px; border-radius: 6px; color: #b6f2c7; margin-bottom: 18px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 18px; margin-bottom: 18px; }
+    audio { width: 100%; margin: 10px 0 8px; }
+    img { width: 100%; border-radius: 8px; border: 1px solid #30363d; margin-top: 8px; }
+    .meta { font-size: 0.88rem; color: #9da7b3; }
+    .btn { display: inline-block; margin: 6px 8px 0 0; padding: 7px 12px; border-radius: 6px; background: #238636; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.88rem; }
+    .btn.dim { background: #30363d; }
+    a { color: #58a6ff; }
+    code { background: #0b0f14; padding: 2px 5px; border-radius: 4px; font-size: 0.86rem; }
+  </style>
+</head>
+<body>
+  <p><a href="../index.html">&larr; Back to Ancient Fable Songs &amp; Showcase</a> &middot; <a href="https://monkeyalignment.com/platos-phonograph/">Plato's Phonograph Interactive Lab</a></p>
+  <h1>Omni-Instrument Modal-Physics Codec: S=0 Litmus Demonstrations</h1>
+  <p class="meta">Patent-free 1960 to 1995 source-filter and digital modal resonator physics (Fant 1960, Klatt 1980, Smith 1987, Serra &amp; Smith 1990, Pietro Aaron 1523) paired with verified <code>oHC</code> SO(4) Unit-Quaternion Collar, exact <code>t==0</code> Flat-Map Lattice Registers, and Slotine gear-clearance clutch (<code>delta_slack=0.06</code>). Built to close the Alpha v0.2 D5 20-band timbre HOLE on strictly lossless 48 kHz 24-bit audio.</p>
+
+  <div class="banner">
+    <strong>S=0 PVF-T VERIFICATION: 4/4 KILL GATES PASS (LOSSLESS 48 kHz 24-BIT FLAC)</strong><br>
+    All comparisons below come directly from end-to-end GPU-trained Dense Pop KL-VAE vs Modal-Physics <code>oHC</code> Codec reconstructions. Listen on lossless 48 kHz FLAC using the green links or Plato's Phonograph lossless toggle.
+  </div>
+
+  <div class="card">
+    <h2>4-Panel S=0 Verification Summary</h2>
+    <img src="modal_physics_codec_s0_20261218.png" alt="Modal-Physics Codec 4-panel verification chart">
+    <div>
+      <a class="btn dim" href="modal_physics_codec_s0_20261218.json">Full Verification JSON</a>
+    </div>
+  </div>
+
+  <div class="card" id="mp_demo01_tuvan_khoomei">
+    <h2>Demo 1: Tuvan Throat Singing (Khoomei, Sygyt Harmonic Melody n=6..12, Kargyraa F0/2)</h2>
+    <p class="meta"><strong>MP_G1 PASS:</strong> Locked 110 Hz fundamental drone (<code>std = 0.0702 Hz</code>), ultra-high-Q merged F2+F3 overtone flute isolating pure integer harmonics <code>n = 6, 7, 8, 9, 10, 12</code> by <code>+20.07 to +26.83 dB</code> above neighbors (<code>+18.39 dB</code> cleaner than GPU-decoded Dense Pop VAE mush), plus phase-locked Kargyraa ventricular subharmonic <code>F0/2 = 55 Hz</code> (<code>+8.63 dB</code>).</p>
+    <audio controls preload="none" src="mp3/demo01_tuvan_khoomei_sygyt_kargyraa_48k.mp3"></audio>
+    <a class="btn" href="https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/flac/modal_physics_codec_s0/demo01_tuvan_khoomei_sygyt_kargyraa_48k.flac">Lossless 48 kHz 24-bit FLAC</a>
+  </div>
+
+  <div class="card" id="mp_demo02_renaissance_meantone">
+    <h2>Demo 2: Renaissance Quarter-Comma Meantone (1523, 386.31c) vs Modern 12-TET vs Pythagorean Organum</h2>
+    <p class="meta"><strong>MP_G2 PASS:</strong> Straight-tone Renaissance sacred triad progression in Pietro Aaron (1523) Quarter-Comma Meantone (measured <code>386.37c</code>, error <code>0.056c</code> from pure beatless 5:4, vibrato RMS <code>2.92c</code>, <code>-32.93 dB</code> beating reduction vs modern 12-TET), followed by modern 12-TET bel-canto (<code>400.25c</code>, audible 10.4 Hz roughness beat) and Medieval French Pythagorean 3-limit organum (<code>407.85c</code>). GPU-trained Dense 12-TET VAE snapped Meantone all the way to <code>400.17c</code>.</p>
+    <audio controls preload="none" src="mp3/demo02_renaissance_meantone_1523_vs_12tet_48k.mp3"></audio>
+    <a class="btn" href="https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/flac/modal_physics_codec_s0/demo02_renaissance_meantone_1523_vs_12tet_48k.flac">Lossless 48 kHz 24-bit FLAC</a>
+  </div>
+
+  <div class="card" id="mp_demo03_8_ancient_resonators">
+    <h2>Demo 3: 8 Held-Out Ancient Physical Acoustic Resonators</h2>
+    <p class="meta"><strong>MP_G3 PASS:</strong> Sequential 48 kHz physical modal synthesis of Andean Siku, Armenian Duduk, Chinese Guqin, Greek Aulos, Javanese Bonang (4.2 Hz ombak beating), Renaissance Meantone Choir, Tuvan Sygyt, and West African Balafon. Dense Pop VAE collapses pairwise timbre cosine to <code>1.0000</code> (HOLE); Modal-Physics <code>oHC</code> Codec preserves <code>0.3160</code> vs ground truth <code>0.3137</code> (<code>1380.23x</code> lower MSE).</p>
+    <audio controls preload="none" src="mp3/demo03_8_ancient_physical_resonators_48k.mp3"></audio>
+    <a class="btn" href="https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/flac/modal_physics_codec_s0/demo03_8_ancient_physical_resonators_48k.flac">Lossless 48 kHz 24-bit FLAC</a>
+  </div>
+
+  <div class="card" id="mp_demo04_dense_vs_modal_ab">
+    <h2>Demo 4: Direct Side-by-Side A/B (GPU Dense VAE Mush vs Modal-Physics oHC)</h2>
+    <p class="meta">Hear GPU-decoded Dense Pop VAE followed immediately by Modal-Physics <code>oHC</code> Codec on Tuvan Sygyt (harmonic n=9, 990 Hz) and Renaissance Quarter-Comma Meantone (386.31c pure 5:4 vs drifted 400.17c 12-TET).</p>
+    <audio controls preload="none" src="mp3/demo04_dense_mush_vs_modal_physics_ab_48k.mp3"></audio>
+    <a class="btn" href="https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft/resolve/main/flac/modal_physics_codec_s0/demo04_dense_mush_vs_modal_physics_ab_48k.flac">Lossless 48 kHz 24-bit FLAC</a>
+  </div>
+</body>
+</html>

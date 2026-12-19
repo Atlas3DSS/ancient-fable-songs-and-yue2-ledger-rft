@@ -1,0 +1,28 @@
+X:1
+T:Athenian Salamis War Paean of Aeschylus in G Mixolydian 5/8
+M:5/8
+L:1/32
+Q:1/4=126
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% salpinx and oar strike
+V: Vocal
+z20|z20|G8B4d8|c8B4A4G4|d8e4f4d4|B12G8|
+V: Ins
+G8D4G8|G4B4d4G8|G8D4d8|c8G4A4G4|d8G4f4d4|B8D4G8|
+% paean call
+V: Vocal
+d8d4e4f4|e8d4c4B4|c8d4B4A4|G12B4d4|g8f4e4d4|e8d4c4B4|d8B4A4G4|G20|
+V: Ins
+d8G4e4f4|e8G4D4B4|c8G4B4A4|G8D4B4d4|g8d4e4d4|e8G4c4B4|d8G4D4G4|G12D4G4|
+% nyn hyper panton agon
+V: Vocal
+B8c4d4B4|d8f4e4d4|e8d4c4B4|A8B4c4d4|f8e4d4B4|c8B4A4G4|B8d4B4A4|G20|
+V: Ins
+B8G4d4B4|d8G4e4d4|e8G4D4B4|A8D4c4d4|f8G4d4B4|c8G4D4G4|B8G4D4A4|G12D4G4|
+% victory cry
+V: Vocal
+d12g4f4|e8d4B4G4|B8d4G8|G20|
+V: Ins
+d8G4g4f4|e8G4D4G4|B8D4G8|G12D4G4|

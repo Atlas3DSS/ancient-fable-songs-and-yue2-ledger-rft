@@ -1,0 +1,107 @@
+{
+  "schema_version": "bethlehem_1st_century_suite_v1",
+  "created_utc": "2026-12-19T01:52:29Z",
+  "id": "bethlehem_01_miryam_yosef_aramaic_night_watch",
+  "title": "Bethlehem Night Watch: Miryam & Yosef (1st-c. Galilean Aramaic & Second Temple Psalmody, 5/8)",
+  "era": "1st-Century Roman Judea (Bethlehem, c. 6-4 BCE, Galilean Jewish Aramaic & Biblical Hebrew)",
+  "mode_name": "G Levantine Adonai Malakh / Mixolydian-Hijaz Inflection",
+  "meter": "5/8",
+  "target_bpm": 76,
+  "winner_id": "seed0_20261225",
+  "winner_seed": 20261225,
+  "winner_score": 75.289,
+  "winner_gate": {
+    "demodernized_score": 75.289,
+    "exact_root_mode_cos": 0.8439,
+    "best_transposed_mode_cos": 0.8439,
+    "signature_interval_mass": 0.271,
+    "max_ks_modern_minor_r": 0.547,
+    "off_12tet_cents": 14.9,
+    "spectral_flatness_noise": 0.0024,
+    "clipped_samples": 0,
+    "duration_s": 172.28
+  },
+  "winner_mp3_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed0_20261225.mp3",
+  "winner_wav_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed0_20261225.wav",
+  "winner_flac_file": "bethlehem_01_miryam_yosef_aramaic_night_watch.flac",
+  "all_candidates": [
+    {
+      "id": "seed0_20261225",
+      "seed": 20261225,
+      "wav_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed0_20261225.wav",
+      "mp3_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed0_20261225.mp3",
+      "audio_metrics": {
+        "duration_s": 172.28,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -20.19,
+        "wav_sha256": "17698543f7cf8c46673f81b8941a02a76f82ea2a84455459704131596edf7ab4",
+        "mp3_sha256": "49eb61ac92ab5e1a13b9868f6cb81210c45d377e27eaefd69e26d7fa8ad88b7d"
+      },
+      "gate": {
+        "demodernized_score": 75.289,
+        "exact_root_mode_cos": 0.8439,
+        "best_transposed_mode_cos": 0.8439,
+        "signature_interval_mass": 0.271,
+        "max_ks_modern_minor_r": 0.547,
+        "off_12tet_cents": 14.9,
+        "spectral_flatness_noise": 0.0024,
+        "clipped_samples": 0,
+        "duration_s": 172.28
+      },
+      "elapsed_s": 354.26
+    },
+    {
+      "id": "seed1_20261226",
+      "seed": 20261226,
+      "wav_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed1_20261226.wav",
+      "mp3_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed1_20261226.mp3",
+      "audio_metrics": {
+        "duration_s": 171.44,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -18.72,
+        "wav_sha256": "bec8f43c00778bcb5bc1886f262c4f892f33a952c9036c6755345b9a8282c3f9",
+        "mp3_sha256": "31a1d2a5e91f677b7ad67a95a8cb43f432c7bbc80be58d39b0fbbaa9d8e3231a"
+      },
+      "gate": {
+        "demodernized_score": 65.245,
+        "exact_root_mode_cos": 0.7853,
+        "best_transposed_mode_cos": 0.7853,
+        "signature_interval_mass": 0.1712,
+        "max_ks_modern_minor_r": 0.5707,
+        "off_12tet_cents": 12.92,
+        "spectral_flatness_noise": 0.00038,
+        "clipped_samples": 0,
+        "duration_s": 171.44
+      },
+      "elapsed_s": 347.34
+    },
+    {
+      "id": "seed2_20261227",
+      "seed": 20261227,
+      "wav_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed2_20261227.wav",
+      "mp3_file": "bethlehem_01_miryam_yosef_aramaic_night_watch_seed2_20261227.mp3",
+      "audio_metrics": {
+        "duration_s": 192.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -21.13,
+        "wav_sha256": "1041c4a743c42d6ebe7c3f437f26a6298b10a61b0ca95b7c140a70282355a967",
+        "mp3_sha256": "63002f49d124d0e2e1dc751e3148df17a3dcbb4d8826fe4860d48ce1817f28b8"
+      },
+      "gate": {
+        "demodernized_score": 65.025,
+        "exact_root_mode_cos": 0.7865,
+        "best_transposed_mode_cos": 0.7865,
+        "signature_interval_mass": 0.3001,
+        "max_ks_modern_minor_r": 0.7698,
+        "off_12tet_cents": 16.88,
+        "spectral_flatness_noise": 0.00509,
+        "clipped_samples": 0,
+        "duration_s": 192.0
+      },
+      "elapsed_s": 396.68
+    }
+  ]
+}

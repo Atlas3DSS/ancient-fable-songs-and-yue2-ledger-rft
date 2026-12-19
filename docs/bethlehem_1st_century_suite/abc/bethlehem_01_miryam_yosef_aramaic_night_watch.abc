@@ -1,0 +1,28 @@
+X:1
+T:Bethlehem Night Watch in Galilean Aramaic and Hebrew Cantillation 5/8
+M:5/8
+L:1/32
+Q:1/4=76
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% night hush
+V: Vocal
+z20|z20|G8B4d8|c8B4_A4G4|G12B4c4|d8c4B4G4|
+V: Ins
+G8D4G8|G8d4B4G4|G8D4d8|c8B4G8|G12D4G4|d8G4D4G4|
+% aramaic lullaby
+V: Vocal
+G8_A4B4c4|d8c4B4_A4|G12B4d4|e8d4c4B4|c8B4_A4G4|G8B4d4c4|B8_A4G8|G20|
+V: Ins
+G8D4B4G4|d8G4D4G4|G12D4d4|e8G4D4B4|c8D4G8|G8D4d4c4|B8G4D8|G12D4G4|
+% psalm 121 cantillation
+V: Vocal
+d8e4f4d4|e8d4c4B4|c8d4B4_A4|G12B4c4|d8c4B4G4|B8_A4G4F4|G12D4G4|G20|
+V: Ins
+d8G4f4d4|e8G4D4B4|c8G4B4G4|G12D4c4|d8G4D4G4|B8G4D4F4|G12D4G4|G12D4G4|
+% shepherds chalil
+V: Vocal
+B8c4d4B4|_A8G4F4G4|B8d4c4B4|G12B4_A4|G12D4G4|G20|
+V: Ins
+B8G4d4B4|_A8D4F4G4|B8G4c4B4|G12D4G4|G12D4G4|G20|

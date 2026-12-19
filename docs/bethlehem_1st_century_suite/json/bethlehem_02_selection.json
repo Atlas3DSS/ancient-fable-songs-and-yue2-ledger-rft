@@ -1,0 +1,107 @@
+{
+  "schema_version": "bethlehem_1st_century_suite_v1",
+  "created_utc": "2026-12-19T01:46:43Z",
+  "id": "bethlehem_02_magi_parthian_procession_east",
+  "title": "Procession of the Magi from the East (Parthian Middle Persian & Aramaic, Double Harmonic 7/8)",
+  "era": "1st-Century Parthian-Judean Frontier (c. 6-4 BCE, Middle Persian Pahlavi & Imperial Aramaic)",
+  "mode_name": "D Double Harmonic / Persian Chahargah & Hijaz (b2+M3+b6+M7)",
+  "meter": "7/8",
+  "target_bpm": 94,
+  "winner_id": "seed2_20261233",
+  "winner_seed": 20261233,
+  "winner_score": 92.34,
+  "winner_gate": {
+    "demodernized_score": 92.34,
+    "exact_root_mode_cos": 0.8925,
+    "best_transposed_mode_cos": 0.8925,
+    "signature_interval_mass": 0.4318,
+    "max_ks_modern_minor_r": 0.4482,
+    "off_12tet_cents": 19.99,
+    "spectral_flatness_noise": 0.02251,
+    "clipped_samples": 0,
+    "duration_s": 192.0
+  },
+  "winner_mp3_file": "bethlehem_02_magi_parthian_procession_east_seed2_20261233.mp3",
+  "winner_wav_file": "bethlehem_02_magi_parthian_procession_east_seed2_20261233.wav",
+  "winner_flac_file": "bethlehem_02_magi_parthian_procession_east.flac",
+  "all_candidates": [
+    {
+      "id": "seed2_20261233",
+      "seed": 20261233,
+      "wav_file": "bethlehem_02_magi_parthian_procession_east_seed2_20261233.wav",
+      "mp3_file": "bethlehem_02_magi_parthian_procession_east_seed2_20261233.mp3",
+      "audio_metrics": {
+        "duration_s": 192.0,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -18.16,
+        "wav_sha256": "1918c7377f575d0eb3110b9e1ae918d62d55794ad4c76f6cce519a4185e786b5",
+        "mp3_sha256": "f43b2c37763c9f083f6f01790fb4256a21e2d4fbe7c07d70fd5db88390add889"
+      },
+      "gate": {
+        "demodernized_score": 92.34,
+        "exact_root_mode_cos": 0.8925,
+        "best_transposed_mode_cos": 0.8925,
+        "signature_interval_mass": 0.4318,
+        "max_ks_modern_minor_r": 0.4482,
+        "off_12tet_cents": 19.99,
+        "spectral_flatness_noise": 0.02251,
+        "clipped_samples": 0,
+        "duration_s": 192.0
+      },
+      "elapsed_s": 390.61
+    },
+    {
+      "id": "seed1_20261232",
+      "seed": 20261232,
+      "wav_file": "bethlehem_02_magi_parthian_procession_east_seed1_20261232.wav",
+      "mp3_file": "bethlehem_02_magi_parthian_procession_east_seed1_20261232.mp3",
+      "audio_metrics": {
+        "duration_s": 99.32,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -19.26,
+        "wav_sha256": "db765d271184b2ac79a3df1c89fad2440aa88f8d2c4f71256f023d7493d647e0",
+        "mp3_sha256": "3e5015c24e596264d06a8095b47d3c0810adf697a8802c8363317bd645892f9b"
+      },
+      "gate": {
+        "demodernized_score": 74.912,
+        "exact_root_mode_cos": 0.8296,
+        "best_transposed_mode_cos": 0.8296,
+        "signature_interval_mass": 0.3118,
+        "max_ks_modern_minor_r": 0.6039,
+        "off_12tet_cents": 14.37,
+        "spectral_flatness_noise": 0.00724,
+        "clipped_samples": 0,
+        "duration_s": 99.32
+      },
+      "elapsed_s": 179.99
+    },
+    {
+      "id": "seed0_20261231",
+      "seed": 20261231,
+      "wav_file": "bethlehem_02_magi_parthian_procession_east_seed0_20261231.wav",
+      "mp3_file": "bethlehem_02_magi_parthian_procession_east_seed0_20261231.mp3",
+      "audio_metrics": {
+        "duration_s": 98.64,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -17.43,
+        "wav_sha256": "79ec5598a971910c85cc5dd4c795d14d29ed6b08f8662cdaaadda215dbf241e4",
+        "mp3_sha256": "a9549506db3e237276f309f28b9a4cbcc40aa08fcce233852fb17394feceee6b"
+      },
+      "gate": {
+        "demodernized_score": 57.1,
+        "exact_root_mode_cos": 0.6745,
+        "best_transposed_mode_cos": 0.6745,
+        "signature_interval_mass": 0.2198,
+        "max_ks_modern_minor_r": 0.727,
+        "off_12tet_cents": 9.17,
+        "spectral_flatness_noise": 0.00099,
+        "clipped_samples": 0,
+        "duration_s": 98.64
+      },
+      "elapsed_s": 182.21
+    }
+  ]
+}

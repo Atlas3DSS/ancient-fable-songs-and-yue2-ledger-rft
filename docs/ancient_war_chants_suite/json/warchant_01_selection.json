@@ -1,0 +1,107 @@
+{
+  "schema_version": "ancient_war_chants_suite_v1",
+  "created_utc": "2026-12-19T01:59:38Z",
+  "id": "warchant_01_sparta_tyrtaeus_embateria",
+  "title": "Spartan Phalanx March: Tyrtaeus Embateria (7th-c. BCE Laconia, Ancient Dorian 2/4)",
+  "era": "Archaic Sparta (7th-Century BCE Tyrtaeus Fragments, Lycurgus/Plutarch/Dio Chrysostom)",
+  "mode_name": "E Ancient Greek Dorian / Phrygian-Species Open-Fifth War Mode",
+  "meter": "2/4",
+  "target_bpm": 116,
+  "winner_id": "seed0_20266101",
+  "winner_seed": 20266101,
+  "winner_score": 81.207,
+  "winner_gate": {
+    "demodernized_score": 81.207,
+    "exact_root_mode_cos": 0.8635,
+    "best_transposed_mode_cos": 0.8635,
+    "signature_interval_mass": 0.3861,
+    "max_ks_modern_minor_r": 0.6041,
+    "off_12tet_cents": 21.71,
+    "spectral_flatness_noise": 0.04618,
+    "clipped_samples": 0,
+    "duration_s": 139.68
+  },
+  "winner_mp3_file": "warchant_01_sparta_tyrtaeus_embateria_seed0_20266101.mp3",
+  "winner_wav_file": "warchant_01_sparta_tyrtaeus_embateria_seed0_20266101.wav",
+  "winner_flac_file": "warchant_01_sparta_tyrtaeus_embateria.flac",
+  "all_candidates": [
+    {
+      "id": "seed0_20266101",
+      "seed": 20266101,
+      "wav_file": "warchant_01_sparta_tyrtaeus_embateria_seed0_20266101.wav",
+      "mp3_file": "warchant_01_sparta_tyrtaeus_embateria_seed0_20266101.mp3",
+      "audio_metrics": {
+        "duration_s": 139.68,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -19.56,
+        "wav_sha256": "fbc876a7db0bcf6ebef3de4cd875b061aa754d289e2ff0b89a1f6260f1b176ad",
+        "mp3_sha256": "6ea524c46fe858bb9d49c1090acbcf1febafad3789b105d21cae80106462009d"
+      },
+      "gate": {
+        "demodernized_score": 81.207,
+        "exact_root_mode_cos": 0.8635,
+        "best_transposed_mode_cos": 0.8635,
+        "signature_interval_mass": 0.3861,
+        "max_ks_modern_minor_r": 0.6041,
+        "off_12tet_cents": 21.71,
+        "spectral_flatness_noise": 0.04618,
+        "clipped_samples": 0,
+        "duration_s": 139.68
+      },
+      "elapsed_s": 267.63
+    },
+    {
+      "id": "seed2_20266103",
+      "seed": 20266103,
+      "wav_file": "warchant_01_sparta_tyrtaeus_embateria_seed2_20266103.wav",
+      "mp3_file": "warchant_01_sparta_tyrtaeus_embateria_seed2_20266103.mp3",
+      "audio_metrics": {
+        "duration_s": 104.16,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -18.43,
+        "wav_sha256": "a01200e5d980eb8250c42af0929d5156240b12b3fe8e8dfe15e1c873c3b809dc",
+        "mp3_sha256": "e0b8a182ea22248165a6c1aee733e6892a63a7040b46603a573b9dc86c96e34e"
+      },
+      "gate": {
+        "demodernized_score": 76.746,
+        "exact_root_mode_cos": 0.7944,
+        "best_transposed_mode_cos": 0.7944,
+        "signature_interval_mass": 0.4176,
+        "max_ks_modern_minor_r": 0.6896,
+        "off_12tet_cents": 17.21,
+        "spectral_flatness_noise": 0.06909,
+        "clipped_samples": 0,
+        "duration_s": 104.16
+      },
+      "elapsed_s": 188.41
+    },
+    {
+      "id": "seed1_20266102",
+      "seed": 20266102,
+      "wav_file": "warchant_01_sparta_tyrtaeus_embateria_seed1_20266102.wav",
+      "mp3_file": "warchant_01_sparta_tyrtaeus_embateria_seed1_20266102.mp3",
+      "audio_metrics": {
+        "duration_s": 97.2,
+        "clipped_samples": 0,
+        "peak_dbfs": -4.97,
+        "rms_dbfs": -19.4,
+        "wav_sha256": "366ffa62cb1e4bf7b222a5d79283f06df177125a8d279306464587935379c57c",
+        "mp3_sha256": "d674f622e31a11238af3d5316f77c6156a8f17fddb145cb82a212ac3e8501727"
+      },
+      "gate": {
+        "demodernized_score": 71.687,
+        "exact_root_mode_cos": 0.7802,
+        "best_transposed_mode_cos": 0.7927,
+        "signature_interval_mass": 0.3855,
+        "max_ks_modern_minor_r": 0.7482,
+        "off_12tet_cents": 17.16,
+        "spectral_flatness_noise": 0.04846,
+        "clipped_samples": 0,
+        "duration_s": 97.2
+      },
+      "elapsed_s": 171.6
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "modal_physics_codec_s0_v1",
+  "queue_id": 7526,
+  "prereg_file": "results/prereg_modal_physics_codec_s0_20261218.json",
+  "device": "NVIDIA GeForce RTX 3090",
+  "seeds": [
+    501,
+    502,
+    503
+  ],
+  "sample_rate_hz": 48000,
+  "all_4_gates_passed": true,
+  "gates": {
+    "MP_G1": {
+      "passed": true,
+      "drone_f0_target_hz": 110.0,
+      "mean_f0_std_hz": 0.0702,
+      "min_sygyt_overtone_isolation_db": 20.07,
+      "mean_sygyt_overtone_isolation_db": 23.38,
+      "mean_dense_mush_isolation_db": 4.99,
+      "mean_gain_over_dense_mush_db": 18.39,
+      "kargyraa_subharmonic_metrics": {
+        "f0_mean_hz": 109.999,
+        "f0_std_hz": 0.1076,
+        "overtone_isolation_db": 20.64,
+        "subharmonic_ratio_db": 8.63
+      },
+      "sygyt_melody_steps": [
+        {
+          "harmonic_n": 6,
+          "freq_hz": 660.0,
+          "modal_isolation_db": 26.8,
+          "dense_mush_isolation_db": 7.24,
+          "gain_db": 19.56,
+          "f0_std_hz": 0.0702
+        },
+        {
+          "harmonic_n": 7,
+          "freq_hz": 770.0,
+          "modal_isolation_db": 25.42,
+          "dense_mush_isolation_db": 5.77,
+          "gain_db": 19.65,
+          "f0_std_hz": 0.0701
+        },
+        {
+          "harmonic_n": 8,
+          "freq_hz": 880.0,
+          "modal_isolation_db": 24.08,
+          "dense_mush_isolation_db": 5.13,
+          "gain_db": 18.95,
+          "f0_std_hz": 0.0702
+        },
+        {
+          "harmonic_n": 9,
+          "freq_hz": 990.0,
+          "modal_isolation_db": 22.33,
+          "dense_mush_isolation_db": 4.28,
+          "gain_db": 18.05,
+          "f0_std_hz": 0.0701
+        },
+        {
+          "harmonic_n": 10,
+          "freq_hz": 1100.0,
+          "modal_isolation_db": 21.58,
+          "dense_mush_isolation_db": 3.78,
+          "gain_db": 17.8,
+          "f0_std_hz": 0.0703
+        },
+        {
+          "harmonic_n": 12,
+          "freq_hz": 1320.0,
+          "modal_isolation_db": 20.07,
+          "dense_mush_isolation_db": 3.74,
+          "gain_db": 16.33,
+          "f0_std_hz": 0.0704
+        }
+      ]
+    },
+    "MP_G2": {
+      "passed": true,
+      "target_meantone_third_cents": 386.3137,
+      "meantone_third_err_cents": 0.0563,
+      "separation_from_12tet_cents": 13.885,
+      "dense_prior_drift_toward_12tet_cents": 13.8573,
+      "beating_reduction_vs_12tet_db": 32.93,
+      "meantone_modal_codec": {
+        "root_hz": 261.604,
+        "third_hz": 327.016,
+        "third_cents": 386.37,
+        "vibrato_rms_cents": 2.927,
+        "coincidence_5_4_beat_db": -43.993
+      },
+      "meantone_dense_drifted": {
+        "root_hz": 261.621,
+        "third_hz": 329.655,
+        "third_cents": 400.171,
+        "vibrato_rms_cents": 19.3,
+        "coincidence_5_4_beat_db": -10.393
+      },
+      "modern_12tet_belcanto": {
+        "root_hz": 261.626,
+        "third_hz": 329.677,
+        "third_cents": 400.255,
+        "vibrato_rms_cents": 21.589,
+        "coincidence_5_4_beat_db": -11.063
+      },
+      "pythagorean_organum": {
+        "root_hz": 261.604,
+        "third_hz": 331.098,
+        "third_cents": 407.848,
+        "vibrato_rms_cents": 4.84,
+        "coincidence_5_4_beat_db": -7.976
+      }
+    },
+    "MP_G3": {
+      "passed": true,
+      "n_instruments": 8,
+      "instruments": [
+        "andean_siku",
+        "armenian_duduk",
+        "chinese_guqin",
+        "greek_aulos",
+        "javanese_bonang",
+        "renaissance_meantone_choir",
+        "tuvan_sygyt",
+        "west_african_balafon"
+      ],
+      "ground_truth_pairwise_timbre_cos": 0.3137,
+      "dense_baseline_pairwise_timbre_cos": 1.0,
+      "modal_codec_pairwise_timbre_cos": 0.316,
+      "dense_baseline_mse": 0.08572,
+      "modal_codec_mse": 6.2e-05,
+      "mse_improvement_ratio": 1380.23,
+      "dense_gt_cosine_alignment": 0.1413,
+      "modal_gt_cosine_alignment": 0.9995,
+      "dense_bounce_hole_deficit": 0.9996,
+      "modal_bounce_hole_deficit": 0.0023,
+      "dense_bounce_class": "HOLE",
+      "modal_bounce_class": "RECOVERED_FLAT_MAP",
+      "timbre_axis_flipped_hole_to_recovered": true
+    },
+    "MP_G4": {
+      "passed": true,
+      "lossy_rejection_rate": 1.0,
+      "total_clipped_samples": 0,
+      "flac_exports": [
+        {
+          "peak": 0.92,
+          "clipped_samples": 0,
+          "duration_s": 13.3,
+          "flac_path": "demo01_tuvan_khoomei_sygyt_kargyraa_48k.flac",
+          "bytes": 852334,
+          "sha256": "1f3fa780c4ec9722179e9e06d9edcb352cf53eef006e4b59e83c98b3eb9c1052"
+        },
+        {
+          "peak": 0.92,
+          "clipped_samples": 0,
+          "duration_s": 16.8,
+          "flac_path": "demo02_renaissance_meantone_1523_vs_12tet_48k.flac",
+          "bytes": 1182594,
+          "sha256": "340ae3a5bf8ae8595ceaff1b96bdeb7b30d8e6464736026c2f5e9ac009bb5ce8"
+        },
+        {
+          "peak": 0.88,
+          "clipped_samples": 0,
+          "duration_s": 14.0,
+          "flac_path": "demo03_8_ancient_physical_resonators_48k.flac",
+          "bytes": 902624,
+          "sha256": "ad299bc046aa6fe0dc7ec5c07bc214f010eb84d76bdb7259d246cf1090db22a5"
+        },
+        {
+          "peak": 0.824684,
+          "clipped_samples": 0,
+          "duration_s": 10.2,
+          "flac_path": "demo04_dense_mush_vs_modal_physics_ab_48k.flac",
+          "bytes": 673771,
+          "sha256": "4c05b9991180748479b4298d98caf11304e52e47fdf7d8de23a283597524e7e3"
+        }
+      ],
+      "mp3_confound_audit": {
+        "sygyt_iso_flac_db": 22.33,
+        "sygyt_iso_mp3_db": 22.33,
+        "meantone_beat_flac_db": -43.993,
+        "meantone_beat_mp3_db": -43.965,
+        "hf_preservation_mp3_pct": 94.98
+      }
+    }
+  }
+}
