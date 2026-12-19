@@ -15,7 +15,7 @@ pretty_name: Ancient Fable Songs, Vedic Hymns, Beowulf Cinema, and YuE2-3B Verif
 
 # Ancient Fable Songs, Vedic Hymns, Historical Cinema, and YuE2-3B Verified-Ledger RFT
 
-**[Listen Live on GitHub Pages](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/)** | **[Full Uncompressed Masters, 48 kHz FLACs & Weights on Hugging Face](https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft)** | **[Plato's Phonograph Continuous Player (85 Items + 66 FLACs)](https://atlas3dss.github.io/platos-phonograph/)** | **[Main Voice Manifold Open Logbook](https://atlas3dss.github.io/ancient-script-and-voice-manifold-open-log/)**
+**[Listen Live on GitHub Pages](https://atlas3dss.github.io/ancient-fable-songs-and-yue2-ledger-rft/)** | **[Full Uncompressed Masters, 48 kHz FLACs & Weights on Hugging Face](https://huggingface.co/datasets/Atlas3D/ancient-fable-songs-and-yue2-ledger-rft)** | **[Plato's Phonograph Continuous Player (92 Items + 73 FLACs)](https://atlas3dss.github.io/platos-phonograph/)** | **[Main Voice Manifold Open Logbook](https://atlas3dss.github.io/ancient-script-and-voice-manifold-open-log/)**
 
 > **MANDATORY HISTORICAL LABEL:** Every ancient language song, hymn, and video in this repository is strictly **SYNTHETIC AND PLAUSIBLE ONLY (NOT A HISTORICAL RECORDING)**. For South Asian Vedic hymns and devotional lineages, living Vedic *shakha* oral lineages (*Samaveda* and *Rigveda swara* traditions) and living Carnatic, Hindustani, Pushtimarg, and Bengali classical traditions remain the authoritative benchmarks. Native-ear lyric intelligibility varies across dead and low-resource tongues (for example, an honest native-Greek lyric-intelligibility caveat is logged directly in Track 28).
 >
@@ -61,10 +61,10 @@ This repository publishes **86** full-length synthetic ancient and historical so
 
 Every file in this repository is plain HTML, MP3, MP4, PNG, ABC, JSON, safetensors, or SHA-256 text and works standalone in any browser or shell with zero vendor lock-in:
 
-- **Standalone local verification:** Run `sha256sum -c SHA256SUMS.txt` (`247` pinned files under `docs/`) or inspect JSON/ABC artifacts under `docs/` and `weights/` with standard Python or shell tools.
+- **Standalone local verification:** Run `sha256sum -c SHA256SUMS.txt` (`252` tracked files) or inspect JSON/ABC artifacts under `docs/` and `weights/` with standard Python or shell tools.
 - **Optional local inference (`atlas-ingine`):** Users evaluating local Apache-2.0 inference serving can inspect [`Atlas3DSS/atlas-ingine`](https://github.com/Atlas3DSS/atlas-ingine) separately; because this repository is strictly **CC BY-NC 4.0**, keep all files here isolated from commercial Apache-2.0 packages.
 - **Optional omni-modal decision and verification tools (`omni`):** Users building local multimodal audit or custody pipelines can inspect [`Atlas3DSS/atlas-decision-966`](https://github.com/Atlas3DSS/atlas-decision-966) (omni-modal local decision cartridge and audio/text verifiers) and [`Atlas3DSS/atlas-omni-wallet`](https://github.com/Atlas3DSS/atlas-omni-wallet) (stateful hash-based authorization verification suite); standalone and opt-in with zero forced workflow and strict CC BY-NC 4.0 isolation.
-- **Companion Repositories:** [`Atlas3DSS/platos-phonograph`](https://github.com/Atlas3DSS/platos-phonograph) (Apache-2.0 guide, pure-NumPy code, and 85-item gallery with lossless FLAC toggle) and [`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) (Apache-2.0 spoken manifold maps and language-family LoRAs).
+- **Companion Repositories:** [`Atlas3DSS/platos-phonograph`](https://github.com/Atlas3DSS/platos-phonograph) (Apache-2.0 guide, pure-NumPy code, and 92-item gallery with lossless FLAC toggle) and [`Atlas3DSS/ancient-script-and-voice-manifold-open-log`](https://github.com/Atlas3DSS/ancient-script-and-voice-manifold-open-log) (Apache-2.0 spoken manifold maps and language-family LoRAs).
 
 ---
 
@@ -159,7 +159,7 @@ Every file in this repository is plain HTML, MP3, MP4, PNG, ABC, JSON, safetenso
 
 ### Reproducible Integrity Verification
 
-Verify all `247` pinned files under `docs/` from the repository root (`docs/track24_full_album/SHA256SUMS.txt` (`9` files) and `docs/track25_vedic_indian_songs/SHA256SUMS.txt` (`12` files) also pass inside their directories):
+Verify all `252` tracked files from the repository root (`docs/track24_full_album/SHA256SUMS.txt` (`9` files) and `docs/track25_vedic_indian_songs/SHA256SUMS.txt` (`12` files) also pass inside their directories):
 
 ```sh
 sha256sum -c SHA256SUMS.txt
