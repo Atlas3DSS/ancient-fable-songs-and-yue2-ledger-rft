@@ -1,0 +1,33 @@
+X:1
+T:Angkor Reamker in C Pinpeat Metallic Mode 4/4
+M:4/4
+L:1/32
+Q:1/4=134
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z32|z32|D16C8D8|D8^F8E8^F8|^F8E8E8D8|D8C8D8G8|
+V: Ins
+C8E8^F8D8|C12^F4D8E8|D16D8D8|D8E8E8D8|^F8^F8E8E8|D8D8D8^F8|
+% strophe 1
+V: Vocal
+A8c8e16|d12e4^f8g8|^f16g8e8|e8d8e8^f8|e8^f8g16|^f8e8^f8d8|c12d4^f8g8|^f12g4^f8G8|
+V: Ins
+A8E8e16|d12^F4^f8E8|^f16D8e8|e8E8e8D8|e8^F8g16|^f8D8^f8^F8|c12E4^f8D8|^f12^F4^f8E8|
+% antiphon
+V: Vocal
+E16C8C8|D8D8C8E8|^F8G8c16|d8e8e8d8|A16G8A8|^F8G8^F8G8|
+V: Ins
+E16D8C8|D8E8C8D8|^F8^F8c16|d8D8e8^F8|A16E8A8|^F8^F8^F8E8|
+% strophe 2
+V: Vocal
+^F8A8c16|d12c4A8c8|d16d8A8|^F8D8^F16|E8^F8G8^F8|^F8E8E8G8|^F16G8c8|d8c8d8G8|
+V: Ins
+^F8D8c16|d12E4A8D8|d16^F8A8|^F8D8^F16|E8E8G8D8|^F8^F8E8E8|^F16D8c8|d8E8d8D8|
+% coda
+V: Vocal
+^F8E8D16|D16C8C8|D12C4C8C8|D8C8G16|
+V: Ins
+^F8^F8D16|D16D8C8|D12E4C8D8|D8^F8G16|

@@ -1,0 +1,33 @@
+X:1
+T:Geez Qene in D Ethiopian Anchihoye 5/8
+M:5/8
+L:1/32
+Q:1/4=94
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z20|z20|D12D4_E4|_E8D4D4D4|_E8G4_E4D4|_E12_E4G4|
+V: Ins
+D,8_A,4B,4G,4|D,12B,4G,4|D,4_E,4_A,4G,8|D,8_A,4G,8|D,8B,4_E,4G,4|D,12_E,4G,4|
+% strophe 1
+V: Vocal
+_E12G4B4|B4_A4_A4G8|G8G4B4G4|_E4G4_E4D8|G8B4_A8|_A12_E4G4|_A4G4G4_A8|_A4G4_E4G8|
+V: Ins
+D,4_A,4B,4G,8|D,8B,4G,8|D,8_E,4_A,4G,4|D,12_A,4G,4|D,4B,4_E,4G,8|D,8_E,4G,8|D,8_A,4B,4G,4|D,12B,4G,4|
+% antiphon
+V: Vocal
+_A8d4g8|_e12d4_e4|g8g4g8|_e4g4_e4d8|_e8g4_e8|_e8g4G8|
+V: Ins
+D,4_E,4_A,4G,8|D,8_A,4G,8|D,8B,4_E,4G,4|D,12_E,4G,4|D,4_A,4B,4G,8|D,8B,4G,8|
+% strophe 2
+V: Vocal
+D8D4D4_E4|_E4_E4G4_A8|B8B4B4B4|B8d4_e4d4|B8_A4d8|_e8d4B4_A4|G4_A4G4_A8|_A12B4G4|
+V: Ins
+D,8_E,4_A,4G,4|D,12_A,4G,4|D,4B,4_E,4G,8|D,8_E,4G,8|D,8_A,4B,4G,4|D,12B,4G,4|D,4_E,4_A,4G,8|D,8_A,4G,8|
+% coda
+V: Vocal
+D8_E4D8|_E8D4D4D4|D8_E4_E4D4|_E8D4D4G4|
+V: Ins
+D,8B,4_E,4G,4|D,12_E,4G,4|D,4_A,4B,4G,8|D,8B,4G,8|

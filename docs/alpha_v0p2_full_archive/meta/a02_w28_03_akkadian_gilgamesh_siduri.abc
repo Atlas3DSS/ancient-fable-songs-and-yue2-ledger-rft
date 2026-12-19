@@ -1,0 +1,33 @@
+X:1
+T:Gilgamesh and Siduri in D Double Harmonic Hijaz 5/4
+M:5/4
+L:1/32
+Q:1/4=96
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z40|z40|D12_E12_G8A8|_G16G8A8_G8|G12_G12_E8_E8|_E16D8D8A8|
+V: Ins
+D,8_G,8_D8_E,8A,8|D,12_D12_E,8A,8|D,8_E,8_G,12A,12|D,16_G,8_D8A,8|D,8_D8_E,8_G,8A,8|D,12_E,12_G,8A,8|
+% strophe 1
+V: Vocal
+_B8A8G8A8_G8|_G16_G8G8_G8|_E8D8D12D12|_E16D8_G8_E8|D16D8D8_G8|_G8_E8_G8G8_G8|G8_E8_E8D8D8|_E12G12_G8A8|
+V: Ins
+D,8_G,8_D12A,12|D,16_D8_E,8A,8|D,8_E,8_G,8_D8A,8|D,12_G,12_D8A,8|D,8_D8_E,12A,12|D,16_E,8_G,8A,8|D,8_G,8_D8_E,8A,8|D,12_D12_E,8A,8|
+% antiphon
+V: Vocal
+_B8d8_d8_e8d8|_d16d8_B8_B8|A8G8A12_B12|_d16d8_B8A8|G16_G8A8_G8|_G8D8_E8D8A8|
+V: Ins
+D,8_E,8_G,12A,12|D,16_G,8_D8A,8|D,8_D8_E,8_G,8A,8|D,12_E,12_G,8A,8|D,8_G,8_D12A,12|D,16_D8_E,8A,8|
+% strophe 2
+V: Vocal
+_d8d8_e8_g8g8|_e16d8_d8d8|_d8_B8A12A12|_d16_d8d8d8|_e8_d8d12_d12|_d12_e12g8g8|g8_g8_e8d8_d8|_d12_B12d8A8|
+V: Ins
+D,8_E,8_G,8_D8A,8|D,12_G,12_D8A,8|D,8_D8_E,12A,12|D,16_E,8_G,8A,8|D,8_G,8_D8_E,8A,8|D,12_D12_E,8A,8|D,8_E,8_G,12A,12|D,16_G,8_D8A,8|
+% coda
+V: Vocal
+A8G8_G8G8A8|_G8_G8_G8G8A8|_B16G8_G8A8|_d12_B12_d8A8|
+V: Ins
+D,8_D8_E,8_G,8A,8|D,12_E,12_G,8A,8|D,8_G,8_D12A,12|D,16_D8_E,8A,8|

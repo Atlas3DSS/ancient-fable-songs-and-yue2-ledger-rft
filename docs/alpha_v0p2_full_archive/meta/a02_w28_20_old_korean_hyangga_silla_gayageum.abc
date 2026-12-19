@@ -1,0 +1,33 @@
+X:1
+T:Silla Hyangga in Eb Pyeongjo Semachi 9/8
+M:9/8
+L:1/32
+Q:1/4=96
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z36|z36|G8F4F8_B4c12|c12G8F8_B8|_e8g4f8g4g12|g12f12_B12|
+V: Ins
+_E8G8c8F12|_E12c12F12|G8F4F8c4c12|c12G8F8F8|_e8c4f8G4g12|g12F12_B12|
+% strophe 1
+V: Vocal
+G8_B4c8_e4f12|f12c12G12|_B12F8G8G8|G12F8_E8G8|F12_B12G12|G12_B12G12|F8_E8F8F12|F8_E4F8F4_B12|
+V: Ins
+G8G4c8F4f12|f12c12G12|_B12F8G8c8|G12G8_E8F8|F12c12G12|G12F12G12|F8G8F8F12|F8c4F8G4_B12|
+% antiphon
+V: Vocal
+c12G12_B12|G8F4_B8c4f12|g12f8_e8f8|f12g8g8g8|_e8f4_e8c4_e12|f12g8g8_B8|
+V: Ins
+c12F12_B12|G8G4_B8F4f12|g12c8_e8G8|f12F8g8c8|_e8G4_e8F4_e12|f12c8g8G8|
+% strophe 2
+V: Vocal
+_e12f12g12|g8g8f8g12|f8g4g8f4g12|f12f8f8g8|f12_e8_B8_B8|G12F12G12|F12G8c8G8|G12F8G8_B8|
+V: Ins
+_e12F12g12|g8G8f8F12|f8c4g8G4g12|f12F8f8c8|f12G8_B8F8|G12c12G12|F12F8c8c8|G12G8G8F8|
+% coda
+V: Vocal
+_e8f8g8g12|g8f8g8f12|g12_e12f12|f12g12_B12|
+V: Ins
+_e8c8g8G12|g8F8g8c12|g12G12f12|f12c12_B12|

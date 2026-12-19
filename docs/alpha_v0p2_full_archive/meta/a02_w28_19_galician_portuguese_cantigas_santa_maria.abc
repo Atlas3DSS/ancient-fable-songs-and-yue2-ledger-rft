@@ -1,0 +1,33 @@
+X:1
+T:Cantiga 100 in G Lydian Bright Dance 9/8
+M:9/8
+L:1/32
+Q:1/4=138
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z36|z36|G8G4G8G4G12|B12^c12^c12|d12^c8d8B8|B12^c8B8d8|
+V: Ins
+G8^c8^f8B12|G12^f12B12|G8B4G8^f4G12|B12^c12^c12|d12^f8d8^c8|B12B8B8^f8|
+% strophe 1
+V: Vocal
+^f8e4^c8B4d12|^c8B8^c8A12|^c12^c8d8e8|^f12e12g12|e12d12e12|^f12e12d12|^c12d12d12|^c8B4A8B4d12|
+V: Ins
+^f8^c4^c8B4d12|^c8^f8^c8^c12|^c12B8d8^f8|^f12^c12g12|e12^f12e12|^f12B12d12|^c12^c12d12|^c8^f4A8^c4d12|
+% antiphon
+V: Vocal
+^c8d8e8^f12|^f12e8d8^c8|A8G4G8A4B12|B12G8G8A8|^c12d8^f8e8|^f12e8d8d8|
+V: Ins
+^c8B8e8^f12|^f12^c8d8B8|A8^f4G8^c4B12|B12B8G8^f8|^c12^c8^f8B8|^f12^f8d8^c8|
+% strophe 2
+V: Vocal
+e8d8d8B12|B8d8d8^c12|e12^f8e8^f8|^f12g12g12|^f12e12e12|^f12e8d8e8|g8^f8g8g12|^f8e8d8d12|
+V: Ins
+e8B8d8^f12|B8^c8d8B12|e12^f8e8^c8|^f12B12g12|^f12^c12e12|^f12^f8d8^c8|g8B8g8^f12|^f8^c8d8B12|
+% coda
+V: Vocal
+B8^c4d8e4d12|^c8d4^c8e4^f12|g12g12e12|^f8^f4g8e4d12|
+V: Ins
+B8^f4d8^c4d12|^c8B4^c8^f4^f12|g12^c12e12|^f8^f4g8^c4d12|

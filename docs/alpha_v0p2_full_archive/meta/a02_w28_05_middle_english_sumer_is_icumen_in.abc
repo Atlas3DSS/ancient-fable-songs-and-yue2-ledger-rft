@@ -1,0 +1,33 @@
+X:1
+T:Sumer Is Icumen In F Ionian Lydian Rota 6/8
+M:6/8
+L:1/32
+Q:1/4=124
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z24|z24|F8F4F8F4|A4c4d4c8A4|B8B4c12|B12A4c8|
+V: Ins
+F,24|F,24|^A,8^A,4G8^A,4|D4F4G4d8D4|E8^c4F12|E12B4F8|
+% strophe 1
+V: Vocal
+d4c4A4G8B4|B4A4c4A8G4|A4G4F4F8F4|A8F4F12|F8F4A12|A8B4G12|A8c4e12|e4g4g4g8c4|
+V: Ins
+G4F4D4A8E4|E4D4F4B8C4|D4C4^A,4G8^A,4|D8G4^A,12|^A,8G4D12|D8^c4C12|D8d4A12|A4c4c4a8F4|
+% antiphon
+V: Vocal
+e12d4e8|e4d4e4f8g4|f12f4e8|e8d4e12|f12g4e8|e12d4c8|
+V: Ins
+A12e4A8|A4G4A4g8c4|^A12g4A8|A8e4A12|^A12a4A8|A12e4F8|
+% strophe 2
+V: Vocal
+A4G4F4F8F4|A4G4A4B8G4|F8F4G8A4|A8B4B8A4|B8G4A12|A8c4B12|c4d4e4d8e4|e4c4d4e8c4|
+V: Ins
+D4C4^A,4G8^A,4|D4C4D4^c8C4|^A,8^A,4A8D4|D8E4^c8D4|E8A4D12|D8d4E12|F4G4A4e8A4|A4F4G4^f8F4|
+% coda
+V: Vocal
+d12e4f8|e4g4g4g8g4|f4g4f4g8g4|e12c4c8|
+V: Ins
+G12^f4^A8|A4c4c4a8c4|^A4c4^A4a8c4|A12d4F8|

@@ -1,0 +1,33 @@
+X:1
+T:Baltic Sutartines in C Bitonal Major-Second Clash 2/4
+M:2/4
+L:1/32
+Q:1/4=118
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z16|z16|D4E4E4D4|D8C8|D4E4D8|D4C4G8|
+V: Ins
+C4D4C4D4|C8D4C4|E4^F4^F4E4|E8D8|E4^F4E8|E4D4A8|
+% strophe 1
+V: Vocal
+E8G4E4|E4^F4D4E4|G8A8|^F8G8|G8^F8|^F8A4c4|G8A4G4|^F8G8|
+V: Ins
+^F8A4^F4|^F4^G4E4^F4|A8B8|^G8A8|A8^G8|^G8B4d4|A8B4A4|^G8A8|
+% antiphon
+V: Vocal
+^F4E4D8|D4D4^F8|E8^F8|^F8D4C4|C4D4C4C4|E4E4G8|
+V: Ins
+^G4^F4E8|E4E4^G8|^F8^G8|^G8E4D4|D4E4D4D4|^F4^F4A8|
+% strophe 2
+V: Vocal
+^F4^F4G8|^F4A4G4A4|A8G8|E4^F4E4E4|E8D8|D4E4^F8|E8^F4G4|^F4A4G8|
+V: Ins
+^G4^G4A8|^G4B4A4B4|B8A8|^F4^G4^F4^F4|^F8E8|E4^F4^G8|^F8^G4A4|^G4B4A8|
+% coda
+V: Vocal
+A4G4c8|d8d4A4|c8A8|d4d4c4G4|
+V: Ins
+B4A4d8|e8e4B4|d8B8|e4e4d4A4|

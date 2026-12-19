@@ -1,0 +1,33 @@
+X:1
+T:Inca Harawi in F Bright Pentatonic Tritone 5/8
+M:5/8
+L:1/32
+Q:1/4=104
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z20|z20|G8G4B8|B8c4d4c4|d8c4f4g4|d12d4c4|
+V: Ins
+F8B4d4A4|F12d4A4|G8A4B8|B8B4d4A4|d8d4f4B4|d12A4c4|
+% strophe 1
+V: Vocal
+c12B4G4|B8A4B8|A4G4F4F8|A12F4F4|F8F4A4G4|A4c4B4d8|f8d4B8|B12c4c4|
+V: Ins
+c12B4G4|B8d4B8|A4A4F4d8|A12B4F4|F8d4A4B4|A4A4B4d8|f8B4B8|B12d4c4|
+% antiphon
+V: Vocal
+f8g4g4f4|d4g4f4g8|g12d4c4|B8A4A4B4|c8d4B4A4|A8c4d4c4|
+V: Ins
+f8A4g4d4|d4B4f4A8|g12d4c4|B8A4A4d4|c8B4B4A4|A8d4d4B4|
+% strophe 2
+V: Vocal
+d8f4g4g4|d4g4g4d8|B8G4F4F4|A8G4B8|c8c4B8|B4c4A4B8|c8B4c8|d8f4g4c4|
+V: Ins
+d8A4g4d4|d4B4g4A8|B8d4F4B4|A8A4B8|c8B4B8|B4d4A4B8|c8A4c8|d8B4g4A4|
+% coda
+V: Vocal
+c8B4c8|B12d4f4|f8g4d4d4|d8g4c8|
+V: Ins
+c8d4c8|B12A4f4|f8B4d4A4|d8d4c8|

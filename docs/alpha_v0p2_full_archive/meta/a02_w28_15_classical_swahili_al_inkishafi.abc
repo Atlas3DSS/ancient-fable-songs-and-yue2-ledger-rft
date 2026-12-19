@@ -1,0 +1,33 @@
+X:1
+T:Al-Inkishafi in G Mixolydian Maritime 6/8
+M:6/8
+L:1/32
+Q:1/4=116
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z24|z24|G4A4G4G8G4|B8A4B12|A12G4A8|B8G4G8d4|
+V: Ins
+G,8D4F8D4|G,12F4D8|G,8B,4D12|G,4D4F4B,8D4|G,8F4B,8D4|G,12B,4D8|
+% strophe 1
+V: Vocal
+d12f4g8|f4e4f4g8g4|f8e4f12|f4g4g4g8f4|e12d4B8|B8c4c8B4|c8B4G8G4|B8c4B8d4|
+V: Ins
+G,8D4D12|G,4F4B,4D8D4|G,8B,4D8D4|G,12D4D8|G,8F4D12|G,4B,4D4F8D4|G,8D4F8D4|G,12F4D8|
+% antiphon
+V: Vocal
+c4B4c4d8B4|B12d4f8|g8g4g12|f8g4f12|e8g4e12|f8e4d12|
+V: Ins
+G,8B,4D12|G,4D4F4B,8D4|G,8F4B,8D4|G,12B,4D8|G,8D4D12|G,4F4B,4D8D4|
+% strophe 2
+V: Vocal
+d12f4g8|f8g4g12|f12g4g8|f12f4f8|f12e4d8|d12f4e8|d8e4d8B4|B8d4d12|
+V: Ins
+G,8B,4D8D4|G,12D4D8|G,8F4D12|G,4B,4D4F8D4|G,8D4F8D4|G,12F4D8|G,8B,4D12|G,4D4F4B,8D4|
+% coda
+V: Vocal
+e4d4B4c8B4|B8G4B12|A12G4A8|B4d4f4g8d4|
+V: Ins
+G,8F4B,8D4|G,12B,4D8|G,8D4D12|G,4F4B,4D8D4|

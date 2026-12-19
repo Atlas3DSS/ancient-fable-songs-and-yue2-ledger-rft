@@ -1,0 +1,33 @@
+X:1
+T:Orkhon Stele in D Lydian Dominant 7/8
+M:7/8
+L:1/32
+Q:1/4=126
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z28|z28|E12^G4B4c8|c8B8B12|c8c4d8^f8|^f8d4c8A8|
+V: Ins
+D,12^G,8A,8|D,8C8A,12|D,8^F,4^G,8A,8|D,12^G,4C4A,8|D,12C8A,8|D,8^F,8A,12|
+% strophe 1
+V: Vocal
+^G8^G8^F12|^F8A4^G8A8|A8B4A8^G8|^G8B4c8B8|A8c8B12|c8d8c12|B8B4c8d8|c12B8A8|
+V: Ins
+D,8^G,4C8A,8|D,12C4^F,4A,8|D,12^F,8A,8|D,8^G,8A,12|D,8C4^F,8A,8|D,12^F,4^G,4A,8|D,12^G,8A,8|D,8C8A,12|
+% antiphon
+V: Vocal
+^F12E8^F8|^F12^G4A4^G8|E8D4D8E8|^F12A8c8|c8B4c8B8|^G12E8A8|
+V: Ins
+D,8^F,4^G,8A,8|D,12^G,4C4A,8|D,12C8A,8|D,8^F,8A,12|D,8^G,4C8A,8|D,12C4^F,4A,8|
+% strophe 2
+V: Vocal
+^F12E8^F8|^F8^G8A12|B8^G4E8^G8|^G12E4E4^F8|E8D8D12|^F8^G4^F8A8|^G8A4^F8^G8|^G12E4^F4A8|
+V: Ins
+D,12^F,8A,8|D,8^G,8A,12|D,8C4^F,8A,8|D,12^F,4^G,4A,8|D,12^G,8A,8|D,8C8A,12|D,8^F,4^G,8A,8|D,12^G,4C4A,8|
+% coda
+V: Vocal
+B12d8c8|c12B4c4e8|d8e8^f12|^f12e8A8|
+V: Ins
+D,12C8A,8|D,8^F,8A,12|D,8^G,4C8A,8|D,12C4^F,4A,8|

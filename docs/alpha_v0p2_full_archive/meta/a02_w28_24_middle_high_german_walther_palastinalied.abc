@@ -1,0 +1,33 @@
+X:1
+T:Walther Palastinalied in G Mixolydian March 3/4
+M:3/4
+L:1/32
+Q:1/4=114
+V: Vocal clef=treble name="Vocal Melody" snm="Vocal"
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:C
+% invocation
+V: Vocal
+z24|z24|A8G8G8|B8G4G4G8|G12A4B8|B12G4d8|
+V: Ins
+G,24|G,24|D8A8C8|E8C4A4C8|C12B4E8|E12A4G8|
+% strophe 1
+V: Vocal
+f8g4g4g8|f16e8|f12g4e8|d12d4e8|d12c4B8|B16c8|B8c8B8|B12G4d8|
+V: Ins
+^A8c4a4c8|^A16A8|^A12a4A8|G12e4A8|G12d4E8|E16F8|E8d8E8|E12A4G8|
+% antiphon
+V: Vocal
+d8d4B4A8|B12c4d8|d16c8|d8c8d8|f16g8|f8f4f4d8|
+V: Ins
+G8G4^c4D8|E12d4G8|G16F8|G8d8G8|^A16c8|^A8^A4g4G8|
+% strophe 2
+V: Vocal
+B8A8G8|B8A4G4G8|A8G8G8|B8B8B8|A16B8|B16c8|d8B8G8|B8c8d8|
+V: Ins
+E8B8C8|E8D4A4C8|D8A8C8|E8^c8E8|D16E8|E16F8|G8^c8C8|E8d8G8|
+% coda
+V: Vocal
+e16g8|f8e4d4d8|c16c8|d8B4A4d8|
+V: Ins
+A16c8|^A8A4e4G8|F16F8|G8E4B4G8|
